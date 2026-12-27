@@ -1,0 +1,6 @@
+1920 0.646 0.646 s After main burn · 79.1% of push delivered
+1920 0.22 0.220 s Main burn · 24.2% of push delivered
+1920 1.1 1.100 s After main burn · 97.8% of push delivered
+390 0.646 0.646 s After main burn · 79.1% of push delivered
+390 0.22 0.220 s Main burn · 24.2% of push delivered
+390 1.1 1.100 s After main burn · 97.8% of push delivered

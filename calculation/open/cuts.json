@@ -1,0 +1,231 @@
+{
+  "R2": {
+    "url": "https://ntrs.nasa.gov/api/citations/19950018020/downloads/19950018020.pdf",
+    "sha256": "44fce0b220e35e8ed2d5638bccfe9d93810293e91fb403ed2631e09d3121708e",
+    "pdfPagesAndClips": [
+      [
+        29,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        31,
+        null
+      ],
+      [
+        32,
+        null
+      ],
+      [
+        33,
+        [
+          0,
+          0,
+          650,
+          430
+        ]
+      ],
+      [
+        34,
+        [
+          0,
+          0,
+          650,
+          379
+        ]
+      ],
+      [
+        35,
+        [
+          0,
+          0,
+          650,
+          436
+        ]
+      ]
+    ],
+    "outputSha256": "56c7688c6ba4ed2896ae06fddc29e4f183a43c28ed84ad1cc8fe6bd3cf78c6ac"
+  },
+  "R4": {
+    "url": "https://ntrs.nasa.gov/api/citations/20020016724/downloads/20020016724.pdf",
+    "sha256": "cae37a3c82990558827e6415e0f8b6e8ba82aab4e4543b783bd900d0bd53bbf8",
+    "pdfPagesAndClips": [
+      [
+        3,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        6,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        8,
+        null
+      ],
+      [
+        1,
+        [
+          60,
+          420,
+          566,
+          719
+        ]
+      ],
+      [
+        9,
+        [
+          70,
+          45,
+          561,
+          429
+        ]
+      ]
+    ],
+    "outputSha256": "3c343983914a70618a2a2f4f242f195b13d3d733599603ee4d4f051ee5bef4c9"
+  },
+  "R5": {
+    "url": "https://ntrs.nasa.gov/api/citations/19760006102/downloads/19760006102.pdf",
+    "sha256": "52a702f4d525c8db3424a07fb19bfec5f4daa66faadb833121033ce7a02882f0",
+    "pdfPagesAndClips": [
+      [
+        11,
+        [
+          0,
+          422,
+          670,
+          860
+        ]
+      ],
+      [
+        12,
+        null
+      ],
+      [
+        13,
+        null
+      ],
+      [
+        14,
+        null
+      ],
+      [
+        15,
+        null
+      ],
+      [
+        16,
+        null
+      ],
+      [
+        25,
+        null
+      ],
+      [
+        26,
+        null
+      ],
+      [
+        27,
+        null
+      ],
+      [
+        28,
+        null
+      ],
+      [
+        29,
+        null
+      ]
+    ],
+    "outputSha256": "ad60cb089cac581d2dc3be8ad734610dd7043812ea50c695127e38a48ce8b3d8"
+  },
+  "R6": {
+    "url": "https://ntrs.nasa.gov/api/citations/20120011570/downloads/20120011570.pdf",
+    "sha256": "726b082d0a92b930ce6066a63090a509dca0b4e6d5b7e1f6e0546f8c08b0d203",
+    "pdfPagesAndClips": [
+      [
+        2,
+        null
+      ],
+      [
+        3,
+        null
+      ],
+      [
+        4,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        6,
+        null
+      ],
+      [
+        7,
+        null
+      ],
+      [
+        8,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        10,
+        null
+      ],
+      [
+        11,
+        null
+      ],
+      [
+        12,
+        null
+      ],
+      [
+        13,
+        [
+          10,
+          30,
+          603,
+          127
+        ]
+      ]
+    ],
+    "outputSha256": "8b45a630430b9a110605ca82f85ba39510b68c37f3334c8084d5543cad8108f7"
+  },
+  "R15": {
+    "url": "https://ntrs.nasa.gov/api/citations/19900003335/downloads/19900003335.pdf",
+    "sha256": "9734fda663bde0c54efb2cb4cd3b186fae0cbf0fa23f8d89e63a5b9879a688c9",
+    "pdfPagesAndClips": [
+      [
+        37,
+        null
+      ]
+    ],
+    "outputSha256": "454c591787d29955d0e3bf641c50fa54a0beeb8a4a2e67349569f5affd1e511f"
+  },
+  "K1-inputs.csv": {
+    "outputSha256": "5718d9210dbc7a40d1ba6d68c0275aa307786fdfb6f9d7a4d9dc3bbcc619fcbc"
+  }
+}

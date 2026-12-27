@@ -1,0 +1,4665 @@
+{
+  "parameters_sha256": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+  "hashes": {
+    "source/parameters.json": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "source/motion.cpp": "c056d05ceeec0621c48ca51542963f044171fbe34523e62495ebc9b2148daf68",
+    "source/path.py": "238249fdd4d4301bd62c2872b335860129e33bcee21291f2793040a102be6e92",
+    "data/ia111.csv": "a357e33db517b30134b8b9aaa7a5507f1f845b6020a2144b8ac8c166f9651161",
+    "data/ia142.csv": "dd31dd18a6d232c0fc0ea697af8c3611d1b21e5bd637e08a612ff5d4e2b72969"
+  },
+  "matched_native_outputs": 24,
+  "summary": [
+    {
+      "mode": "free",
+      "dt_s": 0.002,
+      "rows": 2,
+      "peak_relative": {
+        "linear_Ns": 0.0,
+        "spin_Nms": 8.995234801829232e-10,
+        "angular_Nms": 5.99059274130338e-10,
+        "translation_J": 0.0,
+        "rotation_J": 1.4503758215417593e-13,
+        "total_J": 6.13515448018674e-14
+      },
+      "ignoring_mass_loss": {
+        "linear_Ns": 0.0,
+        "spin_Nms": 8.995234801829232e-10,
+        "angular_Nms": 5.99059274130338e-10,
+        "translation_J": 0.0,
+        "rotation_J": 1.4503758215417593e-13,
+        "total_J": 6.13515448018674e-14
+      },
+      "below_1e_6": true
+    },
+    {
+      "mode": "free",
+      "dt_s": 0.001,
+      "rows": 2,
+      "peak_relative": {
+        "linear_Ns": 0.0,
+        "spin_Nms": 2.248809937050744e-10,
+        "angular_Nms": 1.4978563709166603e-10,
+        "translation_J": 0.0,
+        "rotation_J": 1.703938028105004e-14,
+        "total_J": 7.197667267258187e-15
+      },
+      "ignoring_mass_loss": {
+        "linear_Ns": 0.0,
+        "spin_Nms": 2.248809937050744e-10,
+        "angular_Nms": 1.4978563709166603e-10,
+        "translation_J": 0.0,
+        "rotation_J": 1.703938028105004e-14,
+        "total_J": 7.197667267258187e-15
+      },
+      "below_1e_6": true
+    },
+    {
+      "mode": "free",
+      "dt_s": 0.0005,
+      "rows": 2,
+      "peak_relative": {
+        "linear_Ns": 0.0,
+        "spin_Nms": 5.621945392325364e-11,
+        "angular_Nms": 3.746646081507447e-11,
+        "translation_J": 0.0,
+        "rotation_J": 7.505441314272041e-15,
+        "total_J": 3.0847145431106517e-15
+      },
+      "ignoring_mass_loss": {
+        "linear_Ns": 0.0,
+        "spin_Nms": 5.621945392325364e-11,
+        "angular_Nms": 3.746646081507447e-11,
+        "translation_J": 0.0,
+        "rotation_J": 7.505441314272041e-15,
+        "total_J": 3.0847145431106517e-15
+      },
+      "below_1e_6": true
+    },
+    {
+      "mode": "forced",
+      "dt_s": 0.002,
+      "rows": 24,
+      "peak_relative": {
+        "linear_Ns": 3.4783462634800547e-09,
+        "spin_Nms": 6.485347716461458e-08,
+        "angular_Nms": 9.010512679449146e-08,
+        "translation_J": 4.105848150622498e-09,
+        "rotation_J": 7.196911018600477e-08,
+        "total_J": 2.8745009243082485e-08
+      },
+      "ignoring_mass_loss": {
+        "linear_Ns": 0.0020419896089129063,
+        "spin_Nms": 6.485347716461458e-08,
+        "angular_Nms": 0.0027614224270376838,
+        "translation_J": 0.0013198160694803212,
+        "rotation_J": 7.196911018600477e-08,
+        "total_J": 0.0011431658459958324
+      },
+      "below_1e_6": true
+    },
+    {
+      "mode": "forced",
+      "dt_s": 0.001,
+      "rows": 24,
+      "peak_relative": {
+        "linear_Ns": 8.68825711566076e-10,
+        "spin_Nms": 1.6219029776250345e-08,
+        "angular_Nms": 2.253355714354157e-08,
+        "translation_J": 1.0254717323916304e-09,
+        "rotation_J": 1.79959585805869e-08,
+        "total_J": 7.188062447635885e-09
+      },
+      "ignoring_mass_loss": {
+        "linear_Ns": 0.0020419421839827498,
+        "spin_Nms": 1.6219029776250345e-08,
+        "angular_Nms": 0.002761294940418157,
+        "translation_J": 0.0013197823612747417,
+        "rotation_J": 1.79959585805869e-08,
+        "total_J": 0.001143135774143442
+      },
+      "below_1e_6": true
+    },
+    {
+      "mode": "forced",
+      "dt_s": 0.0005,
+      "rows": 24,
+      "peak_relative": {
+        "linear_Ns": 2.1712616597297094e-10,
+        "spin_Nms": 4.05546665961123e-09,
+        "angular_Nms": 5.634299891831058e-09,
+        "translation_J": 2.5626558716740916e-10,
+        "rotation_J": 4.499451396964556e-09,
+        "total_J": 1.797227202454456e-09
+      },
+      "ignoring_mass_loss": {
+        "linear_Ns": 0.0020419185016477795,
+        "spin_Nms": 4.05546665961123e-09,
+        "angular_Nms": 0.0027612324602651404,
+        "translation_J": 0.0013197655614840412,
+        "rotation_J": 4.499451396964556e-09,
+        "total_J": 0.0011431205664216505
+      },
+      "below_1e_6": true
+    }
+  ],
+  "results": [
+    {
+      "start": 0,
+      "mode": "free",
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79406,
+      "mass_end_kg": 79406.0,
+      "max_q_norm_drift": 4.96269692007445e-14,
+      "force_work_J": 0.0,
+      "torque_work_J": 0.0,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 2.6047928258776665e-09,
+      "balances": {
+        "linear_Ns": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 62405.65566214095,
+          "ignoring_mass_loss": 0.0
+        },
+        "spin_Nms": {
+          "relative": 8.995234801829232e-10,
+          "peak_abs": 0.0006219363957510487,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 691406.5162863502,
+          "ignoring_mass_loss": 8.995234801829232e-10
+        },
+        "angular_Nms": {
+          "relative": 5.636385053116956e-10,
+          "peak_abs": 0.0006219271027508428,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1103414.8605708072,
+          "ignoring_mass_loss": 5.636385053116956e-10
+        },
+        "translation_J": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 24522.491112898926,
+          "ignoring_mass_loss": 0.0
+        },
+        "rotation_J": {
+          "relative": 1.4503758215417593e-13,
+          "peak_abs": 2.6011548470705748e-09,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 17934.35058994247,
+          "ignoring_mass_loss": 1.4503758215417593e-13
+        },
+        "total_J": {
+          "relative": 6.13515448018674e-14,
+          "peak_abs": 2.6047928258776665e-09,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 42456.8417028414,
+          "ignoring_mass_loss": 6.13515448018674e-14
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.773159728050814e-15,
+      "force_work_J": 1203629.2531040898,
+      "torque_work_J": 443438.42448275705,
+      "mass_energy_J": -1219.2723929094725,
+      "kinetic_change_J": 1645848.4073195972,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.904985121756261e-10,
+          "peak_abs": 0.00044046674456570383,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 494629.3997612362,
+          "ignoring_mass_loss": 0.0013203817813877592
+        },
+        "spin_Nms": {
+          "relative": 8.952219849031684e-09,
+          "peak_abs": 0.02607197422550891,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2912347.40267566,
+          "ignoring_mass_loss": 8.952219849031684e-09
+        },
+        "angular_Nms": {
+          "relative": 9.685511626617345e-09,
+          "peak_abs": 0.025274085020126184,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2609473.4067190555,
+          "ignoring_mass_loss": 0.001853098475946019
+        },
+        "translation_J": {
+          "relative": 8.206027013958716e-10,
+          "peak_abs": 0.000986700877547264,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1202409.9797244808,
+          "ignoring_mass_loss": 0.0010140246672653563
+        },
+        "rotation_J": {
+          "relative": 7.01869608230839e-09,
+          "peak_abs": 0.0031123595545068383,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 443438.4275951167,
+          "ignoring_mass_loss": 7.01869608230839e-09
+        },
+        "total_J": {
+          "relative": 1.498653726545284e-09,
+          "peak_abs": 0.0024665568489581347,
+          "peak_time_s": 0.986,
+          "scale": 1645848.4073195972,
+          "ignoring_mass_loss": 0.0007408156558194841
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.10702591327572e-15,
+      "force_work_J": 1304760.55446957,
+      "torque_work_J": 194486.84264863562,
+      "mass_energy_J": -1776.682334639192,
+      "kinetic_change_J": 1497470.7162697746,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.6290055241772695e-10,
+          "peak_abs": 0.00015641755272393897,
+          "peak_time_s": 1.178,
+          "scale": 431020.43158063345,
+          "ignoring_mass_loss": 0.0020419896089129063
+        },
+        "spin_Nms": {
+          "relative": 6.723134531952779e-09,
+          "peak_abs": 0.01479622220808525,
+          "peak_time_s": 1.244,
+          "scale": 2200792.2253769906,
+          "ignoring_mass_loss": 6.723134531952779e-09
+        },
+        "angular_Nms": {
+          "relative": 5.514384679260623e-09,
+          "peak_abs": 0.015137804462702563,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745148.433266767,
+          "ignoring_mass_loss": 0.002536558584288929
+        },
+        "translation_J": {
+          "relative": 2.568241840574401e-10,
+          "peak_abs": 0.0003457262646406889,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346159.3031416598,
+          "ignoring_mass_loss": 0.0013198160694803212
+        },
+        "rotation_J": {
+          "relative": 9.16218239572251e-09,
+          "peak_abs": 0.0019095584284514189,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208417.4213059677,
+          "ignoring_mass_loss": 9.16218239572251e-09
+        },
+        "total_J": {
+          "relative": 1.1176490371027211e-09,
+          "peak_abs": 0.001737023238092661,
+          "peak_time_s": 1.024,
+          "scale": 1554175.9357620368,
+          "ignoring_mass_loss": 0.0011431658459958324
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 2.3092638912203256e-14,
+      "force_work_J": 55800696.38256505,
+      "torque_work_J": 166969.53923638014,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.921016544,
+      "balances": {
+        "linear_Ns": {
+          "relative": 6.353791866454279e-11,
+          "peak_abs": 0.0005851599414628726,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.717450038,
+          "ignoring_mass_loss": 6.353791866454279e-11
+        },
+        "spin_Nms": {
+          "relative": 6.546944093405732e-09,
+          "peak_abs": 0.04411638147143296,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.252527791,
+          "ignoring_mass_loss": 6.546944093405732e-09
+        },
+        "angular_Nms": {
+          "relative": 5.959229342554165e-09,
+          "peak_abs": 0.04270830407683598,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166749.527805707,
+          "ignoring_mass_loss": 5.959229342554165e-09
+        },
+        "translation_J": {
+          "relative": 8.345080213960318e-13,
+          "peak_abs": 4.6566128730773926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.38261161,
+          "ignoring_mass_loss": 8.345080213960318e-13
+        },
+        "rotation_J": {
+          "relative": 4.979616058809404e-09,
+          "peak_abs": 0.0008314441947732121,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.53840493585,
+          "ignoring_mass_loss": 4.979616058809404e-09
+        },
+        "total_J": {
+          "relative": 1.4024103046423388e-11,
+          "peak_abs": 0.0007848963141441345,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.921016544,
+          "ignoring_mass_loss": 1.4024103046423388e-11
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.84297022087776e-14,
+      "force_work_J": 831028.5065781535,
+      "torque_work_J": 113755.52470805738,
+      "mass_energy_J": -788.6113919625406,
+      "kinetic_change_J": 943995.4198019513,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.8720610100767438e-10,
+          "peak_abs": 7.935928880146191e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 423914.00907499605,
+          "ignoring_mass_loss": 0.0011439363924594646
+        },
+        "spin_Nms": {
+          "relative": 3.409863790617334e-09,
+          "peak_abs": 0.004190868674722857,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1229042.8392637135,
+          "ignoring_mass_loss": 3.409863790617334e-09
+        },
+        "angular_Nms": {
+          "relative": 1.7012562089270448e-09,
+          "peak_abs": 0.0042968788144043405,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2525709.4092337294,
+          "ignoring_mass_loss": 0.0014840390171306124
+        },
+        "translation_J": {
+          "relative": 1.7186952634720122e-10,
+          "peak_abs": 0.00014269293751567602,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 830239.8950434978,
+          "ignoring_mass_loss": 0.0009498598409487539
+        },
+        "rotation_J": {
+          "relative": 8.398248206844415e-10,
+          "peak_abs": 9.553471318213269e-05,
+          "peak_time_s": 0.516,
+          "scale": 113755.52475845342,
+          "ignoring_mass_loss": 8.398248206844415e-10
+        },
+        "total_J": {
+          "relative": 1.025158421300279e-10,
+          "peak_abs": 9.677448542788625e-05,
+          "peak_time_s": 0.514,
+          "scale": 943995.4198019513,
+          "ignoring_mass_loss": 0.0008353975747322267
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.10702591327572e-15,
+      "force_work_J": 1304760.55446957,
+      "torque_work_J": 194486.84264863562,
+      "mass_energy_J": -1776.682334639192,
+      "kinetic_change_J": 1497470.7162697746,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.6290055241772695e-10,
+          "peak_abs": 0.00015641755272393897,
+          "peak_time_s": 1.178,
+          "scale": 431020.43158063345,
+          "ignoring_mass_loss": 0.0020419896089129063
+        },
+        "spin_Nms": {
+          "relative": 6.723134531952779e-09,
+          "peak_abs": 0.01479622220808525,
+          "peak_time_s": 1.244,
+          "scale": 2200792.2253769906,
+          "ignoring_mass_loss": 6.723134531952779e-09
+        },
+        "angular_Nms": {
+          "relative": 5.514384679260623e-09,
+          "peak_abs": 0.015137804462702563,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745148.433266767,
+          "ignoring_mass_loss": 0.002536558584288929
+        },
+        "translation_J": {
+          "relative": 2.568241840574401e-10,
+          "peak_abs": 0.0003457262646406889,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346159.3031416598,
+          "ignoring_mass_loss": 0.0013198160694803212
+        },
+        "rotation_J": {
+          "relative": 9.16218239572251e-09,
+          "peak_abs": 0.0019095584284514189,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208417.4213059677,
+          "ignoring_mass_loss": 9.16218239572251e-09
+        },
+        "total_J": {
+          "relative": 1.1176490371027211e-09,
+          "peak_abs": 0.001737023238092661,
+          "peak_time_s": 1.024,
+          "scale": 1554175.9357620368,
+          "ignoring_mass_loss": 0.0011431658459958324
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 2.3092638912203256e-14,
+      "force_work_J": 55800696.38256505,
+      "torque_work_J": 166969.53923638014,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.921016544,
+      "balances": {
+        "linear_Ns": {
+          "relative": 6.353791866454279e-11,
+          "peak_abs": 0.0005851599414628726,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.717450038,
+          "ignoring_mass_loss": 6.353791866454279e-11
+        },
+        "spin_Nms": {
+          "relative": 6.546944093405732e-09,
+          "peak_abs": 0.04411638147143296,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.252527791,
+          "ignoring_mass_loss": 6.546944093405732e-09
+        },
+        "angular_Nms": {
+          "relative": 5.959229342554165e-09,
+          "peak_abs": 0.04270830407683598,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166749.527805707,
+          "ignoring_mass_loss": 5.959229342554165e-09
+        },
+        "translation_J": {
+          "relative": 8.345080213960318e-13,
+          "peak_abs": 4.6566128730773926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.38261161,
+          "ignoring_mass_loss": 8.345080213960318e-13
+        },
+        "rotation_J": {
+          "relative": 4.979616058809404e-09,
+          "peak_abs": 0.0008314441947732121,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.53840493585,
+          "ignoring_mass_loss": 4.979616058809404e-09
+        },
+        "total_J": {
+          "relative": 1.4024103046423388e-11,
+          "peak_abs": 0.0007848963141441345,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.921016544,
+          "ignoring_mass_loss": 1.4024103046423388e-11
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.7763568394002505e-15,
+      "force_work_J": 900052.2568987124,
+      "torque_work_J": 683460.7064763479,
+      "mass_energy_J": -776.5826895031184,
+      "kinetic_change_J": 1582736.4261813306,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.4783462634800547e-09,
+          "peak_abs": 0.001497662105836125,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 430567.2846778996,
+          "ignoring_mass_loss": 0.0011162276966337652
+        },
+        "spin_Nms": {
+          "relative": 6.485347716461458e-08,
+          "peak_abs": 0.2417208061413877,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3727183.4404166015,
+          "ignoring_mass_loss": 6.485347716461458e-08
+        },
+        "angular_Nms": {
+          "relative": 9.010512679449146e-08,
+          "peak_abs": 0.24067765013704645,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2671076.0941047827,
+          "ignoring_mass_loss": 0.001225689011007046
+        },
+        "translation_J": {
+          "relative": 4.105848150622498e-09,
+          "peak_abs": 0.003692289348691702,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 899275.6705169198,
+          "ignoring_mass_loss": 0.0008635687667896225
+        },
+        "rotation_J": {
+          "relative": 7.196911018600477e-08,
+          "peak_abs": 0.04918806243222207,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 683460.7556644109,
+          "ignoring_mass_loss": 7.196911018600477e-08
+        },
+        "total_J": {
+          "relative": 2.8745009243082485e-08,
+          "peak_abs": 0.04549577319994569,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1582736.4261813306,
+          "ignoring_mass_loss": 0.0004906295077848341
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.10702591327572e-15,
+      "force_work_J": 1304760.55446957,
+      "torque_work_J": 194486.84264863562,
+      "mass_energy_J": -1776.682334639192,
+      "kinetic_change_J": 1497470.7162697746,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.6290055241772695e-10,
+          "peak_abs": 0.00015641755272393897,
+          "peak_time_s": 1.178,
+          "scale": 431020.43158063345,
+          "ignoring_mass_loss": 0.0020419896089129063
+        },
+        "spin_Nms": {
+          "relative": 6.723134531952779e-09,
+          "peak_abs": 0.01479622220808525,
+          "peak_time_s": 1.244,
+          "scale": 2200792.2253769906,
+          "ignoring_mass_loss": 6.723134531952779e-09
+        },
+        "angular_Nms": {
+          "relative": 5.514384679260623e-09,
+          "peak_abs": 0.015137804462702563,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745148.433266767,
+          "ignoring_mass_loss": 0.002536558584288929
+        },
+        "translation_J": {
+          "relative": 2.568241840574401e-10,
+          "peak_abs": 0.0003457262646406889,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346159.3031416598,
+          "ignoring_mass_loss": 0.0013198160694803212
+        },
+        "rotation_J": {
+          "relative": 9.16218239572251e-09,
+          "peak_abs": 0.0019095584284514189,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208417.4213059677,
+          "ignoring_mass_loss": 9.16218239572251e-09
+        },
+        "total_J": {
+          "relative": 1.1176490371027211e-09,
+          "peak_abs": 0.001737023238092661,
+          "peak_time_s": 1.024,
+          "scale": 1554175.9357620368,
+          "ignoring_mass_loss": 0.0011431658459958324
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 2.3092638912203256e-14,
+      "force_work_J": 55800696.38256505,
+      "torque_work_J": 166969.53923638014,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.921016544,
+      "balances": {
+        "linear_Ns": {
+          "relative": 6.353791866454279e-11,
+          "peak_abs": 0.0005851599414628726,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.717450038,
+          "ignoring_mass_loss": 6.353791866454279e-11
+        },
+        "spin_Nms": {
+          "relative": 6.546944093405732e-09,
+          "peak_abs": 0.04411638147143296,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.252527791,
+          "ignoring_mass_loss": 6.546944093405732e-09
+        },
+        "angular_Nms": {
+          "relative": 5.959229342554165e-09,
+          "peak_abs": 0.04270830407683598,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166749.527805707,
+          "ignoring_mass_loss": 5.959229342554165e-09
+        },
+        "translation_J": {
+          "relative": 8.345080213960318e-13,
+          "peak_abs": 4.6566128730773926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.38261161,
+          "ignoring_mass_loss": 8.345080213960318e-13
+        },
+        "rotation_J": {
+          "relative": 4.979616058809404e-09,
+          "peak_abs": 0.0008314441947732121,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.53840493585,
+          "ignoring_mass_loss": 4.979616058809404e-09
+        },
+        "total_J": {
+          "relative": 1.4024103046423388e-11,
+          "peak_abs": 0.0007848963141441345,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.921016544,
+          "ignoring_mass_loss": 1.4024103046423388e-11
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.773159728050814e-15,
+      "force_work_J": 1203629.2531040898,
+      "torque_work_J": 443438.42448275705,
+      "mass_energy_J": -1219.2723929094725,
+      "kinetic_change_J": 1645848.4073195972,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.904985121756261e-10,
+          "peak_abs": 0.00044046674456570383,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 494629.3997612362,
+          "ignoring_mass_loss": 0.0013203817813877592
+        },
+        "spin_Nms": {
+          "relative": 8.952219849031684e-09,
+          "peak_abs": 0.02607197422550891,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2912347.40267566,
+          "ignoring_mass_loss": 8.952219849031684e-09
+        },
+        "angular_Nms": {
+          "relative": 9.685511626617345e-09,
+          "peak_abs": 0.025274085020126184,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2609473.4067190555,
+          "ignoring_mass_loss": 0.001853098475946019
+        },
+        "translation_J": {
+          "relative": 8.206027013958716e-10,
+          "peak_abs": 0.000986700877547264,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1202409.9797244808,
+          "ignoring_mass_loss": 0.0010140246672653563
+        },
+        "rotation_J": {
+          "relative": 7.01869608230839e-09,
+          "peak_abs": 0.0031123595545068383,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 443438.4275951167,
+          "ignoring_mass_loss": 7.01869608230839e-09
+        },
+        "total_J": {
+          "relative": 1.498653726545284e-09,
+          "peak_abs": 0.0024665568489581347,
+          "peak_time_s": 0.986,
+          "scale": 1645848.4073195972,
+          "ignoring_mass_loss": 0.0007408156558194841
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 4.218847493575595e-15,
+      "force_work_J": 997618.0255601289,
+      "torque_work_J": 366283.7094915777,
+      "mass_energy_J": -1178.3088284187234,
+      "kinetic_change_J": 1362723.4286644843,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.1845923384819605e-10,
+          "peak_abs": 0.0001571433133952144,
+          "peak_time_s": 1.212,
+          "scale": 375528.368558408,
+          "ignoring_mass_loss": 0.00178344328258192
+        },
+        "spin_Nms": {
+          "relative": 1.931877198702211e-08,
+          "peak_abs": 0.05865505862531937,
+          "peak_time_s": 1.35,
+          "scale": 3036169.1035394194,
+          "ignoring_mass_loss": 1.931877198702211e-08
+        },
+        "angular_Nms": {
+          "relative": 2.1056301952227958e-08,
+          "peak_abs": 0.0584173558785194,
+          "peak_time_s": 1.342,
+          "scale": 2774340.718092632,
+          "ignoring_mass_loss": 0.0018653155969992003
+        },
+        "translation_J": {
+          "relative": 3.237802272954913e-10,
+          "peak_abs": 0.00033241778146475554,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1026677.2132486687,
+          "ignoring_mass_loss": 0.001147691938254516
+        },
+        "rotation_J": {
+          "relative": 7.348055848316894e-09,
+          "peak_abs": 0.0027855660300701857,
+          "peak_time_s": 1.316,
+          "scale": 379088.8484752375,
+          "ignoring_mass_loss": 7.348055848316894e-09
+        },
+        "total_J": {
+          "relative": 1.790147835864437e-09,
+          "peak_abs": 0.0025164789985865355,
+          "peak_time_s": 1.224,
+          "scale": 1405738.0894306772,
+          "ignoring_mass_loss": 0.0008382118945788233
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 2.3092638912203256e-14,
+      "force_work_J": 55800696.38256505,
+      "torque_work_J": 166969.53923638014,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.921016544,
+      "balances": {
+        "linear_Ns": {
+          "relative": 6.353791866454279e-11,
+          "peak_abs": 0.0005851599414628726,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.717450038,
+          "ignoring_mass_loss": 6.353791866454279e-11
+        },
+        "spin_Nms": {
+          "relative": 6.546944093405732e-09,
+          "peak_abs": 0.04411638147143296,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.252527791,
+          "ignoring_mass_loss": 6.546944093405732e-09
+        },
+        "angular_Nms": {
+          "relative": 5.959229342554165e-09,
+          "peak_abs": 0.04270830407683598,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166749.527805707,
+          "ignoring_mass_loss": 5.959229342554165e-09
+        },
+        "translation_J": {
+          "relative": 8.345080213960318e-13,
+          "peak_abs": 4.6566128730773926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.38261161,
+          "ignoring_mass_loss": 8.345080213960318e-13
+        },
+        "rotation_J": {
+          "relative": 4.979616058809404e-09,
+          "peak_abs": 0.0008314441947732121,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.53840493585,
+          "ignoring_mass_loss": 4.979616058809404e-09
+        },
+        "total_J": {
+          "relative": 1.4024103046423388e-11,
+          "peak_abs": 0.0007848963141441345,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.921016544,
+          "ignoring_mass_loss": 1.4024103046423388e-11
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "free",
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79406,
+      "mass_end_kg": 79406.0,
+      "max_q_norm_drift": 3.552713678800501e-15,
+      "force_work_J": 0.0,
+      "torque_work_J": 0.0,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 2.801243681460619e-10,
+      "balances": {
+        "linear_Ns": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 39853.04669167489,
+          "ignoring_mass_loss": 0.0
+        },
+        "spin_Nms": {
+          "relative": 8.965124380797983e-10,
+          "peak_abs": 0.00020276273120958536,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 226168.34144975635,
+          "ignoring_mass_loss": 8.965124380797983e-10
+        },
+        "angular_Nms": {
+          "relative": 5.99059274130338e-10,
+          "peak_abs": 0.00020276900165642047,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 338479.0293928474,
+          "ignoring_mass_loss": 5.99059274130338e-10
+        },
+        "translation_J": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 10000.915111004324,
+          "ignoring_mass_loss": 0.0
+        },
+        "rotation_J": {
+          "relative": 1.0420329229948098e-13,
+          "peak_abs": 2.801243681460619e-10,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2688.248729617703,
+          "ignoring_mass_loss": 1.0420329229948098e-13
+        },
+        "total_J": {
+          "relative": 2.207587289946523e-14,
+          "peak_abs": 2.801243681460619e-10,
+          "peak_time_s": 1.3940000000000001,
+          "scale": 12689.163840622026,
+          "ignoring_mass_loss": 2.207587289946523e-14
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.995204332975845e-15,
+      "force_work_J": 1540125.4448172324,
+      "torque_work_J": 250292.08416412212,
+      "mass_energy_J": -1630.944933074014,
+      "kinetic_change_J": 1788786.5855827762,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.210868364739899e-10,
+          "peak_abs": 0.0001715047094714885,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 534138.0897294477,
+          "ignoring_mass_loss": 0.0014675146121485494
+        },
+        "spin_Nms": {
+          "relative": 4.522333288192542e-09,
+          "peak_abs": 0.012450330508734819,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2753076.7228593384,
+          "ignoring_mass_loss": 4.522333288192542e-09
+        },
+        "angular_Nms": {
+          "relative": 3.752934125416139e-09,
+          "peak_abs": 0.01240243421599774,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3304730.0596096963,
+          "ignoring_mass_loss": 0.001849888503656975
+        },
+        "translation_J": {
+          "relative": 3.262576595944466e-11,
+          "peak_abs": 5.019456148147583e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1538494.4998339654,
+          "ignoring_mass_loss": 0.0010600915267769916
+        },
+        "rotation_J": {
+          "relative": 6.331357587958876e-09,
+          "peak_abs": 0.0015846886963117868,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 250292.0857488108,
+          "ignoring_mass_loss": 6.331357587958876e-09
+        },
+        "total_J": {
+          "relative": 8.578422262506126e-10,
+          "peak_abs": 0.0015344966668635607,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1788786.5855827762,
+          "ignoring_mass_loss": 0.0009117596317660623
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 6.661338147750939e-15,
+      "force_work_J": 2239180.757094891,
+      "torque_work_J": 320286.2964846706,
+      "mass_energy_J": -2729.956927067885,
+      "kinetic_change_J": 2556737.099478183,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.4002216966146987e-10,
+          "peak_abs": 0.00024242870470173484,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550946.5690972954,
+          "ignoring_mass_loss": 0.0020002354761770786
+        },
+        "spin_Nms": {
+          "relative": 6.468922033695021e-09,
+          "peak_abs": 0.020846747233456878,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222599.8589674304,
+          "ignoring_mass_loss": 6.468922033695021e-09
+        },
+        "angular_Nms": {
+          "relative": 6.578015068248615e-09,
+          "peak_abs": 0.020687678312631862,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3144972.776436634,
+          "ignoring_mass_loss": 0.0027614224270376838
+        },
+        "translation_J": {
+          "relative": 1.6638205411924443e-11,
+          "peak_abs": 3.7210527807474136e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236450.8002050333,
+          "ignoring_mass_loss": 0.0012206648541556078
+        },
+        "rotation_J": {
+          "relative": 8.706208206257e-09,
+          "peak_abs": 0.002788479207083583,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.29927314987,
+          "ignoring_mass_loss": 8.706208206257e-09
+        },
+        "total_J": {
+          "relative": 1.1051936089311343e-09,
+          "peak_abs": 0.0028256895020604134,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556737.099478183,
+          "ignoring_mass_loss": 0.001067749242552761
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.0880185641326534e-14,
+      "force_work_J": 55546382.11170617,
+      "torque_work_J": 127653.200591322,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.31259532,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.350783669127167e-11,
+          "peak_abs": 0.00030789034680463856,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.120221514,
+          "ignoring_mass_loss": 3.350783669127167e-11
+        },
+        "spin_Nms": {
+          "relative": 6.162663794148522e-09,
+          "peak_abs": 0.01848047569412627,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4481032323,
+          "ignoring_mass_loss": 6.162663794148522e-09
+        },
+        "angular_Nms": {
+          "relative": 6.704136921425439e-09,
+          "peak_abs": 0.019757862463423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947114.997052009,
+          "ignoring_mass_loss": 6.704136921425439e-09
+        },
+        "translation_J": {
+          "relative": 9.34904214933915e-14,
+          "peak_abs": 5.193054676055908e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55546382.111701004,
+          "ignoring_mass_loss": 9.34904214933915e-14
+        },
+        "rotation_J": {
+          "relative": 2.37359177965033e-09,
+          "peak_abs": 0.0003029965882888064,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20089431842,
+          "ignoring_mass_loss": 2.37359177965033e-09
+        },
+        "total_J": {
+          "relative": 5.349388750584402e-12,
+          "peak_abs": 0.0002978220582008362,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.31259532,
+          "ignoring_mass_loss": 5.349388750584402e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 2.930988785010413e-14,
+      "force_work_J": 1163602.7483265079,
+      "torque_work_J": 35579.50111269066,
+      "mass_energy_J": -1089.0419379846496,
+      "kinetic_change_J": 1198093.2075277132,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.9895121284588993e-11,
+          "peak_abs": 2.346809174565785e-05,
+          "peak_time_s": 1.3900000000000001,
+          "scale": 470348.4256867894,
+          "ignoring_mass_loss": 0.0012690830727243826
+        },
+        "spin_Nms": {
+          "relative": 1.0168463500559653e-09,
+          "peak_abs": 0.001121166569517727,
+          "peak_time_s": 0.528,
+          "scale": 1102591.920063459,
+          "ignoring_mass_loss": 1.0168463500559653e-09
+        },
+        "angular_Nms": {
+          "relative": 3.5694295742516047e-10,
+          "peak_abs": 0.0011272024251082343,
+          "peak_time_s": 0.534,
+          "scale": 3157934.3468194706,
+          "ignoring_mass_loss": 0.0015077447112585565
+        },
+        "translation_J": {
+          "relative": 1.234939201902381e-12,
+          "peak_abs": 1.4356337487697601e-06,
+          "peak_time_s": 1.296,
+          "scale": 1162513.7063899308,
+          "ignoring_mass_loss": 0.0009367992227452889
+        },
+        "rotation_J": {
+          "relative": 1.0168078322536656e-09,
+          "peak_abs": 3.753246710402891e-05,
+          "peak_time_s": 0.72,
+          "scale": 36912.05546759163,
+          "ignoring_mass_loss": 1.0168078322536656e-09
+        },
+        "total_J": {
+          "relative": 3.2419436336192606e-11,
+          "peak_abs": 3.884150646626949e-05,
+          "peak_time_s": 0.72,
+          "scale": 1198093.2075277132,
+          "ignoring_mass_loss": 0.0009089792886239626
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 6.661338147750939e-15,
+      "force_work_J": 2239180.757094891,
+      "torque_work_J": 320286.2964846706,
+      "mass_energy_J": -2729.956927067885,
+      "kinetic_change_J": 2556737.099478183,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.4002216966146987e-10,
+          "peak_abs": 0.00024242870470173484,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550946.5690972954,
+          "ignoring_mass_loss": 0.0020002354761770786
+        },
+        "spin_Nms": {
+          "relative": 6.468922033695021e-09,
+          "peak_abs": 0.020846747233456878,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222599.8589674304,
+          "ignoring_mass_loss": 6.468922033695021e-09
+        },
+        "angular_Nms": {
+          "relative": 6.578015068248615e-09,
+          "peak_abs": 0.020687678312631862,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3144972.776436634,
+          "ignoring_mass_loss": 0.0027614224270376838
+        },
+        "translation_J": {
+          "relative": 1.6638205411924443e-11,
+          "peak_abs": 3.7210527807474136e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236450.8002050333,
+          "ignoring_mass_loss": 0.0012206648541556078
+        },
+        "rotation_J": {
+          "relative": 8.706208206257e-09,
+          "peak_abs": 0.002788479207083583,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.29927314987,
+          "ignoring_mass_loss": 8.706208206257e-09
+        },
+        "total_J": {
+          "relative": 1.1051936089311343e-09,
+          "peak_abs": 0.0028256895020604134,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556737.099478183,
+          "ignoring_mass_loss": 0.001067749242552761
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.0880185641326534e-14,
+      "force_work_J": 55546382.11170617,
+      "torque_work_J": 127653.200591322,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.31259532,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.350783669127167e-11,
+          "peak_abs": 0.00030789034680463856,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.120221514,
+          "ignoring_mass_loss": 3.350783669127167e-11
+        },
+        "spin_Nms": {
+          "relative": 6.162663794148522e-09,
+          "peak_abs": 0.01848047569412627,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4481032323,
+          "ignoring_mass_loss": 6.162663794148522e-09
+        },
+        "angular_Nms": {
+          "relative": 6.704136921425439e-09,
+          "peak_abs": 0.019757862463423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947114.997052009,
+          "ignoring_mass_loss": 6.704136921425439e-09
+        },
+        "translation_J": {
+          "relative": 9.34904214933915e-14,
+          "peak_abs": 5.193054676055908e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55546382.111701004,
+          "ignoring_mass_loss": 9.34904214933915e-14
+        },
+        "rotation_J": {
+          "relative": 2.37359177965033e-09,
+          "peak_abs": 0.0003029965882888064,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20089431842,
+          "ignoring_mass_loss": 2.37359177965033e-09
+        },
+        "total_J": {
+          "relative": 5.349388750584402e-12,
+          "peak_abs": 0.0002978220582008362,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.31259532,
+          "ignoring_mass_loss": 5.349388750584402e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 3.552713678800501e-15,
+      "force_work_J": 1191892.7367885467,
+      "torque_work_J": 449939.61227806436,
+      "mass_energy_J": -1074.7418594361131,
+      "kinetic_change_J": 1640757.6379288165,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.667764232589436e-09,
+          "peak_abs": 0.0007899231747927227,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 473641.9928890411,
+          "ignoring_mass_loss": 0.0012449039757125744
+        },
+        "spin_Nms": {
+          "relative": 4.5359388912394245e-08,
+          "peak_abs": 0.1641287105330324,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3618406.5629725666,
+          "ignoring_mass_loss": 4.5359388912394245e-08
+        },
+        "angular_Nms": {
+          "relative": 5.0558697046227414e-08,
+          "peak_abs": 0.16393746710877358,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3242517.6416014116,
+          "ignoring_mass_loss": 0.0013696615277986957
+        },
+        "translation_J": {
+          "relative": 3.7360659008550346e-11,
+          "peak_abs": 4.4489745050668716e-05,
+          "peak_time_s": 1.1420000000000001,
+          "scale": 1190817.9949525732,
+          "ignoring_mass_loss": 0.0009025240133497437
+        },
+        "rotation_J": {
+          "relative": 6.822732686913902e-08,
+          "peak_abs": 0.030698179092723876,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 449939.64297624346,
+          "ignoring_mass_loss": 6.822732686913902e-08
+        },
+        "total_J": {
+          "relative": 1.87240594002256e-08,
+          "peak_abs": 0.03072164347395301,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1640757.6379288165,
+          "ignoring_mass_loss": 0.000655009071999201
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 6.661338147750939e-15,
+      "force_work_J": 2239180.757094891,
+      "torque_work_J": 320286.2964846706,
+      "mass_energy_J": -2729.956927067885,
+      "kinetic_change_J": 2556737.099478183,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.4002216966146987e-10,
+          "peak_abs": 0.00024242870470173484,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550946.5690972954,
+          "ignoring_mass_loss": 0.0020002354761770786
+        },
+        "spin_Nms": {
+          "relative": 6.468922033695021e-09,
+          "peak_abs": 0.020846747233456878,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222599.8589674304,
+          "ignoring_mass_loss": 6.468922033695021e-09
+        },
+        "angular_Nms": {
+          "relative": 6.578015068248615e-09,
+          "peak_abs": 0.020687678312631862,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3144972.776436634,
+          "ignoring_mass_loss": 0.0027614224270376838
+        },
+        "translation_J": {
+          "relative": 1.6638205411924443e-11,
+          "peak_abs": 3.7210527807474136e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236450.8002050333,
+          "ignoring_mass_loss": 0.0012206648541556078
+        },
+        "rotation_J": {
+          "relative": 8.706208206257e-09,
+          "peak_abs": 0.002788479207083583,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.29927314987,
+          "ignoring_mass_loss": 8.706208206257e-09
+        },
+        "total_J": {
+          "relative": 1.1051936089311343e-09,
+          "peak_abs": 0.0028256895020604134,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556737.099478183,
+          "ignoring_mass_loss": 0.001067749242552761
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.0880185641326534e-14,
+      "force_work_J": 55546382.11170617,
+      "torque_work_J": 127653.200591322,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.31259532,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.350783669127167e-11,
+          "peak_abs": 0.00030789034680463856,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.120221514,
+          "ignoring_mass_loss": 3.350783669127167e-11
+        },
+        "spin_Nms": {
+          "relative": 6.162663794148522e-09,
+          "peak_abs": 0.01848047569412627,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4481032323,
+          "ignoring_mass_loss": 6.162663794148522e-09
+        },
+        "angular_Nms": {
+          "relative": 6.704136921425439e-09,
+          "peak_abs": 0.019757862463423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947114.997052009,
+          "ignoring_mass_loss": 6.704136921425439e-09
+        },
+        "translation_J": {
+          "relative": 9.34904214933915e-14,
+          "peak_abs": 5.193054676055908e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55546382.111701004,
+          "ignoring_mass_loss": 9.34904214933915e-14
+        },
+        "rotation_J": {
+          "relative": 2.37359177965033e-09,
+          "peak_abs": 0.0003029965882888064,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20089431842,
+          "ignoring_mass_loss": 2.37359177965033e-09
+        },
+        "total_J": {
+          "relative": 5.349388750584402e-12,
+          "peak_abs": 0.0002978220582008362,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.31259532,
+          "ignoring_mass_loss": 5.349388750584402e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "left",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.995204332975845e-15,
+      "force_work_J": 1540125.4448172324,
+      "torque_work_J": 250292.08416412212,
+      "mass_energy_J": -1630.944933074014,
+      "kinetic_change_J": 1788786.5855827762,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.210868364739899e-10,
+          "peak_abs": 0.0001715047094714885,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 534138.0897294477,
+          "ignoring_mass_loss": 0.0014675146121485494
+        },
+        "spin_Nms": {
+          "relative": 4.522333288192542e-09,
+          "peak_abs": 0.012450330508734819,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2753076.7228593384,
+          "ignoring_mass_loss": 4.522333288192542e-09
+        },
+        "angular_Nms": {
+          "relative": 3.752934125416139e-09,
+          "peak_abs": 0.01240243421599774,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3304730.0596096963,
+          "ignoring_mass_loss": 0.001849888503656975
+        },
+        "translation_J": {
+          "relative": 3.262576595944466e-11,
+          "peak_abs": 5.019456148147583e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1538494.4998339654,
+          "ignoring_mass_loss": 0.0010600915267769916
+        },
+        "rotation_J": {
+          "relative": 6.331357587958876e-09,
+          "peak_abs": 0.0015846886963117868,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 250292.0857488108,
+          "ignoring_mass_loss": 6.331357587958876e-09
+        },
+        "total_J": {
+          "relative": 8.578422262506126e-10,
+          "peak_abs": 0.0015344966668635607,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1788786.5855827762,
+          "ignoring_mass_loss": 0.0009117596317660623
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "right",
+      "dt_s": 0.002,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 8.43769498715119e-15,
+      "force_work_J": 1767448.960350334,
+      "torque_work_J": 520132.8408919262,
+      "mass_energy_J": -1899.4305802425324,
+      "kinetic_change_J": 2285682.3744151853,
+      "balances": {
+        "linear_Ns": {
+          "relative": 5.444005777486483e-10,
+          "peak_abs": 0.00026481947839492503,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 486442.3169609367,
+          "ignoring_mass_loss": 0.0017715515065666314
+        },
+        "spin_Nms": {
+          "relative": 1.705540214328225e-08,
+          "peak_abs": 0.06895261777362578,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 4042860.859823508,
+          "ignoring_mass_loss": 1.705540214328225e-08
+        },
+        "angular_Nms": {
+          "relative": 2.151790007882347e-08,
+          "peak_abs": 0.06894944178774182,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3204283.0171703147,
+          "ignoring_mass_loss": 0.002078375651590523
+        },
+        "translation_J": {
+          "relative": 2.5966831672017206e-10,
+          "peak_abs": 0.0004584572743624449,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1765549.5293116372,
+          "ignoring_mass_loss": 0.0010758299368924375
+        },
+        "rotation_J": {
+          "relative": 8.097205478929973e-09,
+          "peak_abs": 0.0042116225231438875,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 520132.84510354843,
+          "ignoring_mass_loss": 8.097205478929973e-09
+        },
+        "total_J": {
+          "relative": 1.6420351658340877e-09,
+          "peak_abs": 0.0037531708367168903,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2285682.3744151853,
+          "ignoring_mass_loss": 0.0008310108387493147
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "ship",
+      "dt_s": 0.002,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.0880185641326534e-14,
+      "force_work_J": 55546382.11170617,
+      "torque_work_J": 127653.200591322,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.31259532,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.350783669127167e-11,
+          "peak_abs": 0.00030789034680463856,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.120221514,
+          "ignoring_mass_loss": 3.350783669127167e-11
+        },
+        "spin_Nms": {
+          "relative": 6.162663794148522e-09,
+          "peak_abs": 0.01848047569412627,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4481032323,
+          "ignoring_mass_loss": 6.162663794148522e-09
+        },
+        "angular_Nms": {
+          "relative": 6.704136921425439e-09,
+          "peak_abs": 0.019757862463423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947114.997052009,
+          "ignoring_mass_loss": 6.704136921425439e-09
+        },
+        "translation_J": {
+          "relative": 9.34904214933915e-14,
+          "peak_abs": 5.193054676055908e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55546382.111701004,
+          "ignoring_mass_loss": 9.34904214933915e-14
+        },
+        "rotation_J": {
+          "relative": 2.37359177965033e-09,
+          "peak_abs": 0.0003029965882888064,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20089431842,
+          "ignoring_mass_loss": 2.37359177965033e-09
+        },
+        "total_J": {
+          "relative": 5.349388750584402e-12,
+          "peak_abs": 0.0002978220582008362,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.31259532,
+          "ignoring_mass_loss": 5.349388750584402e-12
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "free",
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79406,
+      "mass_end_kg": 79406.0,
+      "max_q_norm_drift": 1.7430501486614958e-14,
+      "force_work_J": 0.0,
+      "torque_work_J": 0.0,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 3.055902197957039e-10,
+      "balances": {
+        "linear_Ns": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 62405.65566214095,
+          "ignoring_mass_loss": 0.0
+        },
+        "spin_Nms": {
+          "relative": 2.248809937050744e-10,
+          "peak_abs": 0.00015548418443663814,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 691406.5162863502,
+          "ignoring_mass_loss": 2.248809937050744e-10
+        },
+        "angular_Nms": {
+          "relative": 1.409206290186962e-10,
+          "peak_abs": 0.00015549391622021513,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1103414.8605708072,
+          "ignoring_mass_loss": 1.409206290186962e-10
+        },
+        "translation_J": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 24522.491112898926,
+          "ignoring_mass_loss": 0.0
+        },
+        "rotation_J": {
+          "relative": 1.703938028105004e-14,
+          "peak_abs": 3.055902197957039e-10,
+          "peak_time_s": 1.387,
+          "scale": 17934.35058994247,
+          "ignoring_mass_loss": 1.703938028105004e-14
+        },
+        "total_J": {
+          "relative": 7.197667267258187e-15,
+          "peak_abs": 3.055902197957039e-10,
+          "peak_time_s": 1.383,
+          "scale": 42456.8417028414,
+          "ignoring_mass_loss": 7.197667267258187e-15
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.706546346573305e-14,
+      "force_work_J": 1203650.3834316195,
+      "torque_work_J": 443438.3439674618,
+      "mass_energy_J": -1219.2605986217443,
+      "kinetic_change_J": 1645869.4673320702,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.2242677737293812e-10,
+          "peak_abs": 0.00011001902070082722,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 494630.2868757601,
+          "ignoring_mass_loss": 0.0013203726879636364
+        },
+        "spin_Nms": {
+          "relative": 2.238007873627672e-09,
+          "peak_abs": 0.006517856884300907,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2912347.611063523,
+          "ignoring_mass_loss": 2.238007873627672e-09
+        },
+        "angular_Nms": {
+          "relative": 2.421385255675293e-09,
+          "peak_abs": 0.006318490786277416,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2609452.903650093,
+          "ignoring_mass_loss": 0.0018529885208500392
+        },
+        "translation_J": {
+          "relative": 2.0497066820782558e-10,
+          "peak_abs": 0.00024646311067044735,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1202431.1225865323,
+          "ignoring_mass_loss": 0.0010139964129203534
+        },
+        "rotation_J": {
+          "relative": 1.7546431731196642e-09,
+          "peak_abs": 0.0007780760643072426,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 443438.34474553814,
+          "ignoring_mass_loss": 1.7546431731196642e-09
+        },
+        "total_J": {
+          "relative": 3.747054266548914e-10,
+          "peak_abs": 0.0006167162209749222,
+          "peak_time_s": 0.986,
+          "scale": 1645869.4673320702,
+          "ignoring_mass_loss": 0.0007407999791085239
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.084821452783217e-14,
+      "force_work_J": 1304762.3564595853,
+      "torque_work_J": 194488.73685607364,
+      "mass_energy_J": -1776.6238557068923,
+      "kinetic_change_J": 1497474.4698315978,
+      "balances": {
+        "linear_Ns": {
+          "relative": 9.062810710057511e-11,
+          "peak_abs": 3.906265271191895e-05,
+          "peak_time_s": 1.178,
+          "scale": 431021.39018052013,
+          "ignoring_mass_loss": 0.0020419421839827498
+        },
+        "spin_Nms": {
+          "relative": 1.6808970973484096e-09,
+          "peak_abs": 0.0036993145914499706,
+          "peak_time_s": 1.244,
+          "scale": 2200797.774763003,
+          "ignoring_mass_loss": 1.6808970973484096e-09
+        },
+        "angular_Nms": {
+          "relative": 1.3786440070021907e-09,
+          "peak_abs": 0.0037846826312967654,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745221.1100720735,
+          "ignoring_mass_loss": 0.0025363765543096432
+        },
+        "translation_J": {
+          "relative": 6.415122477525753e-11,
+          "peak_abs": 8.63571185618639e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346149.1789813957,
+          "ignoring_mass_loss": 0.0013197823612747417
+        },
+        "rotation_J": {
+          "relative": 2.2906159088054435e-09,
+          "peak_abs": 0.00047740613808855414,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208418.24081171316,
+          "ignoring_mass_loss": 2.2906159088054435e-09
+        },
+        "total_J": {
+          "relative": 2.794619449647323e-10,
+          "peak_abs": 0.0004343304317444563,
+          "peak_time_s": 1.024,
+          "scale": 1554166.6390365537,
+          "ignoring_mass_loss": 0.001143135774143442
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 7.793765632868599e-14,
+      "force_work_J": 55800696.326433465,
+      "torque_work_J": 166969.5425887073,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.86882584,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.5874900773112967e-11,
+          "peak_abs": 0.0001462017673492423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.712815037,
+          "ignoring_mass_loss": 1.5874900773112967e-11
+        },
+        "spin_Nms": {
+          "relative": 1.6370448634198954e-09,
+          "peak_abs": 0.011031176500089074,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.266532021,
+          "ignoring_mass_loss": 1.6370448634198954e-09
+        },
+        "angular_Nms": {
+          "relative": 1.4901084223908265e-09,
+          "peak_abs": 0.0106792357634632,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166750.823627143,
+          "ignoring_mass_loss": 1.4901084223908265e-09
+        },
+        "translation_J": {
+          "relative": 2.0882728748433946e-13,
+          "peak_abs": 1.1652708053588867e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.32644506,
+          "ignoring_mass_loss": 2.0882728748433946e-13
+        },
+        "rotation_J": {
+          "relative": 1.2452905526872365e-09,
+          "peak_abs": 0.00020792559371329844,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.54238078155,
+          "ignoring_mass_loss": 1.2452905526872365e-09
+        },
+        "total_J": {
+          "relative": 3.5077896439182266e-12,
+          "peak_abs": 0.00019632279872894287,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.86882584,
+          "ignoring_mass_loss": 3.5077896439182266e-12
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 6.52811138479592e-14,
+      "force_work_J": 830995.1667738208,
+      "torque_work_J": 113755.67465238737,
+      "mass_energy_J": -788.5422224299309,
+      "kinetic_change_J": 943962.2991806808,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.676105795246856e-11,
+          "peak_abs": 1.98222400501642e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 423904.8669581644,
+          "ignoring_mass_loss": 0.0011438985269331707
+        },
+        "spin_Nms": {
+          "relative": 8.529373949876252e-10,
+          "peak_abs": 0.0010482977083980482,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1229044.14152607,
+          "ignoring_mass_loss": 8.529373949876252e-10
+        },
+        "angular_Nms": {
+          "relative": 4.2557157451874125e-10,
+          "peak_abs": 0.001074814575041975,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2525578.867097578,
+          "ignoring_mass_loss": 0.0014839549465046294
+        },
+        "translation_J": {
+          "relative": 4.294403837230107e-11,
+          "peak_abs": 3.565242514014244e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 830206.624515739,
+          "ignoring_mass_loss": 0.0009498144616002476
+        },
+        "rotation_J": {
+          "relative": 2.0970560006508923e-10,
+          "peak_abs": 2.3855202016420662e-05,
+          "peak_time_s": 0.516,
+          "scale": 113755.67466494167,
+          "ignoring_mass_loss": 2.0970560006508923e-10
+        },
+        "total_J": {
+          "relative": 2.559999940479486e-11,
+          "peak_abs": 2.4165434297174215e-05,
+          "peak_time_s": 0.514,
+          "scale": 943962.2991806808,
+          "ignoring_mass_loss": 0.0008353535371195437
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.084821452783217e-14,
+      "force_work_J": 1304762.3564595853,
+      "torque_work_J": 194488.73685607364,
+      "mass_energy_J": -1776.6238557068923,
+      "kinetic_change_J": 1497474.4698315978,
+      "balances": {
+        "linear_Ns": {
+          "relative": 9.062810710057511e-11,
+          "peak_abs": 3.906265271191895e-05,
+          "peak_time_s": 1.178,
+          "scale": 431021.39018052013,
+          "ignoring_mass_loss": 0.0020419421839827498
+        },
+        "spin_Nms": {
+          "relative": 1.6808970973484096e-09,
+          "peak_abs": 0.0036993145914499706,
+          "peak_time_s": 1.244,
+          "scale": 2200797.774763003,
+          "ignoring_mass_loss": 1.6808970973484096e-09
+        },
+        "angular_Nms": {
+          "relative": 1.3786440070021907e-09,
+          "peak_abs": 0.0037846826312967654,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745221.1100720735,
+          "ignoring_mass_loss": 0.0025363765543096432
+        },
+        "translation_J": {
+          "relative": 6.415122477525753e-11,
+          "peak_abs": 8.63571185618639e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346149.1789813957,
+          "ignoring_mass_loss": 0.0013197823612747417
+        },
+        "rotation_J": {
+          "relative": 2.2906159088054435e-09,
+          "peak_abs": 0.00047740613808855414,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208418.24081171316,
+          "ignoring_mass_loss": 2.2906159088054435e-09
+        },
+        "total_J": {
+          "relative": 2.794619449647323e-10,
+          "peak_abs": 0.0004343304317444563,
+          "peak_time_s": 1.024,
+          "scale": 1554166.6390365537,
+          "ignoring_mass_loss": 0.001143135774143442
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 7.793765632868599e-14,
+      "force_work_J": 55800696.326433465,
+      "torque_work_J": 166969.5425887073,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.86882584,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.5874900773112967e-11,
+          "peak_abs": 0.0001462017673492423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.712815037,
+          "ignoring_mass_loss": 1.5874900773112967e-11
+        },
+        "spin_Nms": {
+          "relative": 1.6370448634198954e-09,
+          "peak_abs": 0.011031176500089074,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.266532021,
+          "ignoring_mass_loss": 1.6370448634198954e-09
+        },
+        "angular_Nms": {
+          "relative": 1.4901084223908265e-09,
+          "peak_abs": 0.0106792357634632,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166750.823627143,
+          "ignoring_mass_loss": 1.4901084223908265e-09
+        },
+        "translation_J": {
+          "relative": 2.0882728748433946e-13,
+          "peak_abs": 1.1652708053588867e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.32644506,
+          "ignoring_mass_loss": 2.0882728748433946e-13
+        },
+        "rotation_J": {
+          "relative": 1.2452905526872365e-09,
+          "peak_abs": 0.00020792559371329844,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.54238078155,
+          "ignoring_mass_loss": 1.2452905526872365e-09
+        },
+        "total_J": {
+          "relative": 3.5077896439182266e-12,
+          "peak_abs": 0.00019632279872894287,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.86882584,
+          "ignoring_mass_loss": 3.5077896439182266e-12
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.7763568394002505e-14,
+      "force_work_J": 900119.6009983566,
+      "torque_work_J": 683461.7093689151,
+      "mass_energy_J": -776.629308987482,
+      "kinetic_change_J": 1582804.6924355833,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.68825711566076e-10,
+          "peak_abs": 0.00037409621057121696,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 430576.8183320691,
+          "ignoring_mass_loss": 0.0011162462746545036
+        },
+        "spin_Nms": {
+          "relative": 1.6219029776250345e-08,
+          "peak_abs": 0.06045135460549258,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3727186.856393345,
+          "ignoring_mass_loss": 1.6219029776250345e-08
+        },
+        "angular_Nms": {
+          "relative": 2.253355714354157e-08,
+          "peak_abs": 0.060190850414649666,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2671165.055353952,
+          "ignoring_mass_loss": 0.0012255717716677273
+        },
+        "translation_J": {
+          "relative": 1.0254717323916304e-09,
+          "peak_abs": 0.0009222507942467928,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 899342.9707671189,
+          "ignoring_mass_loss": 0.0008635529008211076
+        },
+        "rotation_J": {
+          "relative": 1.79959585805869e-08,
+          "peak_abs": 0.012299548834562302,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 683461.7216684647,
+          "ignoring_mass_loss": 1.79959585805869e-08
+        },
+        "total_J": {
+          "relative": 7.188062447635885e-09,
+          "peak_abs": 0.011377298971638083,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1582804.6924355833,
+          "ignoring_mass_loss": 0.0004906593570449968
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.084821452783217e-14,
+      "force_work_J": 1304762.3564595853,
+      "torque_work_J": 194488.73685607364,
+      "mass_energy_J": -1776.6238557068923,
+      "kinetic_change_J": 1497474.4698315978,
+      "balances": {
+        "linear_Ns": {
+          "relative": 9.062810710057511e-11,
+          "peak_abs": 3.906265271191895e-05,
+          "peak_time_s": 1.178,
+          "scale": 431021.39018052013,
+          "ignoring_mass_loss": 0.0020419421839827498
+        },
+        "spin_Nms": {
+          "relative": 1.6808970973484096e-09,
+          "peak_abs": 0.0036993145914499706,
+          "peak_time_s": 1.244,
+          "scale": 2200797.774763003,
+          "ignoring_mass_loss": 1.6808970973484096e-09
+        },
+        "angular_Nms": {
+          "relative": 1.3786440070021907e-09,
+          "peak_abs": 0.0037846826312967654,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745221.1100720735,
+          "ignoring_mass_loss": 0.0025363765543096432
+        },
+        "translation_J": {
+          "relative": 6.415122477525753e-11,
+          "peak_abs": 8.63571185618639e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346149.1789813957,
+          "ignoring_mass_loss": 0.0013197823612747417
+        },
+        "rotation_J": {
+          "relative": 2.2906159088054435e-09,
+          "peak_abs": 0.00047740613808855414,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208418.24081171316,
+          "ignoring_mass_loss": 2.2906159088054435e-09
+        },
+        "total_J": {
+          "relative": 2.794619449647323e-10,
+          "peak_abs": 0.0004343304317444563,
+          "peak_time_s": 1.024,
+          "scale": 1554166.6390365537,
+          "ignoring_mass_loss": 0.001143135774143442
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 7.793765632868599e-14,
+      "force_work_J": 55800696.326433465,
+      "torque_work_J": 166969.5425887073,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.86882584,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.5874900773112967e-11,
+          "peak_abs": 0.0001462017673492423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.712815037,
+          "ignoring_mass_loss": 1.5874900773112967e-11
+        },
+        "spin_Nms": {
+          "relative": 1.6370448634198954e-09,
+          "peak_abs": 0.011031176500089074,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.266532021,
+          "ignoring_mass_loss": 1.6370448634198954e-09
+        },
+        "angular_Nms": {
+          "relative": 1.4901084223908265e-09,
+          "peak_abs": 0.0106792357634632,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166750.823627143,
+          "ignoring_mass_loss": 1.4901084223908265e-09
+        },
+        "translation_J": {
+          "relative": 2.0882728748433946e-13,
+          "peak_abs": 1.1652708053588867e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.32644506,
+          "ignoring_mass_loss": 2.0882728748433946e-13
+        },
+        "rotation_J": {
+          "relative": 1.2452905526872365e-09,
+          "peak_abs": 0.00020792559371329844,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.54238078155,
+          "ignoring_mass_loss": 1.2452905526872365e-09
+        },
+        "total_J": {
+          "relative": 3.5077896439182266e-12,
+          "peak_abs": 0.00019632279872894287,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.86882584,
+          "ignoring_mass_loss": 3.5077896439182266e-12
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 5.706546346573305e-14,
+      "force_work_J": 1203650.3834316195,
+      "torque_work_J": 443438.3439674618,
+      "mass_energy_J": -1219.2605986217443,
+      "kinetic_change_J": 1645869.4673320702,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.2242677737293812e-10,
+          "peak_abs": 0.00011001902070082722,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 494630.2868757601,
+          "ignoring_mass_loss": 0.0013203726879636364
+        },
+        "spin_Nms": {
+          "relative": 2.238007873627672e-09,
+          "peak_abs": 0.006517856884300907,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2912347.611063523,
+          "ignoring_mass_loss": 2.238007873627672e-09
+        },
+        "angular_Nms": {
+          "relative": 2.421385255675293e-09,
+          "peak_abs": 0.006318490786277416,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2609452.903650093,
+          "ignoring_mass_loss": 0.0018529885208500392
+        },
+        "translation_J": {
+          "relative": 2.0497066820782558e-10,
+          "peak_abs": 0.00024646311067044735,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1202431.1225865323,
+          "ignoring_mass_loss": 0.0010139964129203534
+        },
+        "rotation_J": {
+          "relative": 1.7546431731196642e-09,
+          "peak_abs": 0.0007780760643072426,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 443438.34474553814,
+          "ignoring_mass_loss": 1.7546431731196642e-09
+        },
+        "total_J": {
+          "relative": 3.747054266548914e-10,
+          "peak_abs": 0.0006167162209749222,
+          "peak_time_s": 0.986,
+          "scale": 1645869.4673320702,
+          "ignoring_mass_loss": 0.0007407999791085239
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 6.683542608243442e-14,
+      "force_work_J": 997665.2695483412,
+      "torque_work_J": 366286.3045915009,
+      "mass_energy_J": -1178.3139934369397,
+      "kinetic_change_J": 1362773.2607569222,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.0449087411730931e-10,
+          "peak_abs": 3.924043873864627e-05,
+          "peak_time_s": 1.212,
+          "scale": 375539.3862873805,
+          "ignoring_mass_loss": 0.0017833840480363798
+        },
+        "spin_Nms": {
+          "relative": 4.832381727420571e-09,
+          "peak_abs": 0.014671956740546218,
+          "peak_time_s": 1.35,
+          "scale": 3036175.030894717,
+          "ignoring_mass_loss": 4.832381727420571e-09
+        },
+        "angular_Nms": {
+          "relative": 5.2667066699783284e-09,
+          "peak_abs": 0.0146125774534094,
+          "peak_time_s": 1.341,
+          "scale": 2774518.9487588317,
+          "ignoring_mass_loss": 0.0018651285318656255
+        },
+        "translation_J": {
+          "relative": 8.086602886955451e-11,
+          "peak_abs": 8.302624337375164e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1026713.498046031,
+          "ignoring_mass_loss": 0.0011476561657226781
+        },
+        "rotation_J": {
+          "relative": 1.837375160795922e-09,
+          "peak_abs": 0.0006965309730730951,
+          "peak_time_s": 1.316,
+          "scale": 379090.2304194473,
+          "ignoring_mass_loss": 1.837375160795922e-09
+        },
+        "total_J": {
+          "relative": 4.476807416708816e-10,
+          "peak_abs": 0.0006293386686593294,
+          "peak_time_s": 1.224,
+          "scale": 1405775.6121258305,
+          "ignoring_mass_loss": 0.0008381944975815796
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 7.793765632868599e-14,
+      "force_work_J": 55800696.326433465,
+      "torque_work_J": 166969.5425887073,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.86882584,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.5874900773112967e-11,
+          "peak_abs": 0.0001462017673492423,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.712815037,
+          "ignoring_mass_loss": 1.5874900773112967e-11
+        },
+        "spin_Nms": {
+          "relative": 1.6370448634198954e-09,
+          "peak_abs": 0.011031176500089074,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.266532021,
+          "ignoring_mass_loss": 1.6370448634198954e-09
+        },
+        "angular_Nms": {
+          "relative": 1.4901084223908265e-09,
+          "peak_abs": 0.0106792357634632,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166750.823627143,
+          "ignoring_mass_loss": 1.4901084223908265e-09
+        },
+        "translation_J": {
+          "relative": 2.0882728748433946e-13,
+          "peak_abs": 1.1652708053588867e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55800696.32644506,
+          "ignoring_mass_loss": 2.0882728748433946e-13
+        },
+        "rotation_J": {
+          "relative": 1.2452905526872365e-09,
+          "peak_abs": 0.00020792559371329844,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.54238078155,
+          "ignoring_mass_loss": 1.2452905526872365e-09
+        },
+        "total_J": {
+          "relative": 3.5077896439182266e-12,
+          "peak_abs": 0.00019632279872894287,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.86882584,
+          "ignoring_mass_loss": 3.5077896439182266e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "free",
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79406,
+      "mass_end_kg": 79406.0,
+      "max_q_norm_drift": 7.738254481637341e-14,
+      "force_work_J": 0.0,
+      "torque_work_J": 0.0,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 3.2741809263825417e-11,
+      "balances": {
+        "linear_Ns": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 39853.04669167489,
+          "ignoring_mass_loss": 0.0
+        },
+        "spin_Nms": {
+          "relative": 2.2412828766280745e-10,
+          "peak_abs": 5.069072309267105e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 226168.34144975635,
+          "ignoring_mass_loss": 2.2412828766280745e-10
+        },
+        "angular_Nms": {
+          "relative": 1.4978563709166603e-10,
+          "peak_abs": 5.069929705977639e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 338479.0293928474,
+          "ignoring_mass_loss": 1.4978563709166603e-10
+        },
+        "translation_J": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 10000.915111004324,
+          "ignoring_mass_loss": 0.0
+        },
+        "rotation_J": {
+          "relative": 1.2348766782243688e-14,
+          "peak_abs": 3.319655661471188e-11,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2688.248729617703,
+          "ignoring_mass_loss": 1.2348766782243688e-14
+        },
+        "total_J": {
+          "relative": 2.5802968324050266e-15,
+          "peak_abs": 3.2741809263825417e-11,
+          "peak_time_s": 1.34,
+          "scale": 12689.163840622026,
+          "ignoring_mass_loss": 2.5802968324050266e-15
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 4.75175454539567e-14,
+      "force_work_J": 1540131.4517883542,
+      "torque_work_J": 250292.94016146832,
+      "mass_energy_J": -1630.9188344087465,
+      "kinetic_change_J": 1788793.4734990706,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.018987387008029e-11,
+          "peak_abs": 4.283248018563071e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 534138.2660736666,
+          "ignoring_mass_loss": 0.001467498368525021
+        },
+        "spin_Nms": {
+          "relative": 1.1304437600731553e-09,
+          "peak_abs": 0.0031122033283457933,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2753081.0804284425,
+          "ignoring_mass_loss": 1.1304437600731553e-09
+        },
+        "angular_Nms": {
+          "relative": 9.38094365551391e-10,
+          "peak_abs": 0.0031001692264904456,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3304751.9954650137,
+          "ignoring_mass_loss": 0.0018497992703736333
+        },
+        "translation_J": {
+          "relative": 8.120996861708217e-12,
+          "peak_abs": 1.2494157999753952e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1538500.5329414522,
+          "ignoring_mass_loss": 0.0010600703815058538
+        },
+        "rotation_J": {
+          "relative": 1.5827464040139787e-09,
+          "peak_abs": 0.00039615025161765516,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 250292.94055761845,
+          "ignoring_mass_loss": 1.5827464040139787e-09
+        },
+        "total_J": {
+          "relative": 2.144772699190653e-10,
+          "peak_abs": 0.00038365554064512253,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1788793.4734990706,
+          "ignoring_mass_loss": 0.0009117421742257109
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 3.907985046680551e-14,
+      "force_work_J": 2239172.9819971425,
+      "torque_work_J": 320286.72522272525,
+      "mass_energy_J": -2729.8971633796477,
+      "kinetic_change_J": 2556729.8107630056,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.0989834765716765e-10,
+          "peak_abs": 6.054807086492041e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550946.1439202214,
+          "ignoring_mass_loss": 0.0020002118387994266
+        },
+        "spin_Nms": {
+          "relative": 1.6173080690242898e-09,
+          "peak_abs": 0.005211939828202397,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222601.7590740905,
+          "ignoring_mass_loss": 1.6173080690242898e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6445348048387504e-09,
+          "peak_abs": 0.005172088558163565,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3145016.1729296437,
+          "ignoring_mass_loss": 0.002761294940418157
+        },
+        "translation_J": {
+          "relative": 4.1949102210428104e-12,
+          "peak_abs": 9.381677955389023e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236443.084843145,
+          "ignoring_mass_loss": 0.001220642355069807
+        },
+        "rotation_J": {
+          "relative": 2.1765969488231205e-09,
+          "peak_abs": 0.000697135110385716,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.72591986076,
+          "ignoring_mass_loss": 2.1765969488231205e-09
+        },
+        "total_J": {
+          "relative": 2.7633534302546755e-10,
+          "peak_abs": 0.0007065148092806339,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556729.8107630056,
+          "ignoring_mass_loss": 0.0010677297404038202
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 6.972200594645983e-14,
+      "force_work_J": 55546382.109399736,
+      "torque_work_J": 127653.20027035978,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30974447,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.371542322014255e-12,
+          "peak_abs": 7.692281338570155e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.12003106,
+          "ignoring_mass_loss": 8.371542322014255e-12
+        },
+        "spin_Nms": {
+          "relative": 1.5409327990486906e-09,
+          "peak_abs": 0.004620919127270607,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4335941025,
+          "ignoring_mass_loss": 1.5409327990486906e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6762320882581526e-09,
+          "peak_abs": 0.004940049386165885,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.390983423,
+          "ignoring_mass_loss": 1.6762320882581526e-09
+        },
+        "translation_J": {
+          "relative": 2.4680398214486578e-14,
+          "peak_abs": 1.3709068298339844e-06,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10939836,
+          "ignoring_mass_loss": 2.4680398214486578e-14
+        },
+        "rotation_J": {
+          "relative": 5.934121114259759e-10,
+          "peak_abs": 7.575095514766872e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20034611078,
+          "ignoring_mass_loss": 5.934121114259759e-10
+        },
+        "total_J": {
+          "relative": 1.334771055488978e-12,
+          "peak_abs": 7.431209087371826e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30974447,
+          "ignoring_mass_loss": 1.334771055488978e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 8.01581023779363e-14,
+      "force_work_J": 1163558.6476317295,
+      "torque_work_J": 35579.41936588951,
+      "mass_energy_J": -1088.9602088748102,
+      "kinetic_change_J": 1198049.106795357,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.2463781001508577e-11,
+          "peak_abs": 5.862217302247417e-06,
+          "peak_time_s": 1.389,
+          "scale": 470340.20427171123,
+          "ignoring_mass_loss": 0.0012690473791671518
+        },
+        "spin_Nms": {
+          "relative": 2.5389768272097374e-10,
+          "peak_abs": 0.0002799447034934423,
+          "peak_time_s": 0.527,
+          "scale": 1102588.6510397713,
+          "ignoring_mass_loss": 2.5389768272097374e-10
+        },
+        "angular_Nms": {
+          "relative": 8.912761880433249e-11,
+          "peak_abs": 0.00028145441502194763,
+          "peak_time_s": 0.534,
+          "scale": 3157881.0114947907,
+          "ignoring_mass_loss": 0.0015076691092913684
+        },
+        "translation_J": {
+          "relative": 3.1145040150191784e-13,
+          "peak_abs": 3.6205165088176727e-07,
+          "peak_time_s": 1.304,
+          "scale": 1162469.6874232087,
+          "ignoring_mass_loss": 0.0009367643907625175
+        },
+        "rotation_J": {
+          "relative": 2.538777953651919e-10,
+          "peak_abs": 9.371098713018e-06,
+          "peak_time_s": 0.719,
+          "scale": 36911.84847236479,
+          "ignoring_mass_loss": 2.538777953651919e-10
+        },
+        "total_J": {
+          "relative": 8.095100255698359e-12,
+          "peak_abs": 9.698327630758286e-06,
+          "peak_time_s": 0.72,
+          "scale": 1198049.106795357,
+          "ignoring_mass_loss": 0.0009089445466679418
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 3.907985046680551e-14,
+      "force_work_J": 2239172.9819971425,
+      "torque_work_J": 320286.72522272525,
+      "mass_energy_J": -2729.8971633796477,
+      "kinetic_change_J": 2556729.8107630056,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.0989834765716765e-10,
+          "peak_abs": 6.054807086492041e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550946.1439202214,
+          "ignoring_mass_loss": 0.0020002118387994266
+        },
+        "spin_Nms": {
+          "relative": 1.6173080690242898e-09,
+          "peak_abs": 0.005211939828202397,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222601.7590740905,
+          "ignoring_mass_loss": 1.6173080690242898e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6445348048387504e-09,
+          "peak_abs": 0.005172088558163565,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3145016.1729296437,
+          "ignoring_mass_loss": 0.002761294940418157
+        },
+        "translation_J": {
+          "relative": 4.1949102210428104e-12,
+          "peak_abs": 9.381677955389023e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236443.084843145,
+          "ignoring_mass_loss": 0.001220642355069807
+        },
+        "rotation_J": {
+          "relative": 2.1765969488231205e-09,
+          "peak_abs": 0.000697135110385716,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.72591986076,
+          "ignoring_mass_loss": 2.1765969488231205e-09
+        },
+        "total_J": {
+          "relative": 2.7633534302546755e-10,
+          "peak_abs": 0.0007065148092806339,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556729.8107630056,
+          "ignoring_mass_loss": 0.0010677297404038202
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 6.972200594645983e-14,
+      "force_work_J": 55546382.109399736,
+      "torque_work_J": 127653.20027035978,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30974447,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.371542322014255e-12,
+          "peak_abs": 7.692281338570155e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.12003106,
+          "ignoring_mass_loss": 8.371542322014255e-12
+        },
+        "spin_Nms": {
+          "relative": 1.5409327990486906e-09,
+          "peak_abs": 0.004620919127270607,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4335941025,
+          "ignoring_mass_loss": 1.5409327990486906e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6762320882581526e-09,
+          "peak_abs": 0.004940049386165885,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.390983423,
+          "ignoring_mass_loss": 1.6762320882581526e-09
+        },
+        "translation_J": {
+          "relative": 2.4680398214486578e-14,
+          "peak_abs": 1.3709068298339844e-06,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10939836,
+          "ignoring_mass_loss": 2.4680398214486578e-14
+        },
+        "rotation_J": {
+          "relative": 5.934121114259759e-10,
+          "peak_abs": 7.575095514766872e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20034611078,
+          "ignoring_mass_loss": 5.934121114259759e-10
+        },
+        "total_J": {
+          "relative": 1.334771055488978e-12,
+          "peak_abs": 7.431209087371826e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30974447,
+          "ignoring_mass_loss": 1.334771055488978e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 2.4646951146678475e-14,
+      "force_work_J": 1191947.6834634081,
+      "torque_work_J": 449941.3651000406,
+      "mass_energy_J": -1074.7760601274067,
+      "kinetic_change_J": 1640814.2801853141,
+      "balances": {
+        "linear_Ns": {
+          "relative": 4.1647098216460007e-10,
+          "peak_abs": 0.0001972616447085766,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 473650.39380009845,
+          "ignoring_mass_loss": 0.0012449027445495043
+        },
+        "spin_Nms": {
+          "relative": 1.1344241452854508e-08,
+          "peak_abs": 0.041048153094166366,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3618413.206802609,
+          "ignoring_mass_loss": 1.1344241452854508e-08
+        },
+        "angular_Nms": {
+          "relative": 1.2644165213892734e-08,
+          "peak_abs": 0.041000355204843554,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3242630.4553340185,
+          "ignoring_mass_loss": 0.0013695654207911236
+        },
+        "translation_J": {
+          "relative": 9.214312741931942e-12,
+          "peak_abs": 1.0973075404763222e-05,
+          "peak_time_s": 1.1420000000000001,
+          "scale": 1190872.9074093185,
+          "ignoring_mass_loss": 0.0009025111307246913
+        },
+        "rotation_J": {
+          "relative": 1.7059900289390583e-08,
+          "peak_abs": 0.007675954955630004,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 449941.37277599564,
+          "ignoring_mass_loss": 1.7059900289390583e-08
+        },
+        "total_J": {
+          "relative": 4.681817819089728e-09,
+          "peak_abs": 0.007681993534788489,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1640814.2801853141,
+          "ignoring_mass_loss": 0.0006550213469563791
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 3.907985046680551e-14,
+      "force_work_J": 2239172.9819971425,
+      "torque_work_J": 320286.72522272525,
+      "mass_energy_J": -2729.8971633796477,
+      "kinetic_change_J": 2556729.8107630056,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.0989834765716765e-10,
+          "peak_abs": 6.054807086492041e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550946.1439202214,
+          "ignoring_mass_loss": 0.0020002118387994266
+        },
+        "spin_Nms": {
+          "relative": 1.6173080690242898e-09,
+          "peak_abs": 0.005211939828202397,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222601.7590740905,
+          "ignoring_mass_loss": 1.6173080690242898e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6445348048387504e-09,
+          "peak_abs": 0.005172088558163565,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3145016.1729296437,
+          "ignoring_mass_loss": 0.002761294940418157
+        },
+        "translation_J": {
+          "relative": 4.1949102210428104e-12,
+          "peak_abs": 9.381677955389023e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236443.084843145,
+          "ignoring_mass_loss": 0.001220642355069807
+        },
+        "rotation_J": {
+          "relative": 2.1765969488231205e-09,
+          "peak_abs": 0.000697135110385716,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.72591986076,
+          "ignoring_mass_loss": 2.1765969488231205e-09
+        },
+        "total_J": {
+          "relative": 2.7633534302546755e-10,
+          "peak_abs": 0.0007065148092806339,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556729.8107630056,
+          "ignoring_mass_loss": 0.0010677297404038202
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 6.972200594645983e-14,
+      "force_work_J": 55546382.109399736,
+      "torque_work_J": 127653.20027035978,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30974447,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.371542322014255e-12,
+          "peak_abs": 7.692281338570155e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.12003106,
+          "ignoring_mass_loss": 8.371542322014255e-12
+        },
+        "spin_Nms": {
+          "relative": 1.5409327990486906e-09,
+          "peak_abs": 0.004620919127270607,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4335941025,
+          "ignoring_mass_loss": 1.5409327990486906e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6762320882581526e-09,
+          "peak_abs": 0.004940049386165885,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.390983423,
+          "ignoring_mass_loss": 1.6762320882581526e-09
+        },
+        "translation_J": {
+          "relative": 2.4680398214486578e-14,
+          "peak_abs": 1.3709068298339844e-06,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10939836,
+          "ignoring_mass_loss": 2.4680398214486578e-14
+        },
+        "rotation_J": {
+          "relative": 5.934121114259759e-10,
+          "peak_abs": 7.575095514766872e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20034611078,
+          "ignoring_mass_loss": 5.934121114259759e-10
+        },
+        "total_J": {
+          "relative": 1.334771055488978e-12,
+          "peak_abs": 7.431209087371826e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30974447,
+          "ignoring_mass_loss": 1.334771055488978e-12
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "left",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 4.75175454539567e-14,
+      "force_work_J": 1540131.4517883542,
+      "torque_work_J": 250292.94016146832,
+      "mass_energy_J": -1630.9188344087465,
+      "kinetic_change_J": 1788793.4734990706,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.018987387008029e-11,
+          "peak_abs": 4.283248018563071e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 534138.2660736666,
+          "ignoring_mass_loss": 0.001467498368525021
+        },
+        "spin_Nms": {
+          "relative": 1.1304437600731553e-09,
+          "peak_abs": 0.0031122033283457933,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2753081.0804284425,
+          "ignoring_mass_loss": 1.1304437600731553e-09
+        },
+        "angular_Nms": {
+          "relative": 9.38094365551391e-10,
+          "peak_abs": 0.0031001692264904456,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3304751.9954650137,
+          "ignoring_mass_loss": 0.0018497992703736333
+        },
+        "translation_J": {
+          "relative": 8.120996861708217e-12,
+          "peak_abs": 1.2494157999753952e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1538500.5329414522,
+          "ignoring_mass_loss": 0.0010600703815058538
+        },
+        "rotation_J": {
+          "relative": 1.5827464040139787e-09,
+          "peak_abs": 0.00039615025161765516,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 250292.94055761845,
+          "ignoring_mass_loss": 1.5827464040139787e-09
+        },
+        "total_J": {
+          "relative": 2.144772699190653e-10,
+          "peak_abs": 0.00038365554064512253,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1788793.4734990706,
+          "ignoring_mass_loss": 0.0009117421742257109
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "right",
+      "dt_s": 0.001,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 5.218048215738236e-14,
+      "force_work_J": 1767486.7672485905,
+      "torque_work_J": 520133.40980782977,
+      "mass_energy_J": -1899.4348616966204,
+      "kinetic_change_J": 2285720.7431334574,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.3593997922140023e-10,
+          "peak_abs": 6.612790793860735e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 486449.30150318303,
+          "ignoring_mass_loss": 0.0017715236900236874
+        },
+        "spin_Nms": {
+          "relative": 4.266233974270493e-09,
+          "peak_abs": 0.01724779889469459,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 4042862.8618860235,
+          "ignoring_mass_loss": 4.266233974270493e-09
+        },
+        "angular_Nms": {
+          "relative": 5.382276521281e-09,
+          "peak_abs": 0.017247034798712195,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3204412.618065811,
+          "ignoring_mass_loss": 0.0020782412154331815
+        },
+        "translation_J": {
+          "relative": 6.479993903552032e-11,
+          "peak_abs": 0.00011440995149314404,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1765587.3322724856,
+          "ignoring_mass_loss": 0.001075809132398349
+        },
+        "rotation_J": {
+          "relative": 2.0247530711695315e-09,
+          "peak_abs": 0.001053141721058637,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 520133.410860972,
+          "ignoring_mass_loss": 2.0247530711695315e-09
+        },
+        "total_J": {
+          "relative": 4.106988528886604e-10,
+          "peak_abs": 0.0009387428872287273,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2285720.7431334574,
+          "ignoring_mass_loss": 0.0008309999936898273
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "ship",
+      "dt_s": 0.001,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 6.972200594645983e-14,
+      "force_work_J": 55546382.109399736,
+      "torque_work_J": 127653.20027035978,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30974447,
+      "balances": {
+        "linear_Ns": {
+          "relative": 8.371542322014255e-12,
+          "peak_abs": 7.692281338570155e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.12003106,
+          "ignoring_mass_loss": 8.371542322014255e-12
+        },
+        "spin_Nms": {
+          "relative": 1.5409327990486906e-09,
+          "peak_abs": 0.004620919127270607,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4335941025,
+          "ignoring_mass_loss": 1.5409327990486906e-09
+        },
+        "angular_Nms": {
+          "relative": 1.6762320882581526e-09,
+          "peak_abs": 0.004940049386165885,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.390983423,
+          "ignoring_mass_loss": 1.6762320882581526e-09
+        },
+        "translation_J": {
+          "relative": 2.4680398214486578e-14,
+          "peak_abs": 1.3709068298339844e-06,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10939836,
+          "ignoring_mass_loss": 2.4680398214486578e-14
+        },
+        "rotation_J": {
+          "relative": 5.934121114259759e-10,
+          "peak_abs": 7.575095514766872e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20034611078,
+          "ignoring_mass_loss": 5.934121114259759e-10
+        },
+        "total_J": {
+          "relative": 1.334771055488978e-12,
+          "peak_abs": 7.431209087371826e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30974447,
+          "ignoring_mass_loss": 1.334771055488978e-12
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "free",
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79406,
+      "mass_end_kg": 79406.0,
+      "max_q_norm_drift": 5.662137425588298e-15,
+      "force_work_J": 0.0,
+      "torque_work_J": 0.0,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 1.1641532182693481e-10,
+      "balances": {
+        "linear_Ns": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 62405.65566214095,
+          "ignoring_mass_loss": 0.0
+        },
+        "spin_Nms": {
+          "relative": 5.621945392325364e-11,
+          "peak_abs": 3.8870496784597785e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 691406.5162863502,
+          "ignoring_mass_loss": 5.621945392325364e-11
+        },
+        "angular_Nms": {
+          "relative": 3.521810394427673e-11,
+          "peak_abs": 3.8860179253242306e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1103414.8605708072,
+          "ignoring_mass_loss": 3.521810394427673e-11
+        },
+        "translation_J": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 24522.491112898926,
+          "ignoring_mass_loss": 0.0
+        },
+        "rotation_J": {
+          "relative": 7.505441314272041e-15,
+          "peak_abs": 1.3460521586239338e-10,
+          "peak_time_s": 0.9500000000000001,
+          "scale": 17934.35058994247,
+          "ignoring_mass_loss": 7.505441314272041e-15
+        },
+        "total_J": {
+          "relative": 3.0847145431106517e-15,
+          "peak_abs": 1.3096723705530167e-10,
+          "peak_time_s": 0.93,
+          "scale": 42456.8417028414,
+          "ignoring_mass_loss": 3.0847145431106517e-15
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.4344081478157023e-13,
+      "force_work_J": 1203660.978583611,
+      "torque_work_J": 443438.3029318844,
+      "mass_energy_J": -1219.2547500425371,
+      "kinetic_change_J": 1645880.02689837,
+      "balances": {
+        "linear_Ns": {
+          "relative": 5.559283512012005e-11,
+          "peak_abs": 2.749792490273215e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 494630.73511752154,
+          "ignoring_mass_loss": 0.0013203682337094929
+        },
+        "spin_Nms": {
+          "relative": 5.594967817753239e-10,
+          "peak_abs": 0.0016294491739574563,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2912347.7150075748,
+          "ignoring_mass_loss": 5.594967817753239e-10
+        },
+        "angular_Nms": {
+          "relative": 6.053416756180145e-10,
+          "peak_abs": 0.0015796044096407016,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2609442.6887559467,
+          "ignoring_mass_loss": 0.0018529331925753966
+        },
+        "translation_J": {
+          "relative": 5.1233743897126207e-11,
+          "peak_abs": 6.160559132695198e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1202441.723771968,
+          "ignoring_mass_loss": 0.0010139824554827848
+        },
+        "rotation_J": {
+          "relative": 4.38659357726204e-10,
+          "peak_abs": 0.00019451836124062538,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 443438.30312640226,
+          "ignoring_mass_loss": 4.38659357726204e-10
+        },
+        "total_J": {
+          "relative": 9.367943368935857e-11,
+          "peak_abs": 0.00015418510884046555,
+          "peak_time_s": 0.986,
+          "scale": 1645880.02689837,
+          "ignoring_mass_loss": 0.000740791915084716
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.396660564978447e-13,
+      "force_work_J": 1304763.2865403015,
+      "torque_work_J": 194489.68521654874,
+      "mass_energy_J": -1776.5946597699285,
+      "kinetic_change_J": 1497476.3771899983,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.26488687603499e-11,
+          "peak_abs": 9.762157868691392e-06,
+          "peak_time_s": 1.1775,
+          "scale": 431021.8745132849,
+          "ignoring_mass_loss": 0.0020419185016477795
+        },
+        "spin_Nms": {
+          "relative": 4.202341200548934e-10,
+          "peak_abs": 0.0009248514857058583,
+          "peak_time_s": 1.244,
+          "scale": 2200800.557520291,
+          "ignoring_mass_loss": 4.202341200548934e-10
+        },
+        "angular_Nms": {
+          "relative": 3.44668262827849e-10,
+          "peak_abs": 0.0009462031227508829,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745257.4686967386,
+          "ignoring_mass_loss": 0.0025362865883874963
+        },
+        "translation_J": {
+          "relative": 1.6034190761755063e-11,
+          "peak_abs": 2.158433198928833e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346144.1434744264,
+          "ignoring_mass_loss": 0.0013197655614840412
+        },
+        "rotation_J": {
+          "relative": 5.726526387308787e-10,
+          "peak_abs": 0.00011935149086639285,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208418.65171686176,
+          "ignoring_mass_loss": 5.726526387308787e-10
+        },
+        "total_J": {
+          "relative": 6.986887743843247e-11,
+          "peak_abs": 0.00010858755558729172,
+          "peak_time_s": 1.0235,
+          "scale": 1554162.0184606176,
+          "ignoring_mass_loss": 0.0011431205664216505
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.596500709410975e-13,
+      "force_work_J": 55800696.31240055,
+      "torque_work_J": 166969.54342683166,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.855778486,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.974209924686087e-12,
+          "peak_abs": 3.660095411222926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.711656306,
+          "ignoring_mass_loss": 3.974209924686087e-12
+        },
+        "spin_Nms": {
+          "relative": 4.0930329650410766e-10,
+          "peak_abs": 0.0027580776856170374,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.2700352045,
+          "ignoring_mass_loss": 4.0930329650410766e-10
+        },
+        "angular_Nms": {
+          "relative": 3.7254025610109065e-10,
+          "peak_abs": 0.0026699033079342293,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166751.147585344,
+          "ignoring_mass_loss": 3.7254025610109065e-10
+        },
+        "translation_J": {
+          "relative": 5.754767322787636e-14,
+          "peak_abs": 3.21120023727417e-06,
+          "peak_time_s": 1.3995,
+          "scale": 55800696.31240364,
+          "ignoring_mass_loss": 5.754767322787636e-14
+        },
+        "rotation_J": {
+          "relative": 3.113738387713347e-10,
+          "peak_abs": 5.1989947678521276e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.5433748415,
+          "ignoring_mass_loss": 3.113738387713347e-10
+        },
+        "total_J": {
+          "relative": 8.731534072039183e-13,
+          "peak_abs": 4.886835813522339e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.855778486,
+          "ignoring_mass_loss": 8.731534072039183e-13
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.4921397450962104e-13,
+      "force_work_J": 830978.5203258452,
+      "torque_work_J": 113755.74947173591,
+      "mass_energy_J": -788.5076750007751,
+      "kinetic_change_J": 943945.7621167972,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.1692080993303515e-11,
+          "peak_abs": 4.9562766447419075e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 423900.30034692277,
+          "ignoring_mass_loss": 0.0011438796288004008
+        },
+        "spin_Nms": {
+          "relative": 2.1329668969708697e-10,
+          "peak_abs": 0.00026215118560571,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1229044.7919187292,
+          "ignoring_mass_loss": 2.1329668969708697e-10
+        },
+        "angular_Nms": {
+          "relative": 1.0642987797624918e-10,
+          "peak_abs": 0.00026879010951528663,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2525513.649233626,
+          "ignoring_mass_loss": 0.0014839130052831078
+        },
+        "translation_J": {
+          "relative": 1.0739870328033871e-11,
+          "peak_abs": 8.91613308340311e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 830190.0126419284,
+          "ignoring_mass_loss": 0.0009497918210406637
+        },
+        "rotation_J": {
+          "relative": 5.239576009038168e-11,
+          "peak_abs": 5.960318958386779e-06,
+          "peak_time_s": 0.516,
+          "scale": 113755.74947486864,
+          "ignoring_mass_loss": 5.239576009038168e-11
+        },
+        "total_J": {
+          "relative": 6.3953484138223505e-12,
+          "peak_abs": 6.0368620324879885e-06,
+          "peak_time_s": 0.512,
+          "scale": 943945.7621167972,
+          "ignoring_mass_loss": 0.0008353315544483744
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.396660564978447e-13,
+      "force_work_J": 1304763.2865403015,
+      "torque_work_J": 194489.68521654874,
+      "mass_energy_J": -1776.5946597699285,
+      "kinetic_change_J": 1497476.3771899983,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.26488687603499e-11,
+          "peak_abs": 9.762157868691392e-06,
+          "peak_time_s": 1.1775,
+          "scale": 431021.8745132849,
+          "ignoring_mass_loss": 0.0020419185016477795
+        },
+        "spin_Nms": {
+          "relative": 4.202341200548934e-10,
+          "peak_abs": 0.0009248514857058583,
+          "peak_time_s": 1.244,
+          "scale": 2200800.557520291,
+          "ignoring_mass_loss": 4.202341200548934e-10
+        },
+        "angular_Nms": {
+          "relative": 3.44668262827849e-10,
+          "peak_abs": 0.0009462031227508829,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745257.4686967386,
+          "ignoring_mass_loss": 0.0025362865883874963
+        },
+        "translation_J": {
+          "relative": 1.6034190761755063e-11,
+          "peak_abs": 2.158433198928833e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346144.1434744264,
+          "ignoring_mass_loss": 0.0013197655614840412
+        },
+        "rotation_J": {
+          "relative": 5.726526387308787e-10,
+          "peak_abs": 0.00011935149086639285,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208418.65171686176,
+          "ignoring_mass_loss": 5.726526387308787e-10
+        },
+        "total_J": {
+          "relative": 6.986887743843247e-11,
+          "peak_abs": 0.00010858755558729172,
+          "peak_time_s": 1.0235,
+          "scale": 1554162.0184606176,
+          "ignoring_mass_loss": 0.0011431205664216505
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.596500709410975e-13,
+      "force_work_J": 55800696.31240055,
+      "torque_work_J": 166969.54342683166,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.855778486,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.974209924686087e-12,
+          "peak_abs": 3.660095411222926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.711656306,
+          "ignoring_mass_loss": 3.974209924686087e-12
+        },
+        "spin_Nms": {
+          "relative": 4.0930329650410766e-10,
+          "peak_abs": 0.0027580776856170374,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.2700352045,
+          "ignoring_mass_loss": 4.0930329650410766e-10
+        },
+        "angular_Nms": {
+          "relative": 3.7254025610109065e-10,
+          "peak_abs": 0.0026699033079342293,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166751.147585344,
+          "ignoring_mass_loss": 3.7254025610109065e-10
+        },
+        "translation_J": {
+          "relative": 5.754767322787636e-14,
+          "peak_abs": 3.21120023727417e-06,
+          "peak_time_s": 1.3995,
+          "scale": 55800696.31240364,
+          "ignoring_mass_loss": 5.754767322787636e-14
+        },
+        "rotation_J": {
+          "relative": 3.113738387713347e-10,
+          "peak_abs": 5.1989947678521276e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.5433748415,
+          "ignoring_mass_loss": 3.113738387713347e-10
+        },
+        "total_J": {
+          "relative": 8.731534072039183e-13,
+          "peak_abs": 4.886835813522339e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.855778486,
+          "ignoring_mass_loss": 8.731534072039183e-13
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 9.85878045867139e-14,
+      "force_work_J": 900153.3094771209,
+      "torque_work_J": 683462.2129060095,
+      "mass_energy_J": -776.6526647904595,
+      "kinetic_change_J": 1582838.872563064,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.1712616597297094e-10,
+          "peak_abs": 9.349053001858295e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 430581.5911207181,
+          "ignoring_mass_loss": 0.0011162559442451188
+        },
+        "spin_Nms": {
+          "relative": 4.05546665961123e-09,
+          "peak_abs": 0.015115489099915265,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3727188.5996380704,
+          "ignoring_mass_loss": 4.05546665961123e-09
+        },
+        "angular_Nms": {
+          "relative": 5.634299891831058e-09,
+          "peak_abs": 0.015050395903557806,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2671209.58992239,
+          "ignoring_mass_loss": 0.0012255121156792522
+        },
+        "translation_J": {
+          "relative": 2.5626558716740916e-10,
+          "peak_abs": 0.0002304792869836092,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 899376.6565818505,
+          "ignoring_mass_loss": 0.000863545756482043
+        },
+        "rotation_J": {
+          "relative": 4.499451396964556e-09,
+          "peak_abs": 0.003075205022469163,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 683462.2159812137,
+          "ignoring_mass_loss": 4.499451396964556e-09
+        },
+        "total_J": {
+          "relative": 1.797227202454456e-09,
+          "peak_abs": 0.0028447210788726807,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1582838.872563064,
+          "ignoring_mass_loss": 0.0004906689075659808
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.396660564978447e-13,
+      "force_work_J": 1304763.2865403015,
+      "torque_work_J": 194489.68521654874,
+      "mass_energy_J": -1776.5946597699285,
+      "kinetic_change_J": 1497476.3771899983,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.26488687603499e-11,
+          "peak_abs": 9.762157868691392e-06,
+          "peak_time_s": 1.1775,
+          "scale": 431021.8745132849,
+          "ignoring_mass_loss": 0.0020419185016477795
+        },
+        "spin_Nms": {
+          "relative": 4.202341200548934e-10,
+          "peak_abs": 0.0009248514857058583,
+          "peak_time_s": 1.244,
+          "scale": 2200800.557520291,
+          "ignoring_mass_loss": 4.202341200548934e-10
+        },
+        "angular_Nms": {
+          "relative": 3.44668262827849e-10,
+          "peak_abs": 0.0009462031227508829,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2745257.4686967386,
+          "ignoring_mass_loss": 0.0025362865883874963
+        },
+        "translation_J": {
+          "relative": 1.6034190761755063e-11,
+          "peak_abs": 2.158433198928833e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1346144.1434744264,
+          "ignoring_mass_loss": 0.0013197655614840412
+        },
+        "rotation_J": {
+          "relative": 5.726526387308787e-10,
+          "peak_abs": 0.00011935149086639285,
+          "peak_time_s": 1.1280000000000001,
+          "scale": 208418.65171686176,
+          "ignoring_mass_loss": 5.726526387308787e-10
+        },
+        "total_J": {
+          "relative": 6.986887743843247e-11,
+          "peak_abs": 0.00010858755558729172,
+          "peak_time_s": 1.0235,
+          "scale": 1554162.0184606176,
+          "ignoring_mass_loss": 0.0011431205664216505
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.596500709410975e-13,
+      "force_work_J": 55800696.31240055,
+      "torque_work_J": 166969.54342683166,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.855778486,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.974209924686087e-12,
+          "peak_abs": 3.660095411222926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.711656306,
+          "ignoring_mass_loss": 3.974209924686087e-12
+        },
+        "spin_Nms": {
+          "relative": 4.0930329650410766e-10,
+          "peak_abs": 0.0027580776856170374,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.2700352045,
+          "ignoring_mass_loss": 4.0930329650410766e-10
+        },
+        "angular_Nms": {
+          "relative": 3.7254025610109065e-10,
+          "peak_abs": 0.0026699033079342293,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166751.147585344,
+          "ignoring_mass_loss": 3.7254025610109065e-10
+        },
+        "translation_J": {
+          "relative": 5.754767322787636e-14,
+          "peak_abs": 3.21120023727417e-06,
+          "peak_time_s": 1.3995,
+          "scale": 55800696.31240364,
+          "ignoring_mass_loss": 5.754767322787636e-14
+        },
+        "rotation_J": {
+          "relative": 3.113738387713347e-10,
+          "peak_abs": 5.1989947678521276e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.5433748415,
+          "ignoring_mass_loss": 3.113738387713347e-10
+        },
+        "total_J": {
+          "relative": 8.731534072039183e-13,
+          "peak_abs": 4.886835813522339e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.855778486,
+          "ignoring_mass_loss": 8.731534072039183e-13
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.4344081478157023e-13,
+      "force_work_J": 1203660.978583611,
+      "torque_work_J": 443438.3029318844,
+      "mass_energy_J": -1219.2547500425371,
+      "kinetic_change_J": 1645880.02689837,
+      "balances": {
+        "linear_Ns": {
+          "relative": 5.559283512012005e-11,
+          "peak_abs": 2.749792490273215e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 494630.73511752154,
+          "ignoring_mass_loss": 0.0013203682337094929
+        },
+        "spin_Nms": {
+          "relative": 5.594967817753239e-10,
+          "peak_abs": 0.0016294491739574563,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2912347.7150075748,
+          "ignoring_mass_loss": 5.594967817753239e-10
+        },
+        "angular_Nms": {
+          "relative": 6.053416756180145e-10,
+          "peak_abs": 0.0015796044096407016,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2609442.6887559467,
+          "ignoring_mass_loss": 0.0018529331925753966
+        },
+        "translation_J": {
+          "relative": 5.1233743897126207e-11,
+          "peak_abs": 6.160559132695198e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1202441.723771968,
+          "ignoring_mass_loss": 0.0010139824554827848
+        },
+        "rotation_J": {
+          "relative": 4.38659357726204e-10,
+          "peak_abs": 0.00019451836124062538,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 443438.30312640226,
+          "ignoring_mass_loss": 4.38659357726204e-10
+        },
+        "total_J": {
+          "relative": 9.367943368935857e-11,
+          "peak_abs": 0.00015418510884046555,
+          "peak_time_s": 0.986,
+          "scale": 1645880.02689837,
+          "ignoring_mass_loss": 0.000740791915084716
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.396660564978447e-13,
+      "force_work_J": 997688.9159457558,
+      "torque_work_J": 366287.599539616,
+      "mass_energy_J": -1178.3166123310004,
+      "kinetic_change_J": 1362798.1990256924,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.6112407955311902e-11,
+          "peak_abs": 9.806381642111584e-06,
+          "peak_time_s": 1.212,
+          "scale": 375544.9002977424,
+          "ignoring_mass_loss": 0.001783354473796749
+        },
+        "spin_Nms": {
+          "relative": 1.2084302309395414e-09,
+          "peak_abs": 0.003669009273110969,
+          "peak_time_s": 1.35,
+          "scale": 3036177.9928811896,
+          "ignoring_mass_loss": 1.2084302309395414e-09
+        },
+        "angular_Nms": {
+          "relative": 1.317005667920908e-09,
+          "peak_abs": 0.003654174563493131,
+          "peak_time_s": 1.341,
+          "scale": 2774608.076867123,
+          "ignoring_mass_loss": 0.001865032570942352
+        },
+        "translation_J": {
+          "relative": 2.0209856693346885e-11,
+          "peak_abs": 2.0750099793076515e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1026731.6640551677,
+          "ignoring_mass_loss": 0.001147638350245248
+        },
+        "rotation_J": {
+          "relative": 4.5938567918894914e-10,
+          "peak_abs": 0.00017414893954992294,
+          "peak_time_s": 1.316,
+          "scale": 379090.91954582685,
+          "ignoring_mass_loss": 4.5938567918894914e-10
+        },
+        "total_J": {
+          "relative": 1.1193935139169865e-10,
+          "peak_abs": 0.00015736371278762817,
+          "peak_time_s": 1.224,
+          "scale": 1405794.3951897703,
+          "ignoring_mass_loss": 0.0008381854869446881
+        }
+      }
+    },
+    {
+      "start": 0,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.596500709410975e-13,
+      "force_work_J": 55800696.31240055,
+      "torque_work_J": 166969.54342683166,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55967665.855778486,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.974209924686087e-12,
+          "peak_abs": 3.660095411222926e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9209617.711656306,
+          "ignoring_mass_loss": 3.974209924686087e-12
+        },
+        "spin_Nms": {
+          "relative": 4.0930329650410766e-10,
+          "peak_abs": 0.0027580776856170374,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 6738469.2700352045,
+          "ignoring_mass_loss": 4.0930329650410766e-10
+        },
+        "angular_Nms": {
+          "relative": 3.7254025610109065e-10,
+          "peak_abs": 0.0026699033079342293,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 7166751.147585344,
+          "ignoring_mass_loss": 3.7254025610109065e-10
+        },
+        "translation_J": {
+          "relative": 5.754767322787636e-14,
+          "peak_abs": 3.21120023727417e-06,
+          "peak_time_s": 1.3995,
+          "scale": 55800696.31240364,
+          "ignoring_mass_loss": 5.754767322787636e-14
+        },
+        "rotation_J": {
+          "relative": 3.113738387713347e-10,
+          "peak_abs": 5.1989947678521276e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 166969.5433748415,
+          "ignoring_mass_loss": 3.113738387713347e-10
+        },
+        "total_J": {
+          "relative": 8.731534072039183e-13,
+          "peak_abs": 4.886835813522339e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55967665.855778486,
+          "ignoring_mass_loss": 8.731534072039183e-13
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "free",
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79406,
+      "mass_end_kg": 79406.0,
+      "max_q_norm_drift": 4.2787995369053533e-13,
+      "force_work_J": 0.0,
+      "torque_work_J": 0.0,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 7.275957614183426e-12,
+      "balances": {
+        "linear_Ns": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 39853.04669167489,
+          "ignoring_mass_loss": 0.0
+        },
+        "spin_Nms": {
+          "relative": 5.6033185401145267e-11,
+          "peak_abs": 1.2672932608323726e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 226168.34144975635,
+          "ignoring_mass_loss": 5.6033185401145267e-11
+        },
+        "angular_Nms": {
+          "relative": 3.746646081507447e-11,
+          "peak_abs": 1.2681611291471556e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 338479.0293928474,
+          "ignoring_mass_loss": 3.746646081507447e-11
+        },
+        "translation_J": {
+          "relative": 0.0,
+          "peak_abs": 0.0,
+          "peak_time_s": 0.0,
+          "scale": 10000.915111004324,
+          "ignoring_mass_loss": 0.0
+        },
+        "rotation_J": {
+          "relative": 4.229029719946469e-15,
+          "peak_abs": 1.1368683772161603e-11,
+          "peak_time_s": 0.7505000000000001,
+          "scale": 2688.248729617703,
+          "ignoring_mass_loss": 4.229029719946469e-15
+        },
+        "total_J": {
+          "relative": 8.600989441350089e-16,
+          "peak_abs": 1.0913936421275139e-11,
+          "peak_time_s": 0.709,
+          "scale": 12689.163840622026,
+          "ignoring_mass_loss": 8.600989441350089e-16
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.5187850976872141e-13,
+      "force_work_J": 1540134.4832022525,
+      "torque_work_J": 250293.367924063,
+      "mass_energy_J": -1630.9058282397277,
+      "kinetic_change_J": 1788796.9453939921,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.0043776829950797e-11,
+          "peak_abs": 1.0706150051807731e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 534138.3583861232,
+          "ignoring_mass_loss": 0.0014674902614681983
+        },
+        "spin_Nms": {
+          "relative": 2.82592254363284e-10,
+          "peak_abs": 0.0007780000047789218,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2753083.25959554,
+          "ignoring_mass_loss": 2.82592254363284e-10
+        },
+        "angular_Nms": {
+          "relative": 2.3450261676994264e-10,
+          "peak_abs": 0.0007749755729659637,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3304763.0070851143,
+          "ignoring_mass_loss": 0.001849754643850125
+        },
+        "translation_J": {
+          "relative": 2.029261515328994e-12,
+          "peak_abs": 3.122026100754738e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1538503.577370894,
+          "ignoring_mass_loss": 0.0010600598239413693
+        },
+        "rotation_J": {
+          "relative": 3.9567607059266187e-10,
+          "peak_abs": 9.903509635478258e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 250293.3680230984,
+          "ignoring_mass_loss": 3.9567607059266187e-10
+        },
+        "total_J": {
+          "relative": 5.3620905495521134e-11,
+          "peak_abs": 9.591691195964813e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1788796.9453939921,
+          "ignoring_mass_loss": 0.0009117332945636563
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.503241975342462e-13,
+      "force_work_J": 2239169.124460869,
+      "torque_work_J": 320286.9403071578,
+      "mass_energy_J": -2729.867327222708,
+      "kinetic_change_J": 2556726.1976174456,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.746760084453632e-11,
+          "peak_abs": 1.5133163046436384e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550945.9356166003,
+          "ignoring_mass_loss": 0.0020002000208250827
+        },
+        "spin_Nms": {
+          "relative": 4.0433730805774806e-10,
+          "peak_abs": 0.00130301850668237,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222602.714900281,
+          "ignoring_mass_loss": 4.0433730805774806e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1113583825694373e-10,
+          "peak_abs": 0.0012930377775210713,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3145037.861459729,
+          "ignoring_mass_loss": 0.0027612324602651404
+        },
+        "translation_J": {
+          "relative": 1.0521128518282471e-12,
+          "peak_abs": 2.3529864847660065e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236439.2571360026,
+          "ignoring_mass_loss": 0.0012206311064255706
+        },
+        "rotation_J": {
+          "relative": 5.441498722257823e-10,
+          "peak_abs": 0.00017428409773856401,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.94048144313,
+          "ignoring_mass_loss": 5.441498722257823e-10
+        },
+        "total_J": {
+          "relative": 6.909026246709708e-11,
+          "peak_abs": 0.00017664488404989243,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556726.1976174456,
+          "ignoring_mass_loss": 0.001067719786819334
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "healthy",
+      "mask": 0,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.5587531265737198e-13,
+      "force_work_J": 55546382.10882306,
+      "torque_work_J": 127653.20019011409,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30903167,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.0939637940989354e-12,
+          "peak_abs": 1.9240610627445016e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.11998344,
+          "ignoring_mass_loss": 2.0939637940989354e-12
+        },
+        "spin_Nms": {
+          "relative": 3.852698470902586e-10,
+          "peak_abs": 0.0011553396777102575,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4299659915,
+          "ignoring_mass_loss": 3.852698470902586e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1910971397954014e-10,
+          "peak_abs": 0.0012351647298544288,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.4894651915,
+          "ignoring_mass_loss": 4.1910971397954014e-10
+        },
+        "translation_J": {
+          "relative": 8.986884132542065e-15,
+          "peak_abs": 4.991888999938965e-07,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10882262,
+          "ignoring_mass_loss": 8.986884132542065e-15
+        },
+        "rotation_J": {
+          "relative": 1.4834407935375127e-10,
+          "peak_abs": 1.8936596461571753e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20020905095,
+          "ignoring_mass_loss": 1.4834407935375127e-10
+        },
+        "total_J": {
+          "relative": 3.359008772127761e-13,
+          "peak_abs": 1.870095729827881e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30903167,
+          "ignoring_mass_loss": 3.359008772127761e-13
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.525446435834965e-13,
+      "force_work_J": 1163536.6193348337,
+      "torque_work_J": 35579.37842358824,
+      "mass_energy_J": -1088.9193783022204,
+      "kinetic_change_J": 1198027.0783817717,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.1199117505282865e-12,
+          "peak_abs": 1.467407116580844e-06,
+          "peak_time_s": 1.393,
+          "scale": 470336.0972733834,
+          "ignoring_mass_loss": 0.0012690295442724633
+        },
+        "spin_Nms": {
+          "relative": 6.343520022080453e-11,
+          "peak_abs": 6.994282811828798e-05,
+          "peak_time_s": 0.527,
+          "scale": 1102587.0159600943,
+          "ignoring_mass_loss": 6.343520022080453e-11
+        },
+        "angular_Nms": {
+          "relative": 2.226846301940945e-11,
+          "peak_abs": 7.032056385640978e-05,
+          "peak_time_s": 0.534,
+          "scale": 3157854.3968264703,
+          "ignoring_mass_loss": 0.001507631368625506
+        },
+        "translation_J": {
+          "relative": 8.272118894694064e-14,
+          "peak_abs": 9.615905582904816e-08,
+          "peak_time_s": 1.327,
+          "scale": 1162447.6999566203,
+          "ignoring_mass_loss": 0.0009367469850471803
+        },
+        "rotation_J": {
+          "relative": 6.342921785975757e-11,
+          "peak_abs": 2.3412831069435924e-06,
+          "peak_time_s": 0.7185,
+          "scale": 36911.74487000904,
+          "ignoring_mass_loss": 6.342921785975757e-11
+        },
+        "total_J": {
+          "relative": 2.022063170031888e-12,
+          "peak_abs": 2.4224864318966866e-06,
+          "peak_time_s": 0.719,
+          "scale": 1198027.0783817717,
+          "ignoring_mass_loss": 0.0009089271822815925
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.503241975342462e-13,
+      "force_work_J": 2239169.124460869,
+      "torque_work_J": 320286.9403071578,
+      "mass_energy_J": -2729.867327222708,
+      "kinetic_change_J": 2556726.1976174456,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.746760084453632e-11,
+          "peak_abs": 1.5133163046436384e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550945.9356166003,
+          "ignoring_mass_loss": 0.0020002000208250827
+        },
+        "spin_Nms": {
+          "relative": 4.0433730805774806e-10,
+          "peak_abs": 0.00130301850668237,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222602.714900281,
+          "ignoring_mass_loss": 4.0433730805774806e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1113583825694373e-10,
+          "peak_abs": 0.0012930377775210713,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3145037.861459729,
+          "ignoring_mass_loss": 0.0027612324602651404
+        },
+        "translation_J": {
+          "relative": 1.0521128518282471e-12,
+          "peak_abs": 2.3529864847660065e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236439.2571360026,
+          "ignoring_mass_loss": 0.0012206311064255706
+        },
+        "rotation_J": {
+          "relative": 5.441498722257823e-10,
+          "peak_abs": 0.00017428409773856401,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.94048144313,
+          "ignoring_mass_loss": 5.441498722257823e-10
+        },
+        "total_J": {
+          "relative": 6.909026246709708e-11,
+          "peak_abs": 0.00017664488404989243,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556726.1976174456,
+          "ignoring_mass_loss": 0.001067719786819334
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_nose",
+      "mask": 1,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.5587531265737198e-13,
+      "force_work_J": 55546382.10882306,
+      "torque_work_J": 127653.20019011409,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30903167,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.0939637940989354e-12,
+          "peak_abs": 1.9240610627445016e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.11998344,
+          "ignoring_mass_loss": 2.0939637940989354e-12
+        },
+        "spin_Nms": {
+          "relative": 3.852698470902586e-10,
+          "peak_abs": 0.0011553396777102575,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4299659915,
+          "ignoring_mass_loss": 3.852698470902586e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1910971397954014e-10,
+          "peak_abs": 0.0012351647298544288,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.4894651915,
+          "ignoring_mass_loss": 4.1910971397954014e-10
+        },
+        "translation_J": {
+          "relative": 8.986884132542065e-15,
+          "peak_abs": 4.991888999938965e-07,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10882262,
+          "ignoring_mass_loss": 8.986884132542065e-15
+        },
+        "rotation_J": {
+          "relative": 1.4834407935375127e-10,
+          "peak_abs": 1.8936596461571753e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20020905095,
+          "ignoring_mass_loss": 1.4834407935375127e-10
+        },
+        "total_J": {
+          "relative": 3.359008772127761e-13,
+          "peak_abs": 1.870095729827881e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30903167,
+          "ignoring_mass_loss": 3.359008772127761e-13
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.20570220474292e-13,
+      "force_work_J": 1191975.1828837679,
+      "torque_work_J": 449942.2399567781,
+      "mass_energy_J": -1074.79319894781,
+      "kinetic_change_J": 1640842.6315622937,
+      "balances": {
+        "linear_Ns": {
+          "relative": 1.0406970936992277e-10,
+          "peak_abs": 4.929309638782495e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 473654.59830976685,
+          "ignoring_mass_loss": 0.001244902144598595
+        },
+        "spin_Nms": {
+          "relative": 2.8366078371940955e-09,
+          "peak_abs": 0.010264028725822862,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3618416.5436050524,
+          "ignoring_mass_loss": 2.8366078371940955e-09
+        },
+        "angular_Nms": {
+          "relative": 3.161601640811582e-09,
+          "peak_abs": 0.010252084252078658,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3242686.908982927,
+          "ignoring_mass_loss": 0.0013695176734384957
+        },
+        "translation_J": {
+          "relative": 2.2872489787529695e-12,
+          "peak_abs": 2.723885700106621e-06,
+          "peak_time_s": 1.1400000000000001,
+          "scale": 1190900.3896863514,
+          "ignoring_mass_loss": 0.0009025046987744015
+        },
+        "rotation_J": {
+          "relative": 4.265358751413671e-09,
+          "peak_abs": 0.0019191650790162385,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 449942.24187594256,
+          "ignoring_mass_loss": 4.265358751413671e-09
+        },
+        "total_J": {
+          "relative": 1.1705547370453771e-09,
+          "peak_abs": 0.0019206961151212454,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1640842.6315622937,
+          "ignoring_mass_loss": 0.000655023984777362
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.503241975342462e-13,
+      "force_work_J": 2239169.124460869,
+      "torque_work_J": 320286.9403071578,
+      "mass_energy_J": -2729.867327222708,
+      "kinetic_change_J": 2556726.1976174456,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.746760084453632e-11,
+          "peak_abs": 1.5133163046436384e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 550945.9356166003,
+          "ignoring_mass_loss": 0.0020002000208250827
+        },
+        "spin_Nms": {
+          "relative": 4.0433730805774806e-10,
+          "peak_abs": 0.00130301850668237,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3222602.714900281,
+          "ignoring_mass_loss": 4.0433730805774806e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1113583825694373e-10,
+          "peak_abs": 0.0012930377775210713,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3145037.861459729,
+          "ignoring_mass_loss": 0.0027612324602651404
+        },
+        "translation_J": {
+          "relative": 1.0521128518282471e-12,
+          "peak_abs": 2.3529864847660065e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2236439.2571360026,
+          "ignoring_mass_loss": 0.0012206311064255706
+        },
+        "rotation_J": {
+          "relative": 5.441498722257823e-10,
+          "peak_abs": 0.00017428409773856401,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 320286.94048144313,
+          "ignoring_mass_loss": 5.441498722257823e-10
+        },
+        "total_J": {
+          "relative": 6.909026246709708e-11,
+          "peak_abs": 0.00017664488404989243,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2556726.1976174456,
+          "ignoring_mass_loss": 0.001067719786819334
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "left_tail",
+      "mask": 16,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.5587531265737198e-13,
+      "force_work_J": 55546382.10882306,
+      "torque_work_J": 127653.20019011409,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30903167,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.0939637940989354e-12,
+          "peak_abs": 1.9240610627445016e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.11998344,
+          "ignoring_mass_loss": 2.0939637940989354e-12
+        },
+        "spin_Nms": {
+          "relative": 3.852698470902586e-10,
+          "peak_abs": 0.0011553396777102575,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4299659915,
+          "ignoring_mass_loss": 3.852698470902586e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1910971397954014e-10,
+          "peak_abs": 0.0012351647298544288,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.4894651915,
+          "ignoring_mass_loss": 4.1910971397954014e-10
+        },
+        "translation_J": {
+          "relative": 8.986884132542065e-15,
+          "peak_abs": 4.991888999938965e-07,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10882262,
+          "ignoring_mass_loss": 8.986884132542065e-15
+        },
+        "rotation_J": {
+          "relative": 1.4834407935375127e-10,
+          "peak_abs": 1.8936596461571753e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20020905095,
+          "ignoring_mass_loss": 1.4834407935375127e-10
+        },
+        "total_J": {
+          "relative": 3.359008772127761e-13,
+          "peak_abs": 1.870095729827881e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30903167,
+          "ignoring_mass_loss": 3.359008772127761e-13
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "left",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79409.1958518674,
+      "max_q_norm_drift": 1.5187850976872141e-13,
+      "force_work_J": 1540134.4832022525,
+      "torque_work_J": 250293.367924063,
+      "mass_energy_J": -1630.9058282397277,
+      "kinetic_change_J": 1788796.9453939921,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.0043776829950797e-11,
+          "peak_abs": 1.0706150051807731e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 534138.3583861232,
+          "ignoring_mass_loss": 0.0014674902614681983
+        },
+        "spin_Nms": {
+          "relative": 2.82592254363284e-10,
+          "peak_abs": 0.0007780000047789218,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2753083.25959554,
+          "ignoring_mass_loss": 2.82592254363284e-10
+        },
+        "angular_Nms": {
+          "relative": 2.3450261676994264e-10,
+          "peak_abs": 0.0007749755729659637,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3304763.0070851143,
+          "ignoring_mass_loss": 0.001849754643850125
+        },
+        "translation_J": {
+          "relative": 2.029261515328994e-12,
+          "peak_abs": 3.122026100754738e-06,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1538503.577370894,
+          "ignoring_mass_loss": 0.0010600598239413693
+        },
+        "rotation_J": {
+          "relative": 3.9567607059266187e-10,
+          "peak_abs": 9.903509635478258e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 250293.3680230984,
+          "ignoring_mass_loss": 3.9567607059266187e-10
+        },
+        "total_J": {
+          "relative": 5.3620905495521134e-11,
+          "peak_abs": 9.591691195964813e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1788796.9453939921,
+          "ignoring_mass_loss": 0.0009117332945636563
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "right",
+      "dt_s": 0.0005,
+      "mass_start_kg": 79685.44,
+      "mass_end_kg": 79443.72637038397,
+      "max_q_norm_drift": 1.4654943925052066e-13,
+      "force_work_J": 1767505.7017895316,
+      "torque_work_J": 520133.6960415945,
+      "mass_energy_J": -1899.437039165748,
+      "kinetic_change_J": 2285739.961026688,
+      "balances": {
+        "linear_Ns": {
+          "relative": 3.3972366960273193e-11,
+          "peak_abs": 1.6525952996670953e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 486452.7990056203,
+          "ignoring_mass_loss": 0.001771509813301314
+        },
+        "spin_Nms": {
+          "relative": 1.0668556856373765e-09,
+          "peak_abs": 0.004313152309077566,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 4042863.872915239,
+          "ignoring_mass_loss": 1.0668556856373765e-09
+        },
+        "angular_Nms": {
+          "relative": 1.3459158144204766e-09,
+          "peak_abs": 0.004312956841572854,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 3204477.423745796,
+          "ignoring_mass_loss": 0.0020781717521437056
+        },
+        "translation_J": {
+          "relative": 1.6191536200117378e-11,
+          "peak_abs": 2.858787775039673e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 1765606.26472178,
+          "ignoring_mass_loss": 0.0010757987812480085
+        },
+        "rotation_J": {
+          "relative": 5.062415664528765e-10,
+          "peak_abs": 0.00026331329718232155,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 520133.6963049083,
+          "ignoring_mass_loss": 5.062415664528765e-10
+        },
+        "total_J": {
+          "relative": 1.0269121747624037e-10,
+          "peak_abs": 0.00023472541943192482,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2285739.961026688,
+          "ignoring_mass_loss": 0.0008309942674556127
+        }
+      }
+    },
+    {
+      "start": 1,
+      "mode": "right_tail",
+      "mask": 4096,
+      "body": "ship",
+      "dt_s": 0.0005,
+      "mass_start_kg": 760000,
+      "mass_end_kg": 760000.0,
+      "max_q_norm_drift": 1.5587531265737198e-13,
+      "force_work_J": 55546382.10882306,
+      "torque_work_J": 127653.20019011409,
+      "mass_energy_J": 0.0,
+      "kinetic_change_J": 55674035.30903167,
+      "balances": {
+        "linear_Ns": {
+          "relative": 2.0939637940989354e-12,
+          "peak_abs": 1.9240610627445016e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 9188607.11998344,
+          "ignoring_mass_loss": 2.0939637940989354e-12
+        },
+        "spin_Nms": {
+          "relative": 3.852698470902586e-10,
+          "peak_abs": 0.0011553396777102575,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2998780.4299659915,
+          "ignoring_mass_loss": 3.852698470902586e-10
+        },
+        "angular_Nms": {
+          "relative": 4.1910971397954014e-10,
+          "peak_abs": 0.0012351647298544288,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 2947115.4894651915,
+          "ignoring_mass_loss": 4.1910971397954014e-10
+        },
+        "translation_J": {
+          "relative": 8.986884132542065e-15,
+          "peak_abs": 4.991888999938965e-07,
+          "peak_time_s": 1.395,
+          "scale": 55546382.10882262,
+          "ignoring_mass_loss": 8.986884132542065e-15
+        },
+        "rotation_J": {
+          "relative": 1.4834407935375127e-10,
+          "peak_abs": 1.8936596461571753e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 127653.20020905095,
+          "ignoring_mass_loss": 1.4834407935375127e-10
+        },
+        "total_J": {
+          "relative": 3.359008772127761e-13,
+          "peak_abs": 1.870095729827881e-05,
+          "peak_time_s": 1.4000000000000001,
+          "scale": 55674035.30903167,
+          "ignoring_mass_loss": 3.359008772127761e-13
+        }
+      }
+    }
+  ]
+}

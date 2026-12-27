@@ -1,0 +1,56 @@
+{
+  "units": "SI",
+  "thrust_line": {
+    "range": [
+      0.636,
+      0.64
+    ],
+    "unit": "axial fraction magnitude",
+    "uncertainty": "not on file",
+    "test": "IA142 orthogonal remainder only, sign changes at aft station"
+  },
+  "port_gas": {
+    "range": [
+      0,
+      14000000
+    ],
+    "unit": "Pa, approximate main trace domain",
+    "uncertainty": "reading allowance 206843 Pa plus timing error",
+    "test": "residuals.csv, one volume pressure only"
+  },
+  "throat_wall": {
+    "range": [
+      267,
+      2236
+    ],
+    "unit": "K, nominal cases",
+    "uncertainty": "transfer coefficient varied by factors 0.60 and 1.25",
+    "test": "heat.json, 100 versus 200 radial intervals"
+  },
+  "mount_ring": {
+    "range": null,
+    "unit": "m",
+    "uncertainty": "not on file",
+    "test": "not on file"
+  },
+  "jet_lip": {
+    "range": [
+      0.13962634,
+      0.13962634
+    ],
+    "unit": "rad",
+    "uncertainty": "not on file",
+    "test": "IA142 Table IV prototype value only"
+  },
+  "booster_state": {
+    "range": [
+      0,
+      1.4
+    ],
+    "unit": "s; positions m, angle rad",
+    "uncertainty": "Paired travel bands in stations/planes/map.csv, SI. Divide stored mm and mrad by 1000. Assumed geometry and air rules in stations/README.md.",
+    "test": "stations/planes/path-checks.json",
+    "hash": "f6970c9b2ffd0a3f83b217d786c333428de64de2830e76bc38cdaaf621b4dd67"
+  },
+  "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+}

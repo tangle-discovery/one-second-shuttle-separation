@@ -1,0 +1,26 @@
+390 [
+  '1.000 s\nGap now · 14.3 in\nLeft lower stub\nLN1 · 39.3 in pinned',
+  'AIR FIXED ⇄',
+  'Unpin',
+  'Left tail · travel lost ↓3.69 m95% range   3.27 to 4.13 m\n' +
+    'Blue is healthy. Zero touches cannot prove safety.',
+  [ 'LT1', 'LT2', 'LT3', 'LT4' ]
+]
+320 [
+  '1.000 s\nGap now · 14.3 in\nLeft lower stub\nLN1 · 39.3 in pinned',
+  'AIR FIXED ⇄',
+  'Unpin',
+  'Left tail · travel lost ↓3.69 m95% range   3.27 to 4.13 m\n' +
+    'Blue is healthy. Zero touches cannot prove safety.',
+  [ 'LT1', 'LT2', 'LT3', 'LT4' ]
+]
+1366 [
+  '1.000 s\nGap now · 14.3 in\nLeft lower stub\nLN1 · 39.3 in pinned',
+  'AIR FIXED ⇄',
+  'Unpin',
+  'Left tail · travel lost ↓\n' +
+    '3.69 m\n' +
+    '95% range   3.27 to 4.13 m\n' +
+    'Blue is healthy. Zero touches cannot prove safety.',
+  [ 'LT1', 'LT2', 'LT3', 'LT4' ]
+]

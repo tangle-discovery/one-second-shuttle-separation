@@ -1,0 +1,6 @@
+0 0 draw 2482 side 1 mask 15 times [-1. -1. -1. -1.] refined [-1. -1. -1. -1.]
+0 1 draw 2482 side 1 mask 15 times [-1.    -1.     0.614 -1.   ] refined [-1.    -1.     0.614 -1.   ]
+fixed gap when scaled touches 0.5283464566929134 in
+1 0 draw 2687 side 0 mask 15 times [-1. -1. -1. -1.] refined [-1. -1. -1. -1.]
+1 1 draw 2687 side 0 mask 15 times [-1.     0.406 -1.    -1.   ] refined [-1.     0.406 -1.    -1.   ]
+fixed gap when scaled touches 0.26496062992125985 in

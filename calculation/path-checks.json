@@ -1,0 +1,26 @@
+{
+  "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+  "halfStepMaxPositionM": 0.00022513048879524433,
+  "mirrorMaxGapM": 0.0,
+  "simultaneousVsSingle": 0.0,
+  "noAirMask0": {
+    "noseDown": 6.490337332213063,
+    "skirtDown": 1.4824474347762064,
+    "minimum": 0.025400000000000533
+  },
+  "noAirMask1": {
+    "noseDown": 4.444251271400896,
+    "skirtDown": 2.0837518408884277,
+    "minimum": 0.025400000000000533
+  },
+  "noAirMask16": {
+    "noseDown": 6.870863435098311,
+    "skirtDown": 0.5525946967143227,
+    "minimum": 0.025400000000000533
+  },
+  "noAirMask48": {
+    "noseDown": 7.26428481228107,
+    "skirtDown": -0.37239828799355434,
+    "minimum": 0.025400000000000533
+  }
+}

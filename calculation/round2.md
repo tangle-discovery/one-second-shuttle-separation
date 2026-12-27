@@ -1,0 +1,24 @@
+# What still separates the picture from a prediction
+
+The most useful next measurement is the gap at the forward attachment and the lower strut, including what remains after separation. The one-inch tie is a consequence of those assumed surfaces. The [independent review](review/independent-distance.md) explains why the changing order later in the second matters.
+
+The [partial strut bounds](stations/patch.md) and [pressure timing study](stations/families.md) isolate two uncertainties. Neither recovers the separated edges or predicts impulse. The [drawing comparison](stations/README.md) now locates both reference planes. The offsets to the separated edges remain open. [Section checks](level/README.md), [energy and momentum](conservation/README.md) and [reduced flow histories](gas/README.md) cover parts of the work below. Start with those results before extending them.
+
+These are starting commands from the release root. They inspect or repeat the existing baseline. None claims to run a missing solver. Estimates in the last column are guessed processor hours for investigation, excluding human work. Uncosted items need evidence or a first timed case. Use a separate copy, retaining all forecast digests and the unopened records.
+
+| Remaining question in the [full brief](https://github.com/tangle-discovery/rocket-handbook/blob/5be7fa5/bsm/lead.md) | Open inputs and first command | Estimated cost |
+|---|---|---|
+| Which attachment controls clearance? Find whole-booster balance, actual separated fittings, tolerances, independent axes and forces. Check all eight moving surfaces, mirror, energy and momentum. | `cat motion.md path-checks.json` then compare open/R5.pdf and open/R15.pdf with source/motion.cpp | 2 to 5 |
+| Do the air increments survive multiple failures? Check tunnel readings, signs and coverage. Bracket powers from off to nominal and couple the central body to the paths. Rerun both starts, Sobol indices and masks. | `head data/ia111.csv data/ia142.csv sensitivity.csv` | 1 to 4 |
+| Can both traces identify a shape? Re-read R2 against scan coordinates, model correlated error, test additional planted recoveries, sharp tips, end conditions, taper and run-out. Verify fronts by level set on three grids. | `cat inference.md planted.json` and source/front.cpp | 4 to 15 |
+| Does the tail follow from remaining mass? Close the rise and gas inventory. Solve the port histories across the retained families, compare both erosion laws and test the bump against reading error. Look for the 95% upper limit. | `head residuals.csv bands.csv` and source/fit.py | 2 to 8 |
+| Which flux reaches the bore? Check temperature properties, loss at six stations, hoop response, insulation and the ten-minute case history. Score both laser conventions. | `head forecasts/K3.csv forecasts/K4.csv` with open/R4.pdf and source/heat.py | 1 to 5 |
+| Which loads are independently predictable? Check door energy, stop spread, graphite, case, joints, seal history and tolerances against unsealed material data. | `cat checks.json ports.json` | Not on file |
+| How much thrust is off-axis? Resolve the three nozzle grids, bend and grid error. Check near-vacuum area with Table IV, droplet histories, four-jet interaction, heat and debris exposure at glass, tiles and door. | `cat tunnel.md ports.json` | Not on file |
+| Test temperature and age assumptions, acoustic response and failure sensitivity. Review common assumptions between grain, heat, motion and flight conditions. | `cat source/parameters.json` | Not on file |
+| Independent reproduction, altered temperature, one-tenth sample, fault injection, complete input and result ledger, licensed public repository | `cat source/README.md review/regression.md` | 1 to 2 |
+| Public timestamp before opening, keeper scoring, straight-line comparison, sorted misses. Keep the other seals closed. | `sha256sum forecasts/*.csv` against prediction-hash.md and open/README.md | Publication unavailable |
+| Prove display parts are closed and moves clear. Verify each label, material, cover, shared clock and silent state. Measure frame and response time on real devices. Ten unaided visitors. | `node review/reversal.cjs` after installing playwright-core 1.52.0 in the root and pointing Chromium at the installed binary | 1 to 3 plus device and visitor time |
+| Compare secondary motors and the published aggregate checks. Only after the primary tests, consider the Apollo and Orion records, earlier launchers and landing rockets, roll, cover, thermal and acoustic comparisons. | `cat source/prior.md` and sections 22 to 27 of the linked brief. No sealed family outcomes included. | Not on file |
+
+Several inputs are missing. No entry with an unresolved geometry, physical law, independent check or score is proven. See [all twelve gates](records.json).

@@ -1,0 +1,20 @@
+const {chromium}=require('playwright-core'),assert=require('assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox','--enable-unsafe-swiftshader']})
+ try{for(let [width,height] of [[390,844],[320,568],[1366,780]]){
+ const p=await b.newPage({viewport:{width,height},hasTouch:true})
+ const errors=[];p.on('pageerror',e=>errors.push(e))
+ await p.goto('file://'+process.cwd()+'/index.html')
+ await p.tap('#silent');await p.tap('[aria-label="Silence LT4"]');await p.tap('#one');await p.tap('#notes')
+ await p.evaluate(()=>document.querySelector('.familycheck').scrollIntoView())
+ const text=await p.innerText('.familycheck')
+ assert.match(text,/1,837/);assert.match(text,/1,835/);assert.match(text,/1,831/)
+ console.log(width,text)
+ await p.screenshot({path:'review/'+width+'family.png'})
+ await p.tap('#placement')
+ assert.equal(await p.locator('.familycheck').count(),0)
+ await p.tap('#placement')
+ assert.equal(await p.locator('.familycheck').count(),1)
+ assert.deepEqual(errors,[]);await p.close()
+ }}finally{await b.close()}
+})()

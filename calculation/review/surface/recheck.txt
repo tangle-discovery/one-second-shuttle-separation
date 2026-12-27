@@ -1,0 +1,62 @@
+parameters.json 52b4fe745a1974defa3e631599cd02165180d364d87e67cc15891ab264b9f21f
+scaled.json db0d93defacec58970d3766bcecf50c99f9761af7dd9b688130d52cf7f30be78
+Original moving fitting 1.39 in
+All distances in mm. Hits are first 2 ms samples at or below zero. No response after contact.
+start draw rule gap_in station_in moving_min moving_at_0.600s affected_side_first_s
+0 12 fixed 1.39 530 32.77 34.9 None
+0 12 fixed 1.88 530 45.12 47.31 None
+0 12 fixed 0.88 530 19.9 21.98 None
+0 12 fixed 1.88 510 39.74 43.19 None
+0 12 fixed 1.88 550 47.75 51.54 None
+0 12 scaled 1.39 530 -3.06 19.67 0.888
+0 12 scaled 1.88 530 9.17 32.08 None
+0 12 scaled 0.88 530 -15.79 6.75 0.694
+0 12 scaled 1.88 510 4.84 27.93 None
+0 12 scaled 1.88 550 13.93 36.34 None
+0 2767 fixed 1.39 530 11.78 12.75 None
+0 2767 fixed 1.88 530 24.03 25.06 None
+0 2767 fixed 0.88 530 -0.98 -0.07 0.598
+0 2767 fixed 1.88 510 18.17 19.57 None
+0 2767 fixed 1.88 550 30.15 30.74 None
+0 2767 scaled 1.39 530 -5.75 -0.1 0.6
+0 2767 scaled 1.88 530 6.4 12.22 None
+0 2767 scaled 0.88 530 -18.4 -12.92 0.456
+0 2767 scaled 1.88 510 0.42 6.65 None
+0 2767 scaled 1.88 550 12.81 17.98 None
+1 153 fixed 1.39 530 35.31 151.31 None
+1 153 fixed 1.88 530 47.75 163.75 None
+1 153 fixed 0.88 530 22.35 138.36 None
+1 153 fixed 1.88 510 47.75 166.92 None
+1 153 fixed 1.88 550 47.75 160.58 None
+1 153 scaled 1.39 530 35.31 125.02 1.37
+1 153 scaled 1.88 530 47.75 137.46 1.37
+1 153 scaled 0.88 530 22.35 112.07 1.37
+1 153 scaled 1.88 510 47.75 140.6 1.37
+1 153 scaled 1.88 550 47.75 134.33 1.37
+1 3003 fixed 1.39 530 11.97 12.36 None
+1 3003 fixed 1.88 530 24.35 24.72 None
+1 3003 fixed 0.88 530 -0.92 -0.51 0.51
+1 3003 fixed 1.88 510 19.86 20.1 None
+1 3003 fixed 1.88 550 28.94 29.55 None
+1 3003 scaled 1.39 530 -0.19 0.05 0.604
+1 3003 scaled 1.88 530 12.16 12.42 None
+1 3003 scaled 0.88 530 -13.05 -12.82 0.404
+1 3003 scaled 1.88 510 7.47 7.79 None
+1 3003 scaled 1.88 550 17.07 17.24 None
+Maximum mismatch from original moving gap (mm) 0.013024895793137148
+Selected four-loss replays. Threshold for moving fitting alone.
+start draw rule gap_in_at_530 station_in_at_1.88
+0 2767 fixed 0.919 None
+0 2767 scaled 1.622 508.5
+1 3003 fixed 0.916 None
+1 3003 scaled 1.398 475.8
+Control. Hold the 1.88 in mount still, expand the tank by 1 in instead.
+start draw rule moving_min affected_side_first_s
+0 12 fixed 19.72 None
+0 12 scaled -16.23 0.694
+0 2767 fixed -1.37 0.59
+0 2767 scaled -19.0 0.454
+1 153 fixed 22.35 None
+1 153 scaled 22.35 1.24
+1 3003 fixed -1.05 0.508
+1 3003 scaled -13.24 0.404

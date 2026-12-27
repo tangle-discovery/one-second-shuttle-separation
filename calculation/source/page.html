@@ -1,0 +1,215 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>One second • Shuttle separation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#07080a;color:#f4f3ef;font:16px/1.4 Arial,sans-serif;overflow:hidden;--gold:#ffb466;--edge:clamp(18px,4.8vw,80px)}canvas{touch-action:none;display:block;outline:none}#stage{cursor:ew-resize}header,footer,aside,nav,#plot,#caption,#notes{position:absolute}header,footer,#caption,#plot{pointer-events:none}header,footer,nav{left:var(--edge)}header,nav{top:5%}h1{font-size:clamp(26px,3.2vw,58px);line-height:1;letter-spacing:-.045em;margin:12px 0 0;font-weight:500}small,.meta,nav button{display:block;font:12px/1.5 monospace;letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
+nav{left:auto;right:var(--edge);display:flex;gap:24px}button,a{cursor:pointer;color:inherit;pointer-events:auto}button{background:none;border:none;font:inherit;padding:6px 0}nav button{color:#acafb7;border-bottom:1px solid #515459;letter-spacing:.04em}nav .active{color:var(--gold);border-color:currentColor}
+footer{bottom:6%;max-width:74%;font-size:clamp(14px,1.35vw,20px)}footer small{margin-bottom:8px}#notes{right:var(--edge);bottom:5.5%;font-size:14px;color:#b6b9bc}#caption{right:var(--edge);top:17%;text-align:right;font-size:14px;color:#c3c7cb}#caption b{font:32px monospace;display:block;color:var(--gold);letter-spacing:-.06em}#plot{width:42%;height:15%;right:var(--edge);bottom:13%}
+dialog{background:#17191c;color:#eceae5;border:1px solid #454647;padding:28px;width:min(550px,93vw);line-height:1.55}dialog::backdrop{background:#000b}dialog button{float:right;color:var(--gold)}dialog h2{letter-spacing:-.03em}dialog a{color:var(--gold)}dialog p{color:#c4c7ca} #play{color:var(--gold);margin-right:14px} [hidden]{display:none!important}
+@media(max-width:700px),(max-aspect-ratio:1/1){nav{left:var(--edge);right:var(--edge);justify-content:space-between;top:3%;gap:clamp(7px,3vw,20px)}header{top:12%}#caption{font-size:12px;top:24%;right:var(--edge)}#caption b{font-size:23px}#plot{width:90%;height:11%;bottom:17%}footer{bottom:5%;max-width:72%}#notes{bottom:5%}small,.meta,nav button{font-size:clamp(9px,2.5vw,11px)}h1{font-size:29px}}
+@media(max-height:510px){header{top:2%}h1{font-size:22px;margin-top:0}footer{bottom:3%;font-size:13px}nav{top:2%}#plot{height:13%}#caption b{font-size:19px}#notes{bottom:1%}}
+html,body{width:100%;height:100%;overflow:hidden}#stage{position:fixed;inset:0;width:100vw!important;height:100dvh!important}
+dialog{overscroll-behavior:contain;overflow-x:hidden;overflow-wrap:anywhere}dialog form{position:sticky;z-index:1;top:0}dialog button{padding:6px 12px;background:#17191c}
+@media(max-width:700px){dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:20px 20px 50px;border:0;line-height:1.42}}
+
+#flight{position:absolute;inset:0;pointer-events:none}#flight button{pointer-events:auto}
+.cluster{position:absolute;display:grid;grid-template-columns:repeat(4,42px);gap:6px}
+.cluster label{grid-column:1/-1;font:12px monospace;text-transform:uppercase;letter-spacing:.12em;color:#dcdcdf}
+.cluster button{height:42px;border-radius:50%;font:13px monospace;color:#ffcd8f;border:1px solid #ae834e;background:#231d17}
+.cluster button:hover{border-color:#fff}
+.cluster button[aria-pressed=true]{border-color:#575d65;background:#111318;color:#a3a4ac;text-decoration:line-through}
+.left,#compare{left:var(--edge)}.right{right:var(--edge)}.right label{text-align:right}.nose{top:27%}.aft{bottom:27%}
+#compare{position:absolute;top:49%;transform:translateY(-50%);line-height:1.5;font-size:clamp(14px,1.35vw,20px);max-width:26vw}
+#compare strong{display:block;font-size:clamp(22px,3vw,45px);letter-spacing:-.03em;font-weight:400}
+#compare span{font-size:14px;color:#d3d3d3}#compare .ghost{color:#87cedc}
+#actions{position:absolute;right:var(--edge);bottom:12%;display:flex;gap:15px;font-size:14px;color:var(--gold)}
+#verdict{text-align:left;position:absolute;top:17%;left:var(--edge);font-size:14px;color:#cbc9c7}
+#rule{font:11px monospace;position:absolute;right:var(--edge);top:49%;color:#acacac;max-width:168px;text-align:right}
+.wide #caption{top:12%}.wide #kicker{color:#ffb466}
+@media(max-width:1000px){.cluster{grid-template-columns:repeat(2,40px)}.cluster button{height:40px}#compare span{font-size:12px}#rule{max-width:115px}nav{gap:10px}}
+@media(max-width:740px),(max-aspect-ratio:1/1){
+ nav{flex-wrap:wrap;gap:3px 8px}nav button{font-size:clamp(9px,2.45vw,13px);letter-spacing:0}
+ .wide header{top:9%}.wide #caption{top:9%;font-size:12px}.wide #kicker{font-size:9px}.wide #verdict{top:16%;font-size:12px}
+ .cluster{grid-template-columns:repeat(2,36px);gap:4px}.cluster button{height:36px;font-size:12px}
+ .nose{top:27%}.aft{bottom:31%}.left{left:3%}.right{right:3%}
+ .cluster label{font-size:9px;letter-spacing:.025em}
+ #compare{top:71%;left:5%;transform:none;max-width:90vw;font-size:14px}
+ #compare strong{font-size:18px;display:inline;margin:0 8px}#compare span{font-size:11px}
+ #actions{left:5%;right:auto;bottom:14%;gap:16px;font-size:13px}#rule{display:none}
+ .wide footer{bottom:3.6%;font-size:12px}.wide #notes{bottom:3%}.wide footer small{font-size:10px}
+}
+@media(max-height:560px) and (orientation:landscape){.cluster{grid-template-columns:repeat(4,34px)}.cluster button{height:34px}.nose{top:24%}.aft{bottom:24%}#verdict{top:15%;font-size:11px}#compare{font-size:12px}.wide #caption{top:11%;font-size:10px}#actions{bottom:8%}}
+#prior{color:#93d8e7;font:13px monospace;margin-top:4px}
+@media(max-width:740px){#prior{font-size:10px}.wide #verdict{font-size:10px}.wide #kicker{font-size:8px}.wide #actions{gap:12px}#compare{max-width:94vw}#compare span{font-size:10.5px}.wide #caption{font-size:11px}}
+@media(max-width:380px){#actions button{font-size:11px}.wide #verdict{max-width:45vw}#compare span{font-size:10px}#compare strong{font-size:16px}}
+
+.wide #caption{pointer-events:auto;cursor:pointer}
+.wide #caption:after{content:"See gap ↗";display:block;color:var(--gold);margin-top:4px}
+.wide.detail #caption:after{content:"Back to flight ↙"}
+.wide.detail #stage{opacity:0}
+.detail .cluster,.detail #rule,.detail #compare,.detail #verdict{display:none}
+#slice{display:none;position:absolute;top:28%;left:50%;transform:translateX(-50%);width:min(80vw,58vh,570px);text-align:center;line-height:1.45;color:#d0d2d6}
+.detail.wide #slice{display:block}
+#slice svg{display:block;width:100%;max-height:29vh;margin:auto}
+#slice p{font-size:14px;margin:0 auto 4px}
+#slice small{margin-bottom:7px;font-size:11px}
+#slice strong{font-size:20px;font-weight:400;letter-spacing:-.03em}
+@media(max-width:740px),(max-aspect-ratio:1/1){#slice{top:30%;width:90%}#slice svg{max-height:25vh}#slice p{font-size:13px}}
+@media(max-height:510px){#slice{top:21%;width:55%}#slice svg{max-height:25vh}#slice p{font-size:11px}#slice small{margin:0}#slice strong{font-size:15px}}
+
+#slice svg{margin:10px 0}
+#slice.two{top:25%;width:min(89vw,105vh,900px)}
+#slice.two section{display:flex;gap:1.2em;justify-content:center;margin:24px 0}
+#slice.two section div{width:48%}
+#slice.two section div+div small{color:#93d8e7}
+#slice.two svg{max-height:22vh}
+#slice.two small{font-size:12px;letter-spacing:0}
+@media(max-width:740px){
+ nav{justify-content:flex-start;gap:3px 4.5vw}nav button:nth-child(n+4){margin-left:0}
+ #slice.two{top:27%;width:95%}
+ #slice.two section{display:block;margin:0}
+ #slice.two section div{width:100%;margin-bottom:8px}
+ #slice.two strong{font-size:16px}
+ #slice.two small{margin-bottom:0;font-size:10px}
+ #slice.two svg{max-height:13vh;margin:4px auto}
+}
+@media(max-height:740px) and (orientation:portrait){
+ .wide #verdict{top:19.5%}#plot{bottom:21%;height:10%}
+ .wide h1{font-size:22px;margin-top:6px}
+ .wide #caption{font-size:10px}.wide #caption b{font-size:18px}
+ .wide #actions{bottom:11.5%}#compare{top:70%}
+ .nose{top:27.5%} .aft{bottom:31%}
+ .wide footer small{font-size:9px}#slice.two svg{max-height:12vh}
+ #slice.two{top:25%}#slice p{font-size:11px}
+ nav{gap:3px 3.3vw}
+}
+@media(max-height:660px) and (orientation:portrait){
+ .wide #actions{bottom:11.7%}.wide footer{bottom:2%;max-width:73%;line-height:1.15}
+ .wide footer small{margin-bottom:1px}.wide #guide{font-size:10px}
+ .wide #notes{font-size:12px;bottom:1.8%}
+ .wide #play{margin-right:5px}
+ #compare{font-size:10px;line-height:1.22}#compare span{font-size:9.5px}
+ #compare strong{margin:0 4px;font-size:15px}
+ #plot{bottom:23%}
+ nav button{font-size:8.5px}nav{gap:1px 2vw}
+}
+body:not(.wide) #air{display:none}
+#mark{position:absolute;width:38px;height:38px;transform:translate(-50%,-50%);border-radius:50%;border:0;z-index:1;pointer-events:auto}
+#mark:after{content:"";display:block;margin:auto;width:10px;height:10px;border-radius:50%;border:2px solid #ffbe67;box-shadow:0 0 0 1px #000,0 0 8px #000;background:#15171f88}
+#mark:hover:after{border-color:white}
+#actions{gap:14px}
+@media(max-width:740px){.wide #verdict{max-width:53vw}.wide #actions{gap:clamp(7px,2.8vw,15px);font-size:12px}}
+@media(max-width:380px){.wide #actions{gap:2.35vw}.wide #actions button{font-size:10.5px}}
+#reading{margin:20px 0;padding:16px 0;border-top:1px solid #373940;border-bottom:1px solid #373940}
+#reading p{font-size:14px;margin:10px 0}
+#reading button{position:static;float:none;color:var(--gold);padding:7px 0;border-bottom:1px solid #846445;margin-right:22px}
+#residual svg{display:block;width:100%;margin-top:14px}
+#example{line-height:1.15}
+#example span{display:block;color:#d7c9b3;font-size:.88em;margin-top:3px}
+#actions{align-items:center}
+@media(max-width:380px){.wide #actions{gap:2vw}}
+#rankPanel{margin:15px 0;border-bottom:1px solid #494949;padding-bottom:10px}
+#rankPanel h2{margin:7px 0 0;color:#f8f7f2}
+#rankPanel svg{display:block;width:100%}
+#rankPanel .legend{display:flex;gap:20px;justify-content:center;font-size:14px;color:#aaa}
+#rankPanel .legend span:before{content:"■ ";color:#474b51}
+#rankPanel .legend span:first-child:before{color:#ffb466}
+#rankPanel .legend span:nth-child(2):before{color:#93d8e7}
+#rankPanel button{position:static;float:none;display:flex;align-items:center;justify-content:space-between;width:100%;border-top:1px solid #444;padding:11px 0;font:14px monospace;color:#dadada}
+#rankPanel button b{color:var(--gold)}
+#rankPanel button span:last-child{min-width:116px;text-align:right}
+#rankPanel button:hover{background:#242628}
+#rankPanel p{font-size:15px;margin:10px 0}
+.now{color:#ffbf77}.now:after{content:" ↗"}
+@media(max-width:380px){.wide #verdict{max-width:49vw;font-size:9px}}
+#slice p.paired{color:#93d8e7}#compare .ghost span{font-size:inherit;color:inherit}
+@media(min-width:741px) and (orientation:landscape){
+ .wide #caption:after{position:absolute;right:100%;top:4px;white-space:nowrap;margin-right:18px}
+ .wide #caption b{font-size:clamp(18px,3.6vh,32px)}
+ .wide #caption{font-size:clamp(11px,1.8vh,14px)}
+ .wide #prior{font-size:clamp(10px,1.6vh,13px)}
+}
+#inspectEdges{display:block;color:var(--gold);margin:6px 0 0 auto;pointer-events:auto;font-size:14px}
+#twins{position:absolute;top:25%;left:50%;width:min(80vw,102vh,960px);height:36%;transform:translateX(-50%);text-align:center;pointer-events:none}
+#petals{width:100%;height:100%}
+#secNote{font:13px monospace;color:#9fe1f2;display:block;margin-top:6px}
+@media(max-width:740px),(max-aspect-ratio:1/1){
+ #twins{width:95%;top:35%;height:30%}
+ #secNote{font:clamp(10px,2.5vw,13px) Arial}
+ #inspectEdges{font-size:12px}
+ .edges #caption{top:22%;font-size:11px}
+ .edges #caption b{font-size:19px}
+}
+@media(max-height:670px) and (orientation:portrait){
+ .edges #caption{top:22%;font-size:10px}.edges #caption b{font-size:15px}
+ #twins{top:36%;height:27%}#inspectEdges{margin-top:1px}
+}
+.edges #stage{opacity:0}
+#along{position:absolute;right:var(--edge);top:40%;color:var(--gold);font-size:14px}
+.detail #along{display:none}
+@media(max-width:740px),(max-aspect-ratio:1/1){
+ #along{right:3%;top:46%;font-size:11px;transform:translateY(-50%)}
+}
+@media(max-height:710px) and (orientation:portrait){#along{top:48%;font-size:10px}}
+@media(min-width:741px) and (max-width:1000px) and (orientation:landscape){
+ .cluster{grid-template-columns:repeat(4,36px);gap:4px}.cluster button{height:36px;font-size:12px}
+ #along{top:43%;transform:translateY(-50%)}#rule{top:48%;max-width:150px}
+ #compare{line-height:1.27;max-width:21vw}
+ #compare span{font-size:11px}#compare strong{font-size:22px}
+}
+@media(min-width:741px) and (max-height:640px) and (orientation:landscape){
+ #rule{display:none}#along{top:49%;transform:translateY(-50%)}
+ .cluster{grid-template-columns:repeat(4,34px)}.cluster button{height:34px}
+}
+ .familycheck{border-top:1px solid #464646;margin-top:20px;padding-top:8px}
+ .familycheck table{width:100%;border-collapse:collapse;font:14px monospace;color:#f4f1ea}
+ .familycheck td,.familycheck th{text-align:right;border-bottom:1px solid #404246;padding:8px 0}
+ .familycheck th{font:12px Arial;color:#b1b4ba}
+ .familycheck td:first-child,.familycheck th:first-child{text-align:left}
+ .familycheck td:nth-child(2){color:var(--gold)}
+ .familycheck td small{font-size:12px;text-transform:none;letter-spacing:0;color:#9bdeed}
+ @media(max-width:365px){.familycheck td{font-size:12px}.familycheck td small{font-size:10px}}
+dialog{scroll-padding-top:50px}
+dialog form{height:40px;background:#17191c;margin:0;top:-1px}
+dialog form button{float:right}
+</style>
+<canvas id="stage" tabindex="0" aria-label="Drag horizontally or use arrow keys"></canvas>
+<header><small id="kicker">Space Shuttle &nbsp; / &nbsp; Separation motor</small><h1>One of sixteen.</h1></header>
+<nav><button class="active" id="parts">01 &nbsp; Apart</button><button id="burn">02 &nbsp; Hold</button><button id="silent">03 &nbsp; Silence</button><button id="air">Air fixed ⇄</button><button id="temp" hidden>129.5°F ⇄</button><button id="family" hidden>Aft sealed ⇄</button></nav>
+<section id="twins" hidden><canvas id="petals" aria-label="Two estimates of the same tooth of fuel in cross section"></canvas><span id="secNote"></span></section><aside id="caption"></aside><canvas id="plot" hidden></canvas>
+<footer><small id="status"></small><button id="play" hidden>▶ Replay</button><span id="guide"></span></footer>
+<button id="notes">Evidence ↗</button>
+<section id="flight" hidden><button id="along" aria-pressed="false">End view ↻</button><button id="mark" aria-label="Inspect nearest gap"></button><div id="slice"></div><button id="verdict" aria-label="Why does the closest motor change?"></button><div id="compare"></div><div id="actions"><button id="one">At 1 s</button><button id="pin">Pin gap</button><button id="startState"></button><button id="example">Show contact</button><button id="reset">Reset</button></div><div id="rule">Jet drawing rule<br>One per cluster<br>Width ∝ √thrust</div></section>
+<dialog id="info"><form method="dialog"><button>Close ×</button></form>
+<div id="rankPanel"></div><h2>Which end matters?</h2>
+<p><b>End view</b> looks up from the tails. The boosters move away from you in the side view. Their outlines can overlap the tank while the surfaces are still apart. Switch views at the same instant, then use <b>See gap</b> to measure the closest pair.</p><p>Every single loss tied at the starting inch in 2,000 paired trials per start. No motor came last on its own over the full interval. With the fittings at the drawing stations, at one second and +15° slip, left tail motor LT4 left least room in 1,837 trials with fixed air and 1,790 with scaled air. Both fall below the 95% threshold. Which motor matters most is <b>not settled</b>.</p>
+<p><b>Change</b> moves the fittings between the first estimate and the drawing stations. It keeps the same motion. The <a href="https://ntrs.nasa.gov/citations/19880072608" target="_blank">tank drawing</a> and the <a href="https://archive.org/download/GandalfDDI-SpaceShuttleDocuments/SSME_MPS_Info/KSC_TIM/SRB%20Illustrated%20Systems%20Schematics.pdf#page=78" target="_blank">forward joint</a> put the interfaces at booster stations 442.675 and 1,515 inches. My first guess was 530 and 1,680. It made LT4 look decisive at one second. The drawings locate attachment planes. The precise edges left behind after release are unknown.</p>
+<p><b>Rare case</b> switches to a selected trial that touched with scaled air. <b>My case</b> restores your previous motors, rule and time. With drawing stations at +15°, trial 2482 loses all four right nose motors. The booster fitting touches at 0.614 s. The fixed correction leaves 0.53 inches. Tap the amber circle to compare. <b>Other draw</b> shows another contact. Changing fittings during an example selects a different trial.</p>
+<p><b>Air fixed</b> keeps the jet contribution to the air loads on its original schedule. <b>Air scaled</b> reduces it in proportion to motors still active, separately on the affected booster and on the central vehicle. Only one booster can lose motors in this view. Selecting the other side restores the first. Neither rule has been measured for large losses. Switching rules or selecting a motor exits the selected draw.</p>
+<p>With all four right nose motors silent at +15°, 4 of 5,000 fixed trials touched and 32 of 5,000 scaled trials touched. Moving the fittings back to my first estimate gave 1 and 2. The results show how much assumed geometry matters. The crew’s safe loss count is unknown.</p>
+<p><b>Which end, and which motor?</b> We used a whole sphere for the end of the lower strut. Suppose only part remains, including an arc 30° up and down. The drawing cannot confirm that. With fixed air and −8.8° slip, at one second a tail loss still leaves the least room in all 2,000 trials. LT4 alone could lead in at most 1,422. With no constraint on which part remains, this check cannot rank them.</p>
+<p>How much does the assumed balance matter? The <a href="https://ntrs.nasa.gov/citations/19850008599" target="_blank">parachute team</a> described the whole booster during reentry. That suggests a balance point near station 1,272 inches. Using the first fitting estimate and holding the balance there with inertia scaled from an <a href="https://ntrs.nasa.gov/citations/19740005466" target="_blank">older design</a> gave 10 scaled contacts in 5,000 for the same four right nose losses at +15°. The single losses still tied. The reentry estimate is a check on the assumptions. No measured balance at release is available here.</p>
+<p>At the +15° start, try LN1 at one second. The nose loses a median 2.01 m of downward travel, with a middle 95% range of 1.77 to 2.28 m. LT1 instead costs the tail 0.92 m, range 0.82 to 1.04 m. These medians use 2,000 draws. The screen follows a single central path, which loses 2.02 m at the nose. The forward fittings set the minimum in both cases.</p>
+<p>For one silent motor, <b>Gap lost</b> gives the median difference from a healthy run and the middle 95% of 2,000 paired trials at the nearest 0.05 s. A negative difference means extra space. <b>Gap now</b> follows one central path. The nose and tail swing in opposite directions when one motor falls silent. The blue outline follows a healthy booster. In this oblique view the booster can appear to cross the tank. Tap the gap to look along the shortest line between surfaces. The section zooms at each instant. A dot marks a lug modelled as a point. The number beside it compares how far the selected end has moved down. The closest gap is a different measurement. Choose Pin gap to keep that path in memory, then change motors. Both gaps follow the same clock. Unpin to play each change automatically.</p>
+<p>Each booster has four checks. Two cover the forward fittings, one the lower strut stub and one the two skins. The forward fitting starts just one inch away. The opposing fitting starts 1.88 inches away. I misread that as 1.39 in the first model. Correcting it removed the three fitting contacts in the first set of replays. When every run has the same smallest gap at release, the ranking is a tie.</p>
+<p>“Sole worst” counts cases where one silent motor alone left the smallest gap of all sixteen. The screen reports the highest share, with ties excluded from the wins. The travel range uses the middle 95% of 200 paired draws in the sweep, or 5,000 in the longer check. The lost gap compares your pick with the healthy case in each of 2,000 draws at the nearest 0.05 s. A minus means more clearance. Contact counts come from the selected side. The single-loss count uses all 2,000 trials. Both shapes share the force record. The clock mixes the two test impulses equally for this view. A gain means the end moved farther down. A negative endpoint in a range means the sign of that change can reverse. Contact stops the central path if a modelled gap closes.</p>
+<p>These are approximate shapes and tunnel loads. Both air corrections extrapolate beyond the tunnel measurements. The amber mark locates the controlling pair approximately on the illustration. The tank stands for the whole central vehicle. Each cluster’s faint jet is a drawing rule, with width proportional to the square root of thrust. Silent motors keep their mass. Neither this estimate nor a clear path establishes a safe failure count.</p>
+<p>Starts and fittings follow the open pages of <a href="https://ntrs.nasa.gov/citations/19760006102" target="_blank">the 1975 study</a>. Air loads use <a href="https://ntrs.nasa.gov/citations/19780072070" target="_blank">IA142</a> and <a href="https://ntrs.nasa.gov/citations/19760014177" target="_blank">IA111</a>. Gaps use simplified surfaces. The balance point, ship inertia and air between measured rows remain uncertain.</p>
+<h2 id="pulse">The last fifth</h2>
+<p>Sixteen small motors pushed the two spent boosters away from the Shuttle. At the bend in the hot pressure trace, the test clock counted 0.612 seconds of main burn. The motor had delivered 14,600 of its 18,455 pound-seconds. The difference is 20.9%. In the cold test the share was 19.3%.</p>
+<p>The clock here starts with the pressure record. The main interval starts a little later. The curve uses my readings of the <a href="https://ntrs.nasa.gov/citations/19950018020" target="_blank">1994 test</a>, figures 5.2-1 to 5.2-5. Estimated push scales my readings of stand force separately before and after the knee to match the two published totals. Two independent agents found that the unscaled area to two seconds exceeds action impulse by 3.0% hot and 3.9% cold. The main interval alone agrees within 0.18%. The drawing places the end of action in the falling tail without giving a numeric cutoff.</p>
+<h2>How much of one tooth is left?</h2><p>In Hold, tap <b>Compare cuts</b>. Both faces show one of sixteen teeth at the middle of the case. The curved top is the wall. Gold tracks the median edge. Blue shows the middle 95% of the edges from 100 refits at each angle. Each percentage compares the fuel area in this slice with its starting area. The dot marks the family on the pressure chart.</p><p>The clock samples these cuts every 0.01 s. Both fits use the same two pressure traces. The bands leave out possible errors in our assumptions. The two historical fits lay outside the synthetic test ranges on eight and nine of eleven quantities. A thin band cannot settle which end condition flew.</p><h2>Was the early bump erosion?</h2><p>At 100 milliseconds a pressure test across 200 possible shapes gave an upper endpoint of 4.09 mm/s at the back of the port. That assumes two particular flow profiles and a one-sided 95% reading allowance. The result changed with the end condition. Neither model could be ruled out for both families. The <a href="https://ntrs.nasa.gov/citations/20140012534" target="_blank">blowing-wall estimate</a> stayed below its threshold after the imposed rise. The actual rate is unknown.</p>
+<h2>Two cuts still fit.</h2>
+<p>Amber follows the selected test. Grey follows the other. Blue shows the fitted pressure and the middle 95% of 100 refits. I allowed 30 psi and 8 milliseconds of reading error. Switch the aft face to see two versions of the same section. The front moves with computed burn depth. Orange on the fuel tracks pressure.</p>
+<p>With a protected end the hot and cold pressure errors were 18 and 24 psi RMS. If the end burns they were 17 and 25. Holding the hot geometry and adjusting only the cold rate gave 49 and 45 psi on the cold test.</p>
+<section id="reading"><small>Where the pressure fit misses</small>
+<p>Above zero, the calculated pressure is too high. The grey strip covers the estimated reading error of ±30 psi. Colour shows the middle 95% of local refits.</p>
+<button id="whichTest"></button><button id="whichEnd"></button><div id="residual"></div>
+<p>The white dot marks the largest miss. Open the motor at that instant.</p>
+<button id="worst"></button></section>
+<p>Both fits reached the narrowest slot allowed in the search. Both needed faster burning than the published reference suggests. Three planted values fell outside the refit bands. A change of numerical library moved one of them back inside. The section is a mid-length estimate repeated along the case. Its shape is unresolved.</p><p>I tested the inversion again on synthetic cases. Wider intervals recovered all eleven inputs together in 95 of 100 fresh trials per family. Only the outer tip and the rounding narrowed consistently in both families. The test used the correct end condition and an exact starting weight, advantages we lack for the flown grain.</p>
+<p>The throat is a one-dimensional radial heat estimate using the <a href="https://github.com/tangle-discovery/rocket-handbook/tree/5be7fa5/bsm" target="_blank">handbook</a> heat transfer estimate. The case side is insulated in this calculation. No fired temperature has been unsealed.</p>
+<p>The 20° nozzle follows <a href="https://ntrs.nasa.gov/citations/19820014433" target="_blank">drawing 2-4</a>. The flight cover follows <a href="https://ntrs.nasa.gov/citations/19850008633" target="_blank">figures 7 to 9</a>. Its 166° rest is published. Opening time, fine details and separation of parts are illustrative. The parts have no clearance proof. The independent thermal check and flight clearances remain open.</p>
+<p>The <a href="https://disco.tangle.tools/posts/4e68acbd1527905362288d873dc3c178" target="_blank">round-spike engine by Engine Teams</a> showed a passage twice in one cut. Here the cut moves through time.</p>
+<p>On a keyboard press 1, 2 or 3 to change views. Arrows step through the view. Home and End jump to the limits. Space plays or stops time.</p><small>Calculated, never built.</small><code style="overflow-wrap:anywhere;font-size:10px">HASH</code>
+</dialog>
+<script>if(!document.querySelector('canvas').getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true}))document.querySelector('h1').innerText='Open in a WebGL 2 browser.'</script>
+<script>CODE</script></html>

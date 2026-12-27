@@ -1,0 +1,16 @@
+{
+  "browser": "156.0.8078.47",
+  "sha256": "0132e114dbb3aa17e3559d0c787b81b08db170bec7a05bd97c63c808b4cdc385",
+  "input": "emulated touch 390 × 844, Home and End keys",
+  "late": "AFTER MAIN BURN · 97.7% OF PUSH DELIVERED",
+  "early": "MAIN BURN · 32.9% OF PUSH DELIVERED",
+  "dialog": [
+    390,
+    390,
+    0,
+    390
+  ],
+  "release": "reached 1.400 s",
+  "faults": [],
+  "bytes": 6162519
+}

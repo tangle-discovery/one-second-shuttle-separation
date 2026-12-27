@@ -1,0 +1,6 @@
+0 0 draw 50 side 1 mask 15 closest [0.1487 0.0138 0.0164 0.3274] when [0.81  0.396 0.6   0.38 ] touch [-1. -1. -1. -1.] refined [-1. -1. -1. -1.]
+0 1 draw 50 side 1 mask 15 closest [ 0.1194  0.0067 -0.      0.3249] when [0.864 0.436 0.66  0.39 ] touch [-1.    -1.     0.652 -1.   ] refined [-1.    -1.     0.652 -1.   ]
+fixed gap at scaled touch 0.0177 m
+1 0 draw 131 side 0 mask 15 closest [0.1671 0.0025 0.0079 0.3342] when [0.686 0.43  0.574 0.474] touch [-1. -1. -1. -1.] refined [-1. -1. -1. -1.]
+1 1 draw 131 side 0 mask 15 closest [ 0.1483 -0.005  -0.0055  0.3298] when [0.722 0.456 0.614 0.484] touch [-1.     0.362  0.51  -1.   ] refined [-1.     0.362  0.51  -1.   ]
+fixed gap at scaled touch 0.00482 m

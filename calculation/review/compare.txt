@@ -1,0 +1,24 @@
+1200 STEEL NOZZLE · PUBLISHED TILT 20°
+1200 1.000 s
+Gap now · 39.3 in
+Left lower stub
+LN1 · 39.3 in pinned 1.000 s
+Gap now · 31.0 in
+Left lower stub
+LN1 · 39.3 in pinned
+390 STEEL NOZZLE · PUBLISHED TILT 20°
+390 1.000 s
+Gap now · 39.3 in
+Left lower stub
+LN1 · 39.3 in pinned 1.000 s
+Gap now · 31.0 in
+Left lower stub
+LN1 · 39.3 in pinned
+360 STEEL NOZZLE · PUBLISHED TILT 20°
+360 1.000 s
+Gap now · 39.3 in
+Left lower stub
+LN1 · 39.3 in pinned 1.000 s
+Gap now · 31.0 in
+Left lower stub
+LN1 · 39.3 in pinned

@@ -1,0 +1,136 @@
+[
+  {
+    "gate": 1,
+    "name": "Shape and mass",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "Hot-fit cold error 45.4 and 49.2 psi. New calibrated synthetic intervals cover 95 of 100 unseen cases per family.",
+    "error": "Three planted misses. WENO sectional area agrees within 0.433% against refined rays. Original tables miss the local limit. Full 3D propagation and mass checks open.",
+    "command": "cd source && bash reproduce.sh",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 2,
+    "name": "Tunnel and mechanics",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "Normal 0.72334, side 0.26821 on plot and 0.24790 by ratio, inferred axial 0.60147. Mirror gap error 0 m. Peak balance residual 5.63e-9 at 0.5 ms.",
+    "error": "Axial check conditional on estimated offsets and equal angles. Conservation tested on 24 loaded body cases per step.",
+    "command": "cd source && bash reproduce.sh",
+    "maker": "lead agent",
+    "checker": "Independent conservation agent for integrator. Lead agent for moment.",
+    "passed": true,
+    "drawing_hash": "f6970c9b2ffd0a3f83b217d786c333428de64de2830e76bc38cdaaf621b4dd67"
+  },
+  {
+    "gate": 3,
+    "name": "Paired map",
+    "hash": "f6970c9b2ffd0a3f83b217d786c333428de64de2830e76bc38cdaaf621b4dd67",
+    "value": "Shared draws. Whole interval 0% unique worst, 100% ties. At 1 s and +15 degrees, LT4 worst in 1837 of 2000 fixed, 1790 scaled. Not settled. Four right nose losses touch 4 and 32 times in 5000. Both starts and sides complete for all 256 masks.",
+    "error": "Checks cover pairing, reporting, and enumeration. Unknown fitting offsets, air response and load scatter prevent a safe count.",
+    "command": "cd source && bash reproduce.sh",
+    "maker": "lead agent",
+    "checker": "Lead agent plus independent version 17 reviewer for masks and counts. See review/judge17/count.log and review/patch18.md for the separate surface audit.",
+    "passed": true,
+    "first_estimate_hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  },
+  {
+    "gate": 4,
+    "name": "Blind tests",
+    "hash": "52b4fe745a1974defa3e631599cd02165180d364d87e67cc15891ab264b9f21f",
+    "value": "Four local forecast digests",
+    "error": "No public commitment or comparisons. K5 rank unresolved. Original K5 prediction used the misread moving fitting clearance.",
+    "command": "sha256sum forecasts/*.csv",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 5,
+    "name": "Erosion",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "200 refits, two tests. Pointwise 95% reading cap at 100 ms. Largest conditional profile endpoint 4.09 mm/s. Neither law excluded across both families.",
+    "error": "No independent posterior or simultaneous bound. Imposed rise and reduced thermal and shape feedback.",
+    "command": "cd source && bash reproduce.sh",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 6,
+    "name": "Thermal grid, thrust line, plume and door",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "Max 2.39 K between the two finer radial grids",
+    "error": "Transfer coefficient assumed. Other checks open.",
+    "command": "cd source && .venv/bin/python heat.py",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 7,
+    "name": "Independent computation",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "Second agent end-pressure errors below 0.4% and four no-air travels within 2%. First agent travel failed with wrong axial direction.",
+    "error": "Raw two-second impulse high by 3.03% hot, 3.86% cold. Both exceed 2%.",
+    "command": "python review/independent2.py",
+    "maker": "lead agent",
+    "checker": "Independent-check and newcomer agents",
+    "passed": false
+  },
+  {
+    "gate": 8,
+    "name": "Evidence attached to geometry",
+    "hash": "f6970c9b2ffd0a3f83b217d786c333428de64de2830e76bc38cdaaf621b4dd67",
+    "value": "Marked nearest pair, sampled every 2 ms for contact examples. Tap to compare one draw with two different air corrections.",
+    "error": "Some illustrative motion. Labels incomplete. No full solids proof.",
+    "command": "node review/touch.cjs",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 9,
+    "name": "Clean reproduction",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "Fresh local reconstruction in stages. The original 35 files and 7 follow-up checks matched byte for byte, including the current HTML.",
+    "error": "Commands run in groups after an interruption. No independent changed-temperature test, full clean secondary study or public repository.",
+    "command": "cd source && bash reproduce.sh",
+    "maker": "lead agent",
+    "checker": "Lead agent. See review/regression.md and review/phase3.log.",
+    "passed": false
+  },
+  {
+    "gate": 10,
+    "name": "Solids and travel",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "not on file",
+    "error": "not on file",
+    "command": "not on file",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 11,
+    "name": "Performance",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "not on file",
+    "error": "not on file",
+    "command": "not on file",
+    "maker": "lead agent",
+    "checker": "not on file",
+    "passed": false
+  },
+  {
+    "gate": 12,
+    "name": "Visitors",
+    "hash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+    "value": "Unaided agent visits on the drawing and two-shape versions. No human panel.",
+    "error": "No 10-person novice panel.",
+    "command": "node review/verify.cjs",
+    "maker": "lead agent",
+    "checker": "See review/distance20.md, review/visit18.md and earlier visits.",
+    "passed": false
+  }
+]

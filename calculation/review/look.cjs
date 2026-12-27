@@ -1,0 +1,22 @@
+const {chromium}=require('playwright-core'),assert=require('assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox','--enable-unsafe-swiftshader']})
+ try{for(let [width,height] of [[850,690],[390,844],[1224,704],[320,568]]){
+ const p=await b.newPage({viewport:{width,height},hasTouch:true})
+ const errors=[];p.on('pageerror',e=>errors.push(e))
+ await p.goto('file://'+process.cwd()+'/index.html')
+ await p.tap('#silent')
+ for(let id of ['RN2','RN1','RN3','RN4'])await p.tap('[aria-label="Silence '+id+'"]')
+ await p.keyboard.press('End')
+ let ref=await p.innerText('#caption')
+ await p.tap('#along')
+ assert.equal(await p.innerText('#caption'),ref)
+ await p.screenshot({path:'review/'+width+'end.png'})
+ await p.tap('#along');await p.screenshot({path:'review/'+width+'across.png'})
+ await p.tap('#example');await p.keyboard.press('End')
+ await p.tap('#along');await p.screenshot({path:'review/'+width+'hit.png'})
+ await p.tap('#mark');assert.match(await p.innerText('#slice'),/0.53 in/)
+ console.log(width,ref,errors)
+ assert.deepEqual(errors,[]);await p.close()
+ }}finally{await b.close()}
+})()

@@ -1,0 +1,60 @@
+0 L 256 patterns 0 contacts
+0 R 256 patterns 0 contacts
+1 L 256 patterns 0 contacts
+1 R 256 patterns 0 contacts
+0 0 0 0.0 LN1 0 ties 2000 loss_m 0.0
+0 0 0 0.4 LN1 578 ties 658 loss_m 0.014278
+0 0 0 0.6 LT4 1973 ties 0 loss_m 0.020027
+0 0 0 1.0 LT4 1835 ties 0 loss_m 0.295926
+0 0 0 1.4 LN1 766 ties 0 loss_m 0.920696
+0 0 1 0.0 LN1 0 ties 2000 loss_m 0.0
+0 0 1 0.4 LN1 1203 ties 6 loss_m 0.015006
+0 0 1 0.6 LT4 1938 ties 0 loss_m 0.024723
+0 0 1 1.0 LT4 1785 ties 0 loss_m 0.314609
+0 0 1 1.4 LN1 749 ties 0 loss_m 0.958589
+0 1 0 0.0 LN1 0 ties 2000 loss_m 0.0
+0 1 0 0.4 LN1 748 ties 561 loss_m 0.017571
+0 1 0 0.6 LT4 1569 ties 0 loss_m 0.02567
+0 1 0 1.0 LT4 1414 ties 0 loss_m 0.318245
+0 1 0 1.4 LN1 928 ties 0 loss_m 0.778993
+0 1 1 0.0 LN1 0 ties 2000 loss_m 0.0
+0 1 1 0.4 LN1 1084 ties 118 loss_m 0.0198
+0 1 1 0.6 LT4 1599 ties 0 loss_m 0.029089
+0 1 1 1.0 LT4 1442 ties 0 loss_m 0.335656
+0 1 1 1.4 LN1 950 ties 0 loss_m 0.814667
+0 0 0 L 15 3 of 5000
+0 0 0 R 15 4 of 5000
+0 0 1 L 15 5 of 5000
+0 0 1 R 15 31 of 5000
+0 1 0 L 15 12 of 5000
+0 1 0 R 15 0 of 5000
+0 1 1 L 15 146 of 5000
+0 1 1 R 15 0 of 5000
+1 0 0 0.0 LN1 0 ties 2000 loss_m 0.0
+1 0 0 0.4 LN1 561 ties 708 loss_m 0.012142
+1 0 0 0.6 LT4 1975 ties 0 loss_m 0.020329
+1 0 0 1.0 LT4 1831 ties 0 loss_m 0.296536
+1 0 0 1.4 LN1 767 ties 0 loss_m 0.921227
+1 0 1 0.0 LN1 0 ties 2000 loss_m 0.0
+1 0 1 0.4 LN1 1243 ties 5 loss_m 0.01278
+1 0 1 0.6 LT4 1943 ties 0 loss_m 0.025099
+1 0 1 1.0 LT4 1784 ties 0 loss_m 0.315261
+1 0 1 1.4 LN1 749 ties 0 loss_m 0.958979
+1 1 0 0.0 LN1 0 ties 2000 loss_m 0.0
+1 1 0 0.4 LN1 736 ties 593 loss_m 0.015562
+1 1 0 0.6 LT4 1571 ties 0 loss_m 0.025974
+1 1 0 1.0 LT4 1416 ties 0 loss_m 0.31893
+1 1 0 1.4 LN1 929 ties 0 loss_m 0.778839
+1 1 1 0.0 LN1 0 ties 2000 loss_m 0.0
+1 1 1 0.4 LN1 1090 ties 137 loss_m 0.017515
+1 1 1 0.6 LT4 1600 ties 0 loss_m 0.029448
+1 1 1 1.0 LT4 1442 ties 0 loss_m 0.336588
+1 1 1 1.4 LN1 950 ties 0 loss_m 0.814723
+1 0 0 L 15 3 of 5000
+1 0 0 R 15 4 of 5000
+1 0 1 L 15 5 of 5000
+1 0 1 R 15 34 of 5000
+1 1 0 L 15 16 of 5000
+1 1 0 R 15 0 of 5000
+1 1 1 L 15 150 of 5000
+1 1 1 R 15 0 of 5000

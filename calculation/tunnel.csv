@@ -1,0 +1,5 @@
+test,figure,PDF_page,sting_psia,left_roll_deg,quantity,x,line_y,zero_y,pixels_per_unit,reading,check,hash
+IA142,2q,113,1200,0,normal_lbf,592,191,458,7.1,37.605633802816904,"manual, allow 3 pixels on line and zero",f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f
+IA142,2r,114,1200,0,side_lbf,551,130,31,-7.1,13.943661971830986,"manual, allow 3 pixels on line and zero",f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f
+IA142,2u,117,1200,0,jet_lbf,596,195,427,35.7,6.4985994397759095,"manual, allow 3 pixels on line and zero",f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f
+IA142,2s,115,1200,0,pitch_plot_units,529,237,326,18.0,4.944444444444445,"manual, allow 3 pixels on line and zero",f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f

@@ -1,0 +1,62 @@
+[
+  {
+    "test": "cylinder area",
+    "computed": 56.54866776438894,
+    "exact": 56.548667764616276,
+    "absoluteError": 2.2733814830644405e-10,
+    "tolerance": 1e-08,
+    "passed": true,
+    "cpu_s": 8.365999999981888e-06,
+    "parameters": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  },
+  {
+    "test": "half space temperature",
+    "computed": 0.15731096916334958,
+    "exact": 0.15729920705028513,
+    "absoluteError": 1.176211306444519e-05,
+    "tolerance": 3e-05,
+    "passed": true,
+    "cpu_s": 0.060297718999999916,
+    "parameters": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  },
+  {
+    "test": "thick cylinder hoop",
+    "computed": 1.6666666666683876,
+    "exact": 1.6666666666666667,
+    "absoluteError": 1.7208456881689926e-12,
+    "tolerance": 1e-08,
+    "passed": true,
+    "cpu_s": 0.019144603000000093,
+    "parameters": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  },
+  {
+    "test": "lip turn radians",
+    "computed": 1.597693061682882,
+    "exact": 1.597693061682882,
+    "absoluteError": 0.0,
+    "tolerance": 1e-10,
+    "passed": true,
+    "cpu_s": 8.048399999993627e-05,
+    "parameters": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  },
+  {
+    "test": "torque free spin return",
+    "computed": 1.124554994228862e-11,
+    "exact": 0.0,
+    "absoluteError": 1.124554994228862e-11,
+    "tolerance": 1e-08,
+    "passed": true,
+    "cpu_s": 0.09440464199999998,
+    "parameters": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  },
+  {
+    "test": "two spheres time of first contact",
+    "computed": 1.177124344467705,
+    "exact": 1.1771243444677046,
+    "absoluteError": 4.440892098500626e-16,
+    "tolerance": 1e-10,
+    "passed": true,
+    "cpu_s": 9.703800000004925e-05,
+    "parameters": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f"
+  }
+]

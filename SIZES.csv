@@ -1,0 +1,119 @@
+part,what,value,value_first_estimate_if_different,unit,kind,source,name_in_parameters_json
+motor,largest outside width,12.88,,in,published,NASA 19850008633,width
+motor,largest length,34.6,,in,published,NASA 19850008633,length
+motor,angle of the nozzle,20,,degrees,published,NASA 19850008633,cant
+motor,"throat, inside width",3.13,,in,published,NASA 20020016724,throat
+motor,"nozzle, exit area over throat area",5.826,,none,published,"NASA 19780072070, table IV",expansion
+motor,"nozzle, angle at the lip",8,,degrees,published,"NASA 19780072070, table IV",lip
+motor,slots in the fuel,16,,none,counted on a published drawing,"NASA 19820014433, figure 2-4",slots
+motor,length of the case,23.4,,in,scaled from a published drawing,NASA 19820014433,case
+cover,where it comes to rest,166,,degrees,published,NASA 19850008633,door.rest
+cover,ratchet catches,151,,degrees,published,NASA 19850008633,door.lock
+cover,second stop,155,,degrees,published,NASA 19850008633,door.stop
+hot test,temperature of the fuel,129.5,,F,measured,NASA 19950018020,hot.F
+hot test,main burn,0.612,,s,measured,NASA 19950018020,hot.web
+hot test,"push, mean over the main burn",23874,,lbf,measured,NASA 19950018020,hot.mean
+hot test,"push, greatest",24199,,lbf,measured,NASA 19950018020,hot.peak
+hot test,whole push,18455,,lbf s,measured,NASA 19950018020,hot.impulse
+hot test,push during the main burn,14600,,lbf s,measured,NASA 19950018020,hot.webImpulse
+hot test,weight of the fuel,76.7,,lb,measured,NASA 19950018020,hot.fuel
+hot test,start of the main burn on the clock,0.034,,s,measured,NASA 19950018020,hot.start
+hot test,pressure at the end of the main burn,1886,,psia,measured,NASA 19950018020,hot.endP
+hot test,pressure curve,"45 points from 0 to 2 s, in calculation/traces.csv",,"s, psia",read by eye,NASA 19950018020,hot.trace
+hot test,push curve,"45 points from 0 to 2 s, in calculation/traces.csv",,"s, lbf",read by eye,NASA 19950018020,hot.force
+cold test,temperature of the fuel,22.2,,F,measured,NASA 19950018020,cold.F
+cold test,main burn,0.736,,s,measured,NASA 19950018020,cold.web
+cold test,"push, mean over the main burn",20211,,lbf,measured,NASA 19950018020,cold.mean
+cold test,"push, greatest",20608,,lbf,measured,NASA 19950018020,cold.peak
+cold test,whole push,18415,,lbf s,measured,NASA 19950018020,cold.impulse
+cold test,push during the main burn,14866,,lbf s,measured,NASA 19950018020,cold.webImpulse
+cold test,weight of the fuel,77.3,,lb,measured,NASA 19950018020,cold.fuel
+cold test,start of the main burn on the clock,0.054,,s,measured,NASA 19950018020,cold.start
+cold test,pressure at the end of the main burn,1617,,psia,measured,NASA 19950018020,cold.endP
+cold test,pressure curve,"45 points from 0 to 2 s, in calculation/traces.csv",,"s, psia",read by eye,NASA 19950018020,cold.trace
+cold test,push curve,"45 points from 0 to 2 s, in calculation/traces.csv",,"s, lbf",read by eye,NASA 19950018020,cold.force
+fuel,weight per volume,0.0614,,lb/in3,published,NASA 19850008633,density
+fuel,pressure exponent of the burning rate,0.45,,none,published,NASA 19850008633,exponent
+fuel,reference pressure of the burning rate,1500,,psia,published,NASA 19850008633,psia
+fuel,outer radius,5.88,,in,assumed,"rocket-handbook, bsm/sums/bsm_sums.txt, entry 6",grain.R
+fuel,"bore radius, first guess",3.37,,in,"first guess, fitted later","rocket-handbook, bsm/sums/bsm_sums.txt, entry 6",grain.r
+fuel,"half width of a slot, first guess",0.18,,in,"first guess, fitted later","rocket-handbook, bsm/sums/bsm_sums.txt, entry 6",grain.slot
+fuel,"radius of the slot ends, first guess",5.18,,in,"first guess, fitted later","rocket-handbook, bsm/sums/bsm_sums.txt, entry 6",grain.tip
+fuel,"length, first guess",19.6,,in,"first guess, fitted later","rocket-handbook, bsm/sums/bsm_sums.txt, entry 6",grain.L
+fuel,"gas constant times gas temperature, over the square of the characteristic velocity",0.42,,"none, a pure number",handbook estimate,"calculation/inference.md; rocket-handbook, bsm/sums/bsm_sums.py, line 128",flowRT
+fuel,empty space in the motor beside the fuel,250,,in3,handbook estimate,"calculation/inference.md; rocket-handbook, bsm/sums/bsm_sums.py, line 101",freeExtra
+fuel,allowance for reading a pressure plot,30,,psi,assumed,calculation/inference.md,readPsi
+motor,extra push above the air,660,,lbf,calculated,air pressure at sea level (14.7 psi) times the exit area of the nozzle,altitude
+throat heat,weight per volume of the graphite,1750,,kg/m3,assumed,calculation/source/README.md,heat.density
+throat heat,"conductivity, at two temperatures","[110, 35]",,W/m/K,handbook value,"rocket-handbook, bsm/lead.md, section 10",heat.conductivity
+throat heat,"heat capacity, at two temperatures","[700, 2100]",,J/kg/K,handbook value,"rocket-handbook, bsm/lead.md, section 10",heat.cp
+throat heat,the two temperatures,"[300, 3000]",,K,handbook value,"rocket-handbook, bsm/lead.md, section 10",heat.kelvin
+throat heat,wall,0.025,,m,assumed,"rocket-handbook, bsm/lead.md, section 6",heat.wall
+throat heat,heat passed from gas to wall,28900,,W/m2/K,calculated,"rocket-handbook, bsm/sums/bsm_sums.txt, entry 13",heat.h
+throat heat,temperature of the gas,2976,,K,calculated from an assumed gas weight,"rocket-handbook, bsm/lead.md, section 4",heat.gas
+throat heat,expansion with heat,4.5e-06,,1/K,assumed,calculation/source/README.md,heat.cte
+throat heat,"laser heat, two readings that disagree","[21000000, 27097584.971169945]",,W/m2,"published, in conflict","NASA 20020016724, figure 13",heat.laser
+flight,mass of an empty booster,79406,,kg,published,"NASA Historical Data Book, table 1.38",spent
+flight,"push along, outward, down, as shares","[0.64, 0.25, 0.72]",,none,along: from geometry; the rest read by eye,NASA 19780072070,axis
+flight,"stations of the motors: nose, nose, tail","[285, 308, 1890]",,in,published,NASA 19780072070,stations
+flight,"two starting states: air pressure psf, two angles in degrees, three turning rates in degrees/s","[[75, 15, 15, 5, -2, -2], [70.1, 3.3, -8.8, 5, 0.7, -0.6]]",,"psf, degrees, degrees/s",published,NASA 19760006102,flight.starts
+flight,"balance point, range","[1270, 1322]",,in,calculated from a guessed split of the mass,"rocket-handbook, bsm/sums/bsm_more.txt, entry Q",flight.cg
+flight,"pitch inertia, range","[13000000.0, 15000000.0]",,kg m2,calculated from a guessed split of the mass,"rocket-handbook, bsm/lead.md, section 13",flight.I
+flight,"gap at the forward fittings at release: tank lug to booster, booster lug to tank","[1, 1.88]",,in,read by eye from a published drawing,"NASA 19760006102, figure 4; calculation/review/surface/README.md",flight.forwardGaps
+flight,"forward fitting, station",442.675,530,in,read from drawings; the first estimate was a guess,calculation/review/mount/README.md,flight.forward
+flight,"aft fitting, station",1515,1680,in,read from drawings; the first estimate was a guess,calculation/review/mount/README.md,flight.aft
+flight,front end of the plain booster skin,395,460,in,changed with the fittings,calculation/stations/README.md,flight.skinStart
+flight,reference area of the tunnel tests,2690,,ft2,published,NASA 19780072070,flight.area
+flight,reference length of the tunnel tests,1290.3,,in,published,NASA 19780072070,flight.refLength
+page,length of the clock,1.4,,s,chosen,calculation/source/view.js,duration
+flight,length of the booster,1781,,in,measured on a public 3D model by NASA,"rocket-handbook, bsm/lead.md, section 13",flight.boosterLength
+flight,diameter of the booster; no program uses it,146,,in,measured on a public 3D model by NASA,"rocket-handbook, bsm/lead.md, section 13",flight.boosterDia
+flight,"station the tunnel moments refer to, on the booster",1258.5,,in,published,"NASA 19780072070, PDF page 20; calculation/air/README.md",flight.ref
+flight,centre line of the booster to centre line of the tank,251,,in,estimated,calculation/motion.md,flight.halfSpacing
+1975 study,delay before the push starts,0.125,,s,read from a published drawing,"NASA 19760006102, figure 2; rocket-handbook, bsm/lead.md, section 13; used only for the comparison with the 1975 study (K5)",flight.delay
+1975 study,push of four motors together,74667,,lbf,read from a published drawing,"NASA 19760006102, figure 2; rocket-handbook, bsm/lead.md, section 13; used only for the comparison with the 1975 study (K5)",flight.legacyForce
+1975 study,length of the main push,0.75,,s,read from a published drawing,"NASA 19760006102, figure 2; rocket-handbook, bsm/lead.md, section 13; used only for the comparison with the 1975 study (K5)",flight.legacyWeb
+1975 study,"time in which the push fades, as a straight line",0.125,,s,"approximated; gives 4,667 lbf s for four motors where the figure has 4,000",calculation/motion.md; used only for the comparison with the 1975 study (K5),flight.legacyTail
+1975 study,"direction of the push: round the booster, and out of the sideways plane","[19, 42]",,degrees,published,"NASA 19760006102, section II B; used only for the comparison with the 1975 study (K5)",flight.legacyAngles
+1975 study,"stations of the motors: nose, nose, tail","[287.5, 299.5, 1884.5]",,in,read from a published drawing,"NASA 19760006102, figure 1; rocket-handbook, bsm/lead.md, section 13; used only for the comparison with the 1975 study (K5)",flight.legacyStations
+flight,push the big booster motor still gives at release,30000,,lbf,published; that it fades to nothing in 0.65 s is a guess,"NASA 19760006102, section II E; calculation/motion.md",flight.residual
+flight,forward acceleration of the Shuttle,0.9,,g,published,"NASA 19760006102; rocket-handbook, bsm/lead.md, section 13",flight.mainG
+flight,tip of the booster,200,,in,published,"JSC-19041, figure 4.1-II; NASA 19780072070, table III; calculation/review/balance/README.md",flight.boosterNose
+flight,radius of the tank,166.5,,in,published,"NASA 19780072070, table III; calculation/motion.md",flight.tankRadius
+flight,"radius of the booster, one value for its whole length",75.1,,in,simplified; the source of the number is not written down,calculation/motion.md,flight.bodyRadius
+flight,back end of the plain booster skin,1840,,in,simplified surface; the source of the number is not written down,calculation/source/motion.cpp,flight.skinEnd
+flight,front end of the plain tank skin,410,,in,simplified surface; the source of the number is not written down,calculation/source/motion.cpp,flight.tankStart
+flight,back end of the plain tank skin,1580,,in,simplified surface; the source of the number is not written down,calculation/source/motion.cpp,flight.tankEnd
+flight,"lower strut stub: inboard, down, radius of its round end","[88.75, 57, 15.31]",,in,read from a published drawing,"NASA 19760006102, figure 5; calculation/review/surface/README.md",flight.stub
+flight,"station the tunnel moments refer to, on the tank",1097,,in,published; that the vehicle also balances there is an assumption,"NASA 19780072070, PDF page 20; calculation/motion.md",flight.shipStation
+flight,mass of the vehicle between the boosters,760000,,kg,assumed,calculation/motion.md,flight.shipMass
+flight,"its inertia: roll, pitch, yaw","[25000000.0, 140000000.0, 140000000.0]",,kg m2,assumed,calculation/motion.md,flight.shipInertia
+flight,roll inertia of a booster,230000,,kg m2,"assumed; a later check gives 240,000 to 260,000",calculation/motion.md; calculation/review/balance/README.md,flight.rollInertia
+flight,"places of the four nose motors: distance from the axis, and sideways","[[32, -6.3], [32, 6.3], [36, -6.3], [36, 6.3]]",,in,read roughly from a published drawing,"NASA 19760006102, figure 1; calculation/motion.md",flight.noseOffsets
+flight,"places of the four tail motors, from straight up towards the tank","[5, 14, 20, 36]",,degrees,estimated from a blurred drawing,"NASA 19760006102, figure 1; calculation/tunnel.md",flight.aftAngles
+flight,"tail motors, distance from the axis",106,,in,read from a published drawing,"NASA 19760006102, figure 1; rocket-handbook, bsm/lead.md, section 13",flight.aftRadius
+trials,starting number for the random draws,142111,,none,chosen,calculation/source/path.py,flight.seed
+trials,time between two checks of the gaps; the motion itself moves in steps of 0.0005 s,0.002,,s,chosen,calculation/motion.md,flight.step
+trials,length of every calculated path,1.4,,s,chosen,calculation/motion.md,flight.span
+"fitted fuel, back end of the fuel protected",radius of the bore,3.7217,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[0]"
+"fitted fuel, back end of the fuel protected",half width of a slot,0.1100,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[1]"
+"fitted fuel, back end of the fuel protected",distance from the centre to the slot ends,5.1272,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[2]"
+"fitted fuel, back end of the fuel protected",rounding between bore and slot,0.3456,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[3]"
+"fitted fuel, back end of the fuel protected",length,21.0527,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[4]"
+"fitted fuel, back end of the fuel protected",taper: how much further out the slots reach at one end,0.0481,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[5]"
+"fitted fuel, back end of the fuel protected",run-out: how much less at the front seventh,0.0000,,in,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[6]"
+"fitted fuel, back end of the fuel protected","burning rate at 1,500 psia, hot test",1.0500,,in/s,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[7]"
+"fitted fuel, back end of the fuel protected","burning rate at 1,500 psia, cold test",0.9329,,in/s,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[8]"
+"fitted fuel, back end of the fuel protected","characteristic velocity, hot test",1500,,m/s,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[9]"
+"fitted fuel, back end of the fuel protected","characteristic velocity, cold test",1549,,m/s,fitted to the two pressure curves; not a measurement,"calculation/fit0.json, calculation/inference.md","fit0.json, x[10]"
+"fitted fuel, back end of the fuel burning",radius of the bore,3.7303,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[0]"
+"fitted fuel, back end of the fuel burning",half width of a slot,0.1100,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[1]"
+"fitted fuel, back end of the fuel burning",distance from the centre to the slot ends,5.1290,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[2]"
+"fitted fuel, back end of the fuel burning",rounding between bore and slot,0.5800,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[3]"
+"fitted fuel, back end of the fuel burning",length,21.5000,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[4]"
+"fitted fuel, back end of the fuel burning",taper: how much further out the slots reach at one end,0.0326,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[5]"
+"fitted fuel, back end of the fuel burning",run-out: how much less at the front seventh,0.0047,,in,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[6]"
+"fitted fuel, back end of the fuel burning","burning rate at 1,500 psia, hot test",1.0449,,in/s,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[7]"
+"fitted fuel, back end of the fuel burning","burning rate at 1,500 psia, cold test",0.9283,,in/s,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[8]"
+"fitted fuel, back end of the fuel burning","characteristic velocity, hot test",1502,,m/s,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[9]"
+"fitted fuel, back end of the fuel burning","characteristic velocity, cold test",1551,,m/s,fitted to the two pressure curves; not a measurement,"calculation/fit1.json, calculation/inference.md","fit1.json, x[10]"

@@ -1,0 +1,1 @@
+I expect a larger local error at the disappearance of the thin end than in the long plateau. Before running, I expect the 0.25 mm grid to agree within 0.5% on the lifetime integral of exposed area for both families and to miss 0.5% at some individual samples. I will report both checks, with no claim of full 3D validation.

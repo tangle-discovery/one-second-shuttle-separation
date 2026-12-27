@@ -1,0 +1,168 @@
+{
+  "parameterHash": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+  "protected": {
+    "hot": {
+      "fitGridRms": 17.611832875073414,
+      "marks": 32,
+      "markRms": 19.885610375344278,
+      "tailErrorsPsi": [
+        5.0,
+        -4.0,
+        -13.0,
+        -16.0,
+        -18.0
+      ],
+      "tailRms": 12.569805089976535,
+      "massErrorPct": 0.3915124057208841,
+      "jointMassLb": 77.00029001518793,
+      "conditionalColdRms": null
+    },
+    "cold": {
+      "fitGridRms": 23.930381725682107,
+      "marks": 32,
+      "markRms": 22.262636860893185,
+      "tailErrorsPsi": [
+        37.0,
+        27.0,
+        12.0,
+        6.0,
+        -8.0
+      ],
+      "tailRms": 21.642550681470055,
+      "massErrorPct": -0.3877231368849543,
+      "jointMassLb": 77.00029001518793,
+      "conditionalColdRms": 49.22184611018892
+    },
+    "outsideBoxCount": {
+      "historicalEstimate": 8,
+      "maxHeldoutEstimate": 5,
+      "medianHeldoutEstimate": 1.0,
+      "heldoutHistogram": [
+        42,
+        38,
+        11,
+        4,
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "synthetic": {
+      "covered": 95,
+      "threshold": 4.035974542216898,
+      "heldout": 100,
+      "narrow": {
+        "outer tip": 0.6114628272477907,
+        "vane round": 0.6830742775827271
+      },
+      "stopped": 13,
+      "outsideTrainingBox": [
+        "bore radius",
+        "slot half width",
+        "length",
+        "runout",
+        "hot rate",
+        "cold rate",
+        "hot cstar",
+        "cold cstar"
+      ],
+      "intervalWouldMissBox": [
+        "hot rate",
+        "cold cstar"
+      ],
+      "heldoutFitsAsCloseBoth": 0,
+      "heldoutMinHot": 24.72433392861409,
+      "heldoutMinCold": 24.64282318211437
+    }
+  },
+  "burning": {
+    "hot": {
+      "fitGridRms": 16.730620219823127,
+      "marks": 32,
+      "markRms": 19.487977062794382,
+      "tailErrorsPsi": [
+        6.0,
+        -3.0,
+        -12.0,
+        -15.0,
+        -17.0
+      ],
+      "tailRms": 11.85748708622531,
+      "massErrorPct": 0.3772384207515911,
+      "jointMassLb": 76.98934186871647,
+      "conditionalColdRms": null
+    },
+    "cold": {
+      "fitGridRms": 25.217927010371486,
+      "marks": 32,
+      "markRms": 24.013667983046656,
+      "tailErrorsPsi": [
+        36.0,
+        27.0,
+        13.0,
+        7.0,
+        -7.0
+      ],
+      "tailRms": 21.410277905716217,
+      "massErrorPct": -0.4018863276630369,
+      "jointMassLb": 76.98934186871647,
+      "conditionalColdRms": 45.36626082235023
+    },
+    "outsideBoxCount": {
+      "historicalEstimate": 9,
+      "maxHeldoutEstimate": 4,
+      "medianHeldoutEstimate": 1.0,
+      "heldoutHistogram": [
+        36,
+        43,
+        12,
+        6,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "synthetic": {
+      "covered": 95,
+      "threshold": 3.0077370733497943,
+      "heldout": 100,
+      "narrow": {
+        "slot half width": 0.8163756559888554,
+        "outer tip": 0.5100224161401844,
+        "vane round": 0.49646275952599006,
+        "cold rate": 0.9708194150752613
+      },
+      "stopped": 10,
+      "outsideTrainingBox": [
+        "bore radius",
+        "slot half width",
+        "vane round",
+        "length",
+        "runout",
+        "hot rate",
+        "cold rate",
+        "hot cstar",
+        "cold cstar"
+      ],
+      "intervalWouldMissBox": [
+        "bore radius",
+        "slot half width",
+        "hot rate",
+        "cold cstar"
+      ],
+      "heldoutFitsAsCloseBoth": 0,
+      "heldoutMinHot": 23.109802117546188,
+      "heldoutMinCold": 25.48365301057444
+    }
+  }
+}

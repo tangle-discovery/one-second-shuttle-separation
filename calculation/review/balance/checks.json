@@ -1,0 +1,59 @@
+{
+  "parameter_sha256": "f237a36493989d455df713b5bb555a4e42cf8658078e8b2e914d3c1fdf43c61f",
+  "partial_mixed_sum_lb": 177098.7,
+  "excess_over_draft_lb": 2038.4,
+  "illustrative": [
+    {
+      "scenario": "Shared geometry",
+      "kg": 79406,
+      "length_in": 1781,
+      "diam_in": 146,
+      "early_burnout_in": [
+        1232.98,
+        1250.79
+      ],
+      "recovery_proxy_in": 1266.79,
+      "I_pitch_scaled_kg_m2": 12967431,
+      "I_roll_scaled_kg_m2": 241348
+    },
+    {
+      "scenario": "Data Book height and width",
+      "kg": 79406,
+      "length_in": 1787.4015748031495,
+      "diam_in": 143.70078740157481,
+      "early_burnout_in": [
+        1236.69,
+        1254.57
+      ],
+      "recovery_proxy_in": 1270.57,
+      "I_pitch_scaled_kg_m2": 13060818,
+      "I_roll_scaled_kg_m2": 233806
+    },
+    {
+      "scenario": "IA142 length, shared width",
+      "kg": 79406,
+      "length_in": 1789.6,
+      "diam_in": 146,
+      "early_burnout_in": [
+        1237.97,
+        1255.86
+      ],
+      "recovery_proxy_in": 1271.86,
+      "I_pitch_scaled_kg_m2": 13092966,
+      "I_roll_scaled_kg_m2": 241348
+    },
+    {
+      "scenario": "Kanner et al.",
+      "kg": 87089.73504,
+      "length_in": 1789.92,
+      "diam_in": 146.04,
+      "early_burnout_in": [
+        1238.15,
+        1256.05
+      ],
+      "recovery_proxy_in": 1272.05,
+      "I_pitch_scaled_kg_m2": 14365045,
+      "I_roll_scaled_kg_m2": 264847
+    }
+  ]
+}

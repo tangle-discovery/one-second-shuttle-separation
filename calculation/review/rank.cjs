@@ -1,0 +1,32 @@
+const {chromium}=require('playwright-core'),assert=require('assert/strict')
+;(async()=>{
+ const b=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox','--enable-unsafe-swiftshader']})
+ try{for(let [width,height] of [[390,844],[320,568],[1366,780]]){
+ const p=await b.newPage({viewport:{width,height},hasTouch:true})
+ const errors=[];p.on('pageerror',e=>errors.push(e))
+ await p.goto('file://'+process.cwd()+'/index.html')
+ await p.tap('#silent')
+ await p.tap('[aria-label="Silence LN1"]');await p.tap('#one')
+ assert.equal(await p.innerText('h1'),'LN1 silent.')
+ assert.match(await p.innerText('#verdict'),/LT4 in 1,837/)
+ await p.screenshot({path:'review/'+width+'pick.png'})
+ await p.tap('#verdict')
+ await p.screenshot({path:'review/'+width+'rank.png'})
+ for(let [k,id] of [[8,'LN1'],[12,'LT4'],[20,'LT4'],[28,'LN1']]){
+  if(k!==8)await p.tap('#notes')
+  await p.tap('button[data-tick="'+k+'"]')
+  assert.equal((await p.innerText('[aria-pressed=true]')),id)
+  assert((await p.innerText('#caption')).startsWith((k/20).toFixed(3)))
+  if(k===20)assert.match(await p.innerText('#compare'),/29.7 cm.*25.3 to 34.4/); if(k===20)await p.screenshot({path:'review/'+width+'LT4.png'})
+ }
+ await p.tap('#startState');await p.tap('#notes');await p.tap('button[data-tick="20"]')
+ assert.equal(await p.innerText('[aria-pressed=true]'),'LT4')
+ console.log(width,await p.innerText('#verdict'))
+ await p.tap('#verdict');await p.tap('#placement');await p.tap('[data-tick="20"]')
+ assert.equal(await p.innerText('[aria-pressed=true]'),'RT4')
+ await p.tap('#startState');await p.tap('#verdict');await p.tap('[data-tick="20"]')
+ assert.match(await p.innerText('#compare'),/32.9 cm/)
+ assert.match(await p.innerText('#verdict'),/2,000 of 2,000/)
+ assert.deepEqual(errors,[]);await p.close()
+ }}finally{await b.close()}
+})()
