@@ -27,7 +27,7 @@ The film, 24 seconds: [`pictures/film.mp4`](pictures/film.mp4).
   | right nose dead | 4, or 32 | 0, or 0 |
   | left nose dead | 3, or 5 | 13, or 146 |
 
-  The post gives only 4 and 32. No [three dead motors](calculation/stations/planes/air-test/three.csv) on one nose touched. That does not prove that three are safe.
+  The post gives the worse side for each wind, 4 to 146. No [three dead motors](calculation/stations/planes/air-test/three.csv) on one nose touched. That does not prove that three are safe.
 - **About a fifth of the push comes after the official end of the burn**: 20.9 % in the hot test, 19.3 % in the cold one.
 - **Two different fuel shapes fit the same published pressure curves.** The test cannot tell them apart.
 
